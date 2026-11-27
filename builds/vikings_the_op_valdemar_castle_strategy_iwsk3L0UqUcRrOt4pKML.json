@@ -1,0 +1,216 @@
+{
+ "description": "Vikings 2 spear into 2TC",
+ "civilization": "Vikings",
+ "name": "OP 'Valdemar Castle' Strategy",
+ "author": "Valdemar1902",
+ "source": "https://aoe4guides.com/builds/iwsk3L0UqUcRrOt4pKML",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 5,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "5 on @resource/sheep.webp@ and 1 @building_vikings/longhouse.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:22",
+   "villager_count": 7,
+   "resources": {
+    "food": 6,
+    "wood": 1,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Rally 2 new @unit_worker/villager.webp@ to @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Queue 2 @unit_vikings/bondi.webp@ and harass enemy (gold, stone, lame deer)"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:06",
+   "villager_count": 9,
+   "resources": {
+    "food": 6,
+    "wood": 2,
+    "gold": 1,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Rally 2 new @unit_worker/villager.webp@ to @resource/resource_gold.webp@ and build @building_economy/mining-camp.webp@. When you have enough @resource/resource_wood.webp@ for @building_economy/mining-camp.webp@ you also pull the 2 @resource/resource_wood.webp@@unit_worker/villager.webp@ to @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:30",
+   "villager_count": 10,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 4,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Now build @building_economy/mining-camp.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:50",
+   "villager_count": 11,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 4,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Rally @resource/resource_food.webp@ until age 2"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Pull gold vills to @resource/resource_stone.webp@ when 200 gold"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:30",
+   "villager_count": 10,
+   "resources": {
+    "food": 1,
+    "wood": 5,
+    "gold": 0,
+    "stone": 4,
+    "builder": -1
+   },
+   "notes": [
+    "Age up with 2-3 @unit_worker/villager.webp@ with @landmark_vikings/konungr-hall.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": 11,
+   "resources": {
+    "food": 0,
+    "wood": 7,
+    "gold": 0,
+    "stone": 4,
+    "builder": -1
+   },
+   "notes": [
+    "Build @building_economy/mining-camp.webp@ on @resource/resource_stone.webp@ and macro wood. New vills to @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:30",
+   "villager_count": 16,
+   "resources": {
+    "food": 0,
+    "wood": 3,
+    "gold": 0,
+    "stone": 4,
+    "builder": 9
+   },
+   "notes": [
+    "Pre-Pull 9 @resource/resource_wood.webp@@unit_worker/villager.webp@ to go and build 2nd @building_economy/town-center.webp@ on @resource/deer.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": 21,
+   "resources": {
+    "food": 4,
+    "wood": 8,
+    "gold": 0,
+    "stone": 0,
+    "builder": 9
+   },
+   "notes": [
+    "Build 2nd @building_economy/town-center.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:25",
+   "villager_count": 21,
+   "resources": {
+    "food": 2,
+    "wood": 10,
+    "gold": 0,
+    "stone": 0,
+    "builder": 9
+   },
+   "notes": [
+    "@building_vikings/longhouse.webp@ immediately when possible"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Now make units and hit age 3 with @landmark_vikings/valdemar-castle.webp@ at min 10."
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/TtDmif9HJe0",
+ "season": "Season 14",
+ "map": "Land",
+ "strategy": null
+}

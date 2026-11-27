@@ -1,0 +1,28 @@
+<DataWarehouse>
+	<!--Mod/-->
+	<DataObject Name="Build Order Trainer" Type="Mod" Id="2650415481751428716" Version="1">
+		<DataProperty Name="m_description" Type="Object">
+			<DataValue Name="util::ReflectLocString">2650415486387430528</DataValue>
+			<!--Mod/util::ReflectLocString/-->
+			<DataObject Name="" Type="util::ReflectLocString" Id="2650415486387430528" OwnerId="2650415481751428716">
+				<DataProperty Name="m_modPart2" Type="UInt32" Value="1040507525"/>
+				<DataProperty Name="m_modPart3" Type="UInt32" Value="450146730"/>
+				<DataProperty Name="m_modPart0" Type="UInt32" Value="1508013802"/>
+				<DataProperty Name="m_modPart1" Type="UInt32" Value="1310857730"/>
+				<DataProperty Name="m_locStringKey" Type="Int32" Value="2"/>
+			</DataObject>
+		</DataProperty>
+		<DataProperty Name="m_name" Type="Object">
+			<DataValue Name="util::ReflectLocString">2650415485105600636</DataValue>
+			<!--Mod/util::ReflectLocString/-->
+			<DataObject Name="" Type="util::ReflectLocString" Id="2650415485105600636" OwnerId="2650415481751428716">
+				<DataProperty Name="m_modPart2" Type="UInt32" Value="1040507525"/>
+				<DataProperty Name="m_modPart3" Type="UInt32" Value="450146730"/>
+				<DataProperty Name="m_modPart0" Type="UInt32" Value="1508013802"/>
+				<DataProperty Name="m_modPart1" Type="UInt32" Value="1310857730"/>
+				<DataProperty Name="m_locStringKey" Type="Int32" Value="1"/>
+			</DataObject>
+		</DataProperty>
+	</DataObject>
+</DataWarehouse>
+

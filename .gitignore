@@ -1,0 +1,5 @@
+.aoe4/*
+cache/*
+archives/*
+__pycache__/
+*.pyc

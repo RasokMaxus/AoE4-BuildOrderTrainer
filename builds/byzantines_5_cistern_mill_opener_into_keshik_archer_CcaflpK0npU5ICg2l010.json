@@ -1,0 +1,139 @@
+{
+ "description": "",
+ "civilization": "Byzantines",
+ "name": "5 Cistern Mill Opener into Keshik Archer",
+ "author": "Valdemar1902",
+ "source": "https://aoe4guides.com/builds/CcaflpK0npU5ICg2l010",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 0,
+    "wood": 5,
+    "gold": 1,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "1 @unit_worker/villager.webp@ to @building_economy/house.webp@@building_economy/mining-camp.webp@@resource/resource_gold.webp@ & 5 @unit_worker/villager.webp@ chop 50 @resource/resource_wood.webp@ and go to @building_economy/mill.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:20",
+   "villager_count": 7,
+   "resources": {
+    "food": 5,
+    "wood": 0,
+    "gold": 1,
+    "stone": 1,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ 3 @unit_worker/villager.webp@ to @resource/resource_stone.webp@ and build @building_byzantines/cistern-1.webp@ with @resource/sheep.webp@@unit_worker/villager.webp@ later"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:20",
+   "villager_count": 10,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 1,
+    "stone": 3,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@@resource/sheep.webp@ until @age/age_2.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:30",
+   "villager_count": 14,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 1,
+    "stone": 3,
+    "builder": 4
+   },
+   "notes": [
+    "build @landmark_byzantines/imperial-hippodrome-1.webp@ with 4 @unit_worker/villager.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": 12,
+   "resources": {
+    "food": 4,
+    "wood": 4,
+    "gold": 1,
+    "stone": 3,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@@resource/resource_wood.webp@ until 8, then @resource/resource_food.webp@ until 12, then @resource/resource_gold.webp@ until 3 -> wood again."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "pull stone vills when 4 @building_byzantines/cistern-1.webp@ and use ageup stone for 5th on 2nd berry."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:15",
+   "villager_count": 21,
+   "resources": {
+    "food": 12,
+    "wood": 8,
+    "gold": 1,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_byzantines/mercenary-house-2.webp@ and @unit_byzantines/keshik-2.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:00",
+   "villager_count": 24,
+   "resources": {
+    "food": 12,
+    "wood": 9,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_military/archery-range.webp@/@building_military/barracks.webp@ if feudal v feudal, @building_technology/blacksmith.webp@ if opp is going FC and get +1 @technology_military/iron-undermesh.webp@ and dive on ageup."
+   ]
+  }
+ ],
+ "video": "",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": null
+}

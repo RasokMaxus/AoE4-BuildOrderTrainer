@@ -1,0 +1,134 @@
+{
+ "description": "I started to play aoe4 since spring and I'm trying to main abbassid (in platinum currently)\nIn my level I struggle a lot against more aggressive faction since most of the build are done for 2 TC. And if I improvise 1 TC (ex: against ZhuXhi) I end up defending but still behind.\n\nSo in order to learn more build I'm typing this one here so I can memorize it and improvise on top of it.",
+ "civilization": "Abbasid Dynasty",
+ "name": "Beasty's 1TC AdminWing",
+ "author": "Kaylx3",
+ "source": "https://aoe4guides.com/builds/c4cXnDbTexZMjCBqhIcc",
+ "build_order": [
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "00:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 5,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "5 on @resource/berrybush.webp@",
+    "1 vil shift click build @building_economy/house.webp@ then @landmark_abbasid/house-of-wisdom.webp@ then to @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "01:00",
+   "villager_count": 13,
+   "resources": {
+    "food": 10,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ to @resource/berrybush.webp@ to 7 @unit_worker/villager-abbasid.webp@",
+    "@resource/rally.webp@ 2 @unit_worker/villager-abbasid.webp@ on @resource/resource_gold.webp@ then back to food till Age Up"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "02:30",
+   "villager_count": 14,
+   "resources": {
+    "food": 6,
+    "wood": 5,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Age Up @landmark_abbasid/trade-wing.webp@(admin wing)",
+    "Get 5 @unit_worker/villager-abbasid.webp@from @resource/berrybush.webp@ to @resource/resource_wood.webp@",
+    "balance @resource/rally.webp@ between @resource/resource_food.webp@ and"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "04:00",
+   "villager_count": 18,
+   "resources": {
+    "food": 8,
+    "wood": 7,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "age up done -> @technology_abbasid/fresh-foodstuffs.webp@@technology_economy/double-broadaxe.webp@",
+    "@building_military/stable.webp@ when able"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "05:30",
+   "villager_count": 21,
+   "resources": {
+    "food": 10,
+    "wood": 8,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@technology_economy/horticulture.webp@ stay at 8 @unit_worker/villager-abbasid.webp@ on @resource/resource_wood.webp@ for now (@resource/rally.webp@ on @resource/resource_food.webp@)",
+    "Start @unit_cavalry/horseman-1.webp@ prod"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "6:10",
+   "villager_count": 25,
+   "resources": {
+    "food": 11,
+    "wood": 11,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Get 2 more military building (either more @building_military/stable.webp@ or @building_military/barracks.webp@/@building_military/archery-range.webp@)",
+    "@age/goldenagetier1.webp@@technology_economy/wheelbarrow.webp@ from now never get more than 10 - 12 @unit_worker/villager-abbasid.webp@on@resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "08:00",
+   "villager_count": 31,
+   "resources": {
+    "food": 16,
+    "wood": 12,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_technology/blacksmith.webp@ and upgrade what you need and fight like hell (have always a few Archer camel rider also)",
+    "When you need to age up go 15 @unit_worker/villager-abbasid.webp@ on @resource/resource_gold.webp@ (from wood)",
+    "End game comp example @unit_abbasid/ghulam-3.webp@@unit_cavalry/lancer-3.webp@@unit_infantry/archer-2.webp@(always have one/2 camel unit in)"
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/P5O0GvmO20o",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": null
+}

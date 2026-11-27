@@ -1,0 +1,6 @@
+﻿ID,Pipeline,PipelineStage,Notes,TranslationNotes,Tags,Text
+1,,,Mod name.,,,Build Order Trainer
+2,,,Mod description.,,,"Practice build orders in real games. Plays like Standard mode (same lobby settings) and adds a panel that follows your build order step by step, using your real villagers, resources, age and time.\n\nFEATURES\n- Current and next step with the game's own icons.\n- Target vs. you: villagers, villagers per resource and age, green when on target.\n- Steps advance by themselves; Times shows target time, your time and the difference.\n- Starts paused so you can pick your build first (lobby option Start Paused).\n- Remembers your last build per civilization and where you put the panel.\n- Includes community build orders from aoe4guides.com for every civilization.\n\nADD YOUR OWN BUILD ORDERS\nDownload the source and the build importer from GitHub, paste aoe4guides.com links into Import builds.bat and build your own copy in the Content Editor. Step-by-step guide:\nhttps://github.com/RasokMaxus/AoE4-BuildOrderTrainer\n\nBuild orders by their authors on aoe4guides.com. Format: RTS Overlay. Open source under GPLv3."
+3,,,,,,Build Order Trainer
+100,,,Lobby option (generated),,,Start Paused
+101,,,Lobby option (generated),,,The match starts paused so you can pick your build order. Press Start on the panel to begin.

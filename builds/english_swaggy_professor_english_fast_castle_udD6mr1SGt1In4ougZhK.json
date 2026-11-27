@@ -1,0 +1,180 @@
+{
+ "description": "",
+ "civilization": "English",
+ "name": "Swaggy Professor English Fast Castle",
+ "author": "Darkspark",
+ "source": "https://aoe4guides.com/builds/udD6mr1SGt1In4ougZhK",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "6 vils to sheep. Scout your half of the map."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:25",
+   "villager_count": 7,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "first vil produced builds house, then to sheep. remember to build house away from treeline and NOT between TC and gold."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:10",
+   "villager_count": 10,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Next 3 vils to gold. then rally back to sheep."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:20",
+   "villager_count": 13,
+   "resources": {
+    "food": 4,
+    "wood": 4,
+    "gold": 3,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "Build the Abey of Kings using 2 vils from sheep. @landmark_english/abbey-of-kings.webp@ 4 sheep vils to wood."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:35",
+   "villager_count": 17,
+   "resources": {
+    "food": 6,
+    "wood": 4,
+    "gold": 3,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "Build a mill and farms around it with the wood vils, the mill should be close to the gold."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:45",
+   "villager_count": 21,
+   "resources": {
+    "food": 14,
+    "wood": 2,
+    "gold": 5,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "put 2 wood vils on gold, rally to sheep."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:50",
+   "villager_count": 26,
+   "resources": {
+    "food": 9,
+    "wood": 2,
+    "gold": 5,
+    "stone": 0,
+    "builder": 10
+   },
+   "notes": [
+    "use food vils to build white tower. @landmark_english/the-white-tower.webp@ place it in a way that covers the gold, the farms, the TC  and if possible the wood line."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "8:00",
+   "villager_count": 30,
+   "resources": {
+    "food": 10,
+    "wood": 12,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "8 vils on farms, 2 on sheep, 8 on gold and the rest rally to wood."
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  }
+ ],
+ "video": "https://www.youtube.com/embed/LoOd-2GUuCY",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": "Fast Castle"
+}

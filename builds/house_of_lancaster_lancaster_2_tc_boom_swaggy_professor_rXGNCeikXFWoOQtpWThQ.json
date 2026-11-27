@@ -1,0 +1,167 @@
+{
+ "description": "Two town center House of Lancaster build. Age up with Lancaster Castle covering gold and wood, add a Manor over gold and sheep, then a second TC off stone. From there either fast castle with the White Tower or stay in feudal and fight off the strongest early economy in the game.",
+ "civilization": "House of Lancaster",
+ "name": "Swaggy's Lancaster 2 TC Boom",
+ "author": "JampiX",
+ "source": "https://aoe4guides.com/builds/rXGNCeikXFWoOQtpWThQ",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "6 @unit_worker/villager.webp@ -> closest @resource/sheep.webp@, push them to @building_economy/town-center.webp@; @unit_cavalry/scout.webp@ collects @resource/sheep.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": 9,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 1,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "Next 3 @unit_worker/villager.webp@ -> @resource/resource_gold.webp@; @abilities/repair.webp@@building_economy/mining-camp.webp@ then @abilities/repair.webp@@building_economy/house.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": 14,
+   "resources": {
+    "food": 11,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "At 3 @resource/resource_gold.webp@ @resource/rally.webp@@resource/sheep.webp@; at 400 @resource/resource_food.webp@ 200 @resource/resource_gold.webp@ go @age/age_2.webp@@landmark_lancaster/lancaster_castle.webp@ covering @resource/resource_gold.webp@ + @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": 14,
+   "resources": {
+    "food": 3,
+    "wood": 4,
+    "gold": 0,
+    "stone": 4,
+    "builder": 3
+   },
+   "notes": [
+    "3 @resource/resource_gold.webp@@unit_worker/villager.webp@ build @landmark_lancaster/lancaster_castle.webp@; 4 @resource/sheep.webp@ -> @resource/resource_stone.webp@, keep 3 @resource/sheep.webp@; rest @abilities/repair.webp@@building_economy/lumber-camp.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": 18,
+   "resources": {
+    "food": 3,
+    "wood": 8,
+    "gold": 0,
+    "stone": 4,
+    "builder": 3
+   },
+   "notes": [
+    "@landmark_lancaster/lancaster_castle.webp@@unit_worker/villager.webp@ -> @abilities/repair.webp@@building_lancaster/manor.webp@ covering @resource/resource_gold.webp@ + @resource/sheep.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": 21,
+   "resources": {
+    "food": 3,
+    "wood": 14,
+    "gold": 0,
+    "stone": 4,
+    "builder": -1
+   },
+   "notes": [
+    "At 8 @resource/resource_wood.webp@ @resource/rally.webp@@resource/gaiatreeprototypetree.webp@ next to @building_lancaster/manor.webp@; mine to 800 @resource/resource_stone.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": 24,
+   "resources": {
+    "food": 3,
+    "wood": 4,
+    "gold": 8,
+    "stone": 0,
+    "builder": 9
+   },
+   "notes": [
+    "9 @unit_worker/villager.webp@ @abilities/repair.webp@@building_economy/town-center.webp@; 8 -> @resource/resource_gold.webp@; @resource/rally.webp@@resource/sheep.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": 26,
+   "resources": {
+    "food": 14,
+    "wood": 4,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_economy/town-center.webp@@unit_worker/villager.webp@ -> @resource/sheep.webp@; both @resource/rally.webp@@resource/sheep.webp@",
+    "Or stay @age/age_2.webp@: more @resource/resource_stone.webp@ for a 2nd @building_lancaster/manor.webp@ and @resource/resource_wood.webp@ for @building_military/barracks.webp@@building_military/archery-range.webp@@building_military/stable.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": 28,
+   "resources": {
+    "food": 14,
+    "wood": 6,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@age/age_3.webp@@landmark_english/the-white-tower.webp@ on the @resource/resource_wood.webp@, or greedy over @resource/resource_stone.webp@@resource/resource_gold.webp@@resource/deer.webp@",
+    "Vs a passive opponent: @ability_lancaster/call_to_arms.webp@ -> 5 @unit_lancaster/demilancer.webp@ to harass first"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "time": "~8:30",
+   "villager_count": 30,
+   "resources": {
+    "food": 16,
+    "wood": 6,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@age/age_3.webp@ with 2 @building_economy/town-center.webp@ + @building_lancaster/manor.webp@; @abilities/repair.webp@@building_military/stable.webp@@building_military/barracks.webp@"
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/F7kR-pOBslo",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": "Boom"
+}

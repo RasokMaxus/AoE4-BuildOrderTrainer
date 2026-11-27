@@ -1,0 +1,230 @@
+{
+ "description": "This Feudal all in aims to setup berserker production with sacred groves while also getting quick upgrades and mass hirdmen + archer/horsemen. You can scale into age 3 with gulinn temple, if feudal aggro isn't ending the game.",
+ "civilization": "Vikings",
+ "name": "Valdy Feudal All In",
+ "author": "Valdemar1902",
+ "source": "https://aoe4guides.com/builds/WiWD5PRXgC5LVHet9Hth",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": 6,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "6 @unit_worker/villager.webp@ to @resource/sheep.webp@ and construct @building_vikings/longhouse.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:22",
+   "villager_count": 7,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 1,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Next 3 @unit_worker/villager.webp@ to @building_economy/mining-camp.webp@ @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:28",
+   "villager_count": 10,
+   "resources": {
+    "food": 6,
+    "wood": 1,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "next 5 @unit_worker/villager.webp@to @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:55",
+   "villager_count": 13,
+   "resources": {
+    "food": 2,
+    "wood": 4,
+    "gold": 3,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "Ageup with 4 @resource/sheep.webp@@unit_worker/villager.webp@ on @landmark_vikings/baugr-fort.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:37",
+   "villager_count": 13,
+   "resources": {
+    "food": 1,
+    "wood": 5,
+    "gold": 3,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "@building_economy/lumber-camp.webp@ and go up to 12 on @resource/sheep.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "3:33",
+   "villager_count": 15,
+   "resources": {
+    "food": 7,
+    "wood": 5,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Queue up @technology_vikings/pasture-and-loom.webp@ & get a @building_vikings/sacred-grove.webp@ on the closest @resource/relics.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:03",
+   "villager_count": 17,
+   "resources": {
+    "food": 9,
+    "wood": 5,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "add a 2nd @building_vikings/longhouse.webp@ & start making @unit_vikings/hirdman.webp@ non-stop"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:50",
+   "villager_count": 20,
+   "resources": {
+    "food": 12,
+    "wood": 5,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Take 5 @unit_worker/villager.webp@ to @resource/deer.webp@ and build an @building_defensive/outpost.webp@+@building_economy/mill.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:00",
+   "villager_count": 22,
+   "resources": {
+    "food": 12,
+    "wood": 5,
+    "gold": 5,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "When 12 on @resource/resource_food.webp@ rally 8 on @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:10",
+   "villager_count": 21,
+   "resources": {
+    "food": 12,
+    "wood": 4,
+    "gold": 5,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_military/barracks.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:00",
+   "villager_count": 25,
+   "resources": {
+    "food": 12,
+    "wood": 5,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Add in 2 more @building_vikings/sacred-grove.webp@ (capped at 3 total)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:10",
+   "villager_count": 26,
+   "resources": {
+    "food": 12,
+    "wood": 6,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Go 8 @unit_worker/villager.webp@ on @resource/resource_wood.webp@ now"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  }
+ ],
+ "video": "https://www.youtube.com/embed/GR8f06In3Fw",
+ "season": "Season 14",
+ "map": "Land",
+ "strategy": "Rush"
+}

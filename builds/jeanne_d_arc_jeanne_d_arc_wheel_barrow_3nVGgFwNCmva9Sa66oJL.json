@@ -1,0 +1,148 @@
+{
+ "description": "",
+ "civilization": "Jeanne d'Arc",
+ "name": "Jeanne d'Arc - Wheel barrow",
+ "author": "BAD CAT IRL",
+ "source": "https://aoe4guides.com/builds/3nVGgFwNCmva9Sa66oJL",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "00:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 0,
+    "wood": 5,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "Send 5 @unit_worker/villager.webp@ to @resource/gaiatreeprototypetree.webp@ for 33 @resource/resource_wood.webp@ then back to sheep, use @unit_jeanne/jeanne-darc-peasant-1.webp@ to build a @building_economy/mill.webp@ on berries, a @building_economy/house.webp@ and a @building_economy/mining-camp.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "00:20",
+   "villager_count": 7,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "Send 2 more @unit_worker/villager.webp@ to @resource/sheep.webp@ and research @technology_economy/wheelbarrow.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "00:40",
+   "villager_count": 8,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 1,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Rally to @resource/resource_gold.webp@ until 6 @unit_worker/villager.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "02:40",
+   "villager_count": 14,
+   "resources": {
+    "food": 7,
+    "wood": 1,
+    "gold": 6,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Rally to the @resource/gaiatreeprototypetree.webp@ you already chopped down until 5 @unit_worker/villager.webp@ then build a @building_economy/house.webp@ and a @building_economy/lumber-camp.webp@ on @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "02:50",
+   "villager_count": 14,
+   "resources": {
+    "food": 7,
+    "wood": 1,
+    "gold": 4,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "Click @age/age_2.webp@ with @unit_jeanne/jeanne-darc-peasant-1.webp@ and an other @unit_worker/villager.webp@ from @resource/resource_gold.webp@ to build @landmark_french/school-of-cavalry.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "04:20",
+   "villager_count": 19,
+   "resources": {
+    "food": 8,
+    "wood": 5,
+    "gold": 4,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "Rally back to @resource/sheep.webp@ until 12 @unit_worker/villager.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  }
+ ],
+ "video": "https://www.youtube.com/embed/qopjNhzmL3Q",
+ "season": "Season 14",
+ "map": "Land",
+ "strategy": null
+}

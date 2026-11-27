@@ -1,0 +1,192 @@
+{
+ "description": "",
+ "civilization": "Jin Dynasty",
+ "name": "Valdy's FC Jin Dynasty",
+ "author": "Jupiter01",
+ "source": "https://aoe4guides.com/builds/4QvVeQaYlhiJks8oGPUF",
+ "build_order": [
+  {
+   "age": -1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "villager_count": 3,
+   "resources": {
+    "food": 1,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "1 @unit_jin/mounted-villager.webp@ to reindeer",
+    "2  @unit_jin/mounted-villager.webp@build @building_economy/mining-camp.webp@at gold"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "villager_count": 6,
+   "resources": {
+    "food": 4,
+    "wood": 0,
+    "gold": 2,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Keep making mounted vills rallying to reindeer"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "2:40",
+   "villager_count": 7,
+   "resources": {
+    "food": 3,
+    "wood": 1,
+    "gold": 2,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "the 7th villager go to build the @landmark_jin/great-pasture.webp@",
+    "lumberjack stays for a full tree"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "3:00",
+   "villager_count": 8,
+   "resources": {
+    "food": 2,
+    "wood": 1,
+    "gold": 3,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "8th mounted vill go to gold",
+    "9th build house then food"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "villager_count": 10,
+   "resources": {
+    "food": 5,
+    "wood": 1,
+    "gold": 3,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "landmark builder build grassland"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "villager_count": 12,
+   "resources": {
+    "food": 8,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "lumberjack goes to food",
+    "builder build tower at gold"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "villager_count": 14,
+   "resources": {
+    "food": 9,
+    "wood": 0,
+    "gold": 4,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": []
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "6:20",
+   "villager_count": 14,
+   "resources": {
+    "food": 5,
+    "wood": 0,
+    "gold": 4,
+    "stone": 0,
+    "builder": 5
+   },
+   "notes": [
+    "Age up with@landmark_jin/dragon-pavilion.webp@ata central position near TC and 5 mounted vill"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "villager_count": 18,
+   "resources": {
+    "food": 6,
+    "wood": 4,
+    "gold": 5,
+    "stone": 0,
+    "builder": 3
+   },
+   "notes": [
+    "Build a monastery and start making Iron Pagodas"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  }
+ ],
+ "video": "https://www.youtube.com/embed/d_vP08tT3NY",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": "Fast Castle"
+}

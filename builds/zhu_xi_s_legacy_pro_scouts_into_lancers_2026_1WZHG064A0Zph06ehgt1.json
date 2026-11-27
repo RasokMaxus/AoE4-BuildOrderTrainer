@@ -1,0 +1,284 @@
+{
+ "description": "See video link for guide",
+ "civilization": "Zhu Xi's Legacy",
+ "name": "Pro Scouts Into Lancers (2026)",
+ "author": "Valdemar1902",
+ "source": "https://aoe4guides.com/builds/1WZHG064A0Zph06ehgt1",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 5,
+   "resources": {
+    "food": 5,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "5 starting @unit_worker/villager-china.webp@ build a @building_economy/mill.webp@ on @resource/berrybush.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:20",
+   "villager_count": 6,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_chinese/village.webp@ between mill and tc"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:40",
+   "villager_count": 7,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@@resource/resource_food.webp@ until 7"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:00",
+   "villager_count": 8,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 1,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "3 @unit_worker/villager-china.webp@ to @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:00",
+   "villager_count": 10,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ to @resource/resource_food.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:11",
+   "villager_count": 11,
+   "resources": {
+    "food": 5,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": 3
+   },
+   "notes": [
+    "3 @resource/resource_food.webp@@unit_worker/villager-china.webp@ to build @landmark_zhuxi/meditation-gardens-1.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:30",
+   "villager_count": 11,
+   "resources": {
+    "food": 4,
+    "wood": 2,
+    "gold": 3,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "Remacro and @resource/rally.webp@ @resource/resource_wood.webp@ until 7 and @building_economy/lumber-camp.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "3:30",
+   "villager_count": 16,
+   "resources": {
+    "food": 7,
+    "wood": 5,
+    "gold": 4,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Ageup vills back to @resource/resource_food.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "3:40",
+   "villager_count": 16,
+   "resources": {
+    "food": 7,
+    "wood": 6,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "2nd @unit_chinese/imperial-official.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:15",
+   "villager_count": 17,
+   "resources": {
+    "food": 8,
+    "wood": 6,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_military/stable.webp@ and 4 new @unit_cavalry/scout.webp@ for taking @resource/deer.webp@ (supervise @building_military/stable.webp@ for faster production)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:40",
+   "villager_count": 17,
+   "resources": {
+    "food": 7,
+    "wood": 7,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@technology_economy/professional-scouts.webp@ and take own deer packs first"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:22",
+   "villager_count": 20,
+   "resources": {
+    "food": 9,
+    "wood": 7,
+    "gold": 3,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@building_military/barracks.webp@ for @unit_infantry/spearman-1.webp@ (add @building_military/archery-range.webp@ & @building_technology/blacksmith.webp@@technology_military/steeled-arrow.webp@ for @unit_chinese/zhuge-nu-2.webp@ if opponent makes units)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "When @resource/deer.webp@ come in, switch @unit_worker/villager-china.webp@ food sources from @resource/sheep.webp@ to @resource/deer.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:47",
+   "villager_count": 26,
+   "resources": {
+    "food": 19,
+    "wood": 0,
+    "gold": 7,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Age up with @landmark_zhuxi/mount-lu-academy-1.webp@ with 5 @resource/resource_food.webp@@unit_worker/villager-china.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:50",
+   "villager_count": 26,
+   "resources": {
+    "food": 9,
+    "wood": 5,
+    "gold": 7,
+    "stone": 0,
+    "builder": 5
+   },
+   "notes": [
+    "Macro wood for @building_religious/monastery.webp@"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "time": "8:45",
+   "villager_count": 29,
+   "resources": {
+    "food": 17,
+    "wood": 5,
+    "gold": 7,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Get Regional Inspection Tech from @landmark_zhuxi/mount-lu-academy-1.webp@ and spam @unit_cavalry/lancer-3.webp@ with a supervised @building_military/stable.webp@"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "time": "9:25",
+   "villager_count": 32,
+   "resources": {
+    "food": 19,
+    "wood": 6,
+    "gold": 7,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_religious/monastery.webp@ and @unit_religious/monk-3.webp@"
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/UnHyHX9YQ9Y",
+ "season": "Season 12",
+ "map": "Land",
+ "strategy": null
+}

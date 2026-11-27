@@ -1,0 +1,1195 @@
+-----------------------------------------------------------------------
+-- Build Order Trainer: the panel
+--
+-- Every machine runs this for its own local player only. Nothing here
+-- changes the match (no spawning, no modifiers, no network events), so
+-- players with different builds or panel states cannot desync.
+--
+-- Build data: BOT_BUILDS from buildorder/bot_builds.scar. Each build:
+--   { civ = "english", name = "...", author = "...", source = "...",
+--     steps = { { vil = 6, pop = -1, age = 1, food = 6, wood = 0, gold = 0,
+--                 stone = 0, builder = 0, time = 0 or nil, notes = {"..."} }, ... } }
+-- vil is already the running total (the converter fills it the same way
+-- RTS Overlay does), age is 1..4.
+-----------------------------------------------------------------------
+
+BOT_MODULE = "BOTrainer"
+BOT_TICK_SECONDS = 1
+
+BOT = {
+	ui = "BOTrainerPanel",
+	is_ui_created = false,
+	-- Panel position: distance in pixels from the right and top screen edges.
+	-- Default sits below the top-right menu button. Saved on Lock.
+	pos = { x = 12, y = 70 },
+	last = {},           -- last build name per race, saved with the position
+	enabled = true,
+	player = nil,
+	race = "",
+	order = {},          -- indexes into BOT_BUILDS, own civ first
+	pick = 1,            -- position in BOT.order
+	step = 1,            -- current step (the one you are working on)
+	reached = {},        -- reached[i] = game time when step i was reached (nil = skipped / caught up)
+	catch_up = true,     -- after choosing a build: advance without recording times
+	paused = false,      -- true after < Step or choosing a build: no auto-advance until Step >
+	-- reached[i] is never cleared by < Step, so going back and forth keeps your times.
+	finished = false,
+	dc = {
+		is_visible = true,
+		is_expanded = true,
+		toggle_label = "Hide",
+		is_collapsed = false,
+		title_size = 17,
+		is_waiting = false,  -- start-paused box
+		wait_text = "",
+		pause_info = "",
+		show_summary = false,  -- Times closed by default (long builds can cover the minimap)
+		move_mode = false,
+		has_build = false,
+		title = "",
+		subtitle = "",
+		step_label = "",
+		paused = false,
+		notes = "",
+		next_notes = "",
+		-- notes as lines of word / icon pieces (see BOT_Lines)
+		note_lines = {},
+		next_lines = {},
+		summary_rows = {},
+		has_summary_rows = false,
+		summary = "",
+		-- target (t) and you (y) per column; ok = you are on target
+		t = { vil = "", food = "", wood = "", gold = "", stone = "", age = "" },
+		y = { vil = "", food = "", wood = "", gold = "", stone = "", age = "" },
+		ok = { vil = true, food = true, wood = true, gold = true, stone = true, age = true },
+		has_builder = false,
+		builder_txt = "",
+		clock = "",
+		pop_txt = "",
+		step_time = "",
+		delta = "",
+		has_delta = false,
+		late = false,
+		command = {
+			prev_build = UI_CreateCommand("BOT_Cmd_PrevBuild"),
+			next_build = UI_CreateCommand("BOT_Cmd_NextBuild"),
+			step_back = UI_CreateCommand("BOT_Cmd_StepBack"),
+			step_next = UI_CreateCommand("BOT_Cmd_StepNext"),
+			toggle = UI_CreateCommand("BOT_Cmd_Toggle"),
+			summary = UI_CreateCommand("BOT_Cmd_Summary"),
+			move = UI_CreateCommand("BOT_Cmd_Move"),
+			lock = UI_CreateCommand("BOT_Cmd_Lock"),
+			nudge_left = UI_CreateCommand("BOT_Cmd_NudgeLeft"),
+			nudge_right = UI_CreateCommand("BOT_Cmd_NudgeRight"),
+			nudge_up = UI_CreateCommand("BOT_Cmd_NudgeUp"),
+			nudge_down = UI_CreateCommand("BOT_Cmd_NudgeDown"),
+			start_game = UI_CreateCommand("BOT_Cmd_StartGame"),
+		},
+	},
+}
+
+-- RTS Overlay / aoe4guides civilization names -> Player_GetRaceName values
+-- (race names verified in the game's own scripts, e.g. cardinal.scar).
+BOT_CIV_TO_RACE = {
+	["Abbasid Dynasty"] = "abbasid",
+	["Ayyubids"] = "abbasid_ha_01",
+	["Byzantines"] = "byzantine",
+	["Chinese"] = "chinese",
+	["Delhi Sultanate"] = "sultanate",
+	["English"] = "english",
+	["French"] = "french",
+	["Golden Horde"] = "mongol_ha_gol",
+	["House of Lancaster"] = "lancaster",
+	["Holy Roman Empire"] = "hre",
+	["Japanese"] = "japanese",
+	["Jeanne d'Arc"] = "french_ha_01",
+	["Jin Dynasty"] = "jin_dynasty",
+	["Knights Templar"] = "templar",
+	["Macedonian Dynasty"] = "byzantine_ha_mac",
+	["Malians"] = "malian",
+	["Mongols"] = "mongol",
+	["Order of the Dragon"] = "hre_ha_01",
+	["Ottomans"] = "ottoman",
+	["Rus"] = "rus",
+	["Scots"] = "scots",
+	["Sengoku Daimyo"] = "japanese_ha_sen",
+	["Tughlaq Dynasty"] = "sultanate_ha_tug",
+	["Vikings"] = "vikings",
+	["Zhu Xi's Legacy"] = "chinese_ha_01",
+}
+
+BOT_AGE_NAMES = { "Dark", "Feudal", "Castle", "Imperial" }
+
+-----------------------------------------------------------------------
+-- Delegates
+-----------------------------------------------------------------------
+
+Core_RegisterModule(BOT_MODULE)
+
+function BOTrainer_OnGameSetup()
+	if UI_IsReplay() then
+		Core_UnregisterModule(BOT_MODULE)
+	end
+end
+
+function BOTrainer_Start()
+	BOT_LoadSettings()   -- panel position and last build per civ
+	BOT_Init()
+	-- The match is just starting, so step times from now on are real.
+	BOT.catch_up = false
+	BOT.paused = false
+	BOT.reached[1] = World_GetGameTime()
+	BOT_CreateUI()
+	BOT_StartPaused()
+	Rule_AddInterval(BOT_Tick, BOT_TICK_SECONDS)
+	BOT_Tick()
+end
+
+-----------------------------------------------------------------------
+-- Start paused (lobby option "Start Paused", on by default)
+--
+-- Runs on every machine at match start, with the same result everywhere
+-- (it depends only on the lobby option and the player list).
+--  * One human player (solo / vs AI): setsimpause(); Start resumes with
+--    Misc_SetSimRate(default) (the call the game's speed cheats use).
+--  * Two or more humans: Game_AddScheduledMPPause(0, 1), the multiplayer pause
+--    the game's own boon mode uses ("must be called from all human players on
+--    game initialization"); each player's Start sends Game_RequestDisableMPPause().
+-- None of this is proven outside the game's own modes yet: every call is
+-- wrapped in pcall and the panel shows what happened (dc.pause_info).
+-----------------------------------------------------------------------
+
+function BOT_OptionStartPaused()
+	local o = _match ~= nil and _match.options ~= nil and _match.options.section_starting_conditions or nil
+	if o == nil or o.option_bot_start_paused == nil then
+		return true      -- option missing (older lobby data): default is on
+	end
+	return o.option_bot_start_paused == true
+end
+
+function BOT_CountHumans()
+	local n = 0
+	for i = 1, World_GetPlayerCount() do
+		local ok, human = pcall(Player_IsHuman, World_GetPlayerAt(i))
+		if ok and human then n = n + 1 end
+	end
+	return n
+end
+
+-- The panel is drawn between simulation steps, so the freeze happens a moment
+-- after the panel is created (tested: freezing in the same step left the panel
+-- undrawn, since the next step was ~100 s away).
+BOT_FREEZE_DELAY = 0.5       -- game seconds (solo)
+BOT_MP_PAUSE_TICKS = 8       -- simulation ticks ahead (multiplayer, ~1 s)
+
+function BOT_StartPaused()
+	BOT.dc.is_waiting = false
+	if not BOT_OptionStartPaused() then return end
+	BOT.humans = BOT_CountHumans()
+	if BOT.humans >= 2 then
+		BOT.wait_mode = "mp"
+		-- Called at match start on every machine, as the docs require; the pause
+		-- itself is scheduled a few ticks ahead so the panel is drawn first.
+		local okt, ticks = pcall(World_GetGameTicks)
+		local frame = okt and (ticks + BOT_MP_PAUSE_TICKS) or 0
+		local ok, err = pcall(Game_AddScheduledMPPause, frame, 1)
+		BOT.dc.wait_text = "Game paused. Pick your build, then press Start. The game resumes when every player has pressed Start."
+		BOT.dc.pause_info = ok and ("pause scheduled at tick " .. tostring(frame)) or ("pause failed: " .. tostring(err))
+		BOT.dc.is_waiting = ok
+	else
+		BOT.wait_mode = "sp"
+		BOT.dc.wait_text = "Game paused. Pick your build, then press Start."
+		BOT.dc.pause_info = "pausing..."
+		BOT.dc.is_waiting = true
+		Rule_AddOneShot(BOT_FreezeSolo, BOT_FREEZE_DELAY)
+	end
+	BOT.pause_time = World_GetGameTime() + BOT_FREEZE_DELAY + 0.5
+end
+
+-- Solo: setsimpause is in the docs but nil in the released game (tested).
+-- Misc_SetSimRate is what the game's own speed cheats call (chatcheats.scar).
+-- The rate (BOT_PAUSE_RATE) is a slow crawl, not 0: see the note at BOT_PAUSE_RATE.
+function BOT_FreezeSolo()
+	if not BOT.dc.is_waiting then return end   -- Start already pressed
+	local ok, err = pcall(Misc_SetSimRate, BOT_PAUSE_RATE)
+	if ok then
+		BOT.frozen = true
+		local okr, rate = pcall(Misc_GetSimRate)
+		BOT.dc.pause_info = "paused, sim rate now " .. tostring(okr and rate or "?")
+	else
+		BOT.dc.pause_info = "pause failed: " .. tostring(err)
+		BOT.dc.is_waiting = false
+	end
+	BOT.pause_time = World_GetGameTime()
+	BOT_Refresh()
+end
+
+-- Near-freeze: 0.01 steps/s. Tested: panel changes only show on the next simulation
+-- step (at 0.01 nothing showed; at 0.5 clicks showed after ~2 s, too slow). So each
+-- panel click while paused releases the game for one step (BOT_WakeForRedraw), which
+-- redraws the panel, and the next step freezes it again: ~1/8 game second per click.
+-- This only helps if click handlers run immediately; if they wait for a step too,
+-- clicks will still be slow (to be tested).
+BOT_PAUSE_RATE = 0.01
+
+function BOT_DefaultRate()
+	local ok, rate = pcall(Misc_GetSimDefaultStepsPerSecond)
+	return ok and rate or 8
+end
+
+function BOT_WakeForRedraw()
+	if BOT.dc.is_waiting and BOT.wait_mode == "sp" and BOT.frozen then
+		pcall(Misc_SetSimRate, BOT_DefaultRate())
+		Rule_AddOneShot(BOT_Refreeze, 0)
+	end
+end
+
+function BOT_Refreeze()
+	if BOT.dc.is_waiting and BOT.wait_mode == "sp" then
+		pcall(Misc_SetSimRate, BOT_PAUSE_RATE)
+	end
+	BOT_Refresh()
+end
+
+function BOT_Cmd_StartGame(context)
+	local info = {}
+	if BOT.wait_mode == "mp" then
+		local ok, err = pcall(Game_RequestDisableMPPause)
+		table.insert(info, ok and "ready sent" or ("ready failed: " .. tostring(err)))
+		BOT.dc.wait_text = "Waiting for the other players to press Start..."
+	else
+		local ok1, rate = pcall(Misc_GetSimDefaultStepsPerSecond)
+		local ok2, err2 = pcall(Misc_SetSimRate, ok1 and rate or 8)
+		BOT.frozen = false
+		if not ok2 then table.insert(info, "rate failed: " .. tostring(err2)) end
+		BOT.dc.is_waiting = false
+	end
+	BOT.dc.pause_info = table.concat(info, ", ")
+	BOT_Tick()
+end
+
+-- The waiting box closes by itself once game time moves again.
+function BOT_CheckResumed()
+	-- Multiplayer only: solo closes on Start (each click there moves the clock a little).
+	if BOT.wait_mode == "mp" and BOT.dc.is_waiting and BOT.pause_time ~= nil and World_GetGameTime() > BOT.pause_time + 0.5 then
+		BOT.dc.is_waiting = false
+		BOT.dc.pause_info = ""   -- game is running: clear the status line
+	end
+end
+
+function BOTrainer_OnGameRestore()
+	BOT.is_ui_created = false
+	BOT_CreateUI()
+	BOT_Refresh()
+end
+
+function BOTrainer_OnPlayerDefeated(player, reason)
+	if player ~= nil and player.isLocal then
+		BOT.enabled = false
+		BOT.dc.is_visible = false
+		BOT_Refresh()
+	end
+end
+
+-----------------------------------------------------------------------
+-- Setup
+-----------------------------------------------------------------------
+
+function BOT_Init()
+	BOT.player = Game_GetLocalPlayer()
+	local ok, race = pcall(Player_GetRaceName, BOT.player)
+	BOT.race = (ok and race) or ""
+
+	-- Only builds for the civ you are playing.
+	BOT.order = {}
+	BOT.civ_name = BOT.race
+	for name, race in pairs(BOT_CIV_TO_RACE) do
+		if race == BOT.race then BOT.civ_name = name end
+	end
+	local builds = BOT_BUILDS or {}
+	for i, b in ipairs(builds) do
+		if BOT_CIV_TO_RACE[b.civ] == BOT.race then table.insert(BOT.order, i) end
+	end
+	BOT.own_count = #BOT.order
+	-- Start on the build you used last time with this civ (always at step 1).
+	local start = 1
+	local last = BOT.last[BOT.race]
+	for k, idx in ipairs(BOT.order) do
+		if last ~= nil and builds[idx].name == last then start = k end
+	end
+	BOT_SelectBuild(start)
+end
+
+function BOT_RememberBuild()
+	local b = BOT_CurrentBuild()
+	if b ~= nil and BOT.race ~= "" then
+		BOT.last[BOT.race] = b.name
+		BOT_SaveSettings()
+	end
+end
+
+function BOT_CurrentBuild()
+	local idx = BOT.order[BOT.pick]
+	if idx == nil then return nil end
+	return BOT_BUILDS[idx]
+end
+
+function BOT_SelectBuild(pick)
+	local n = #BOT.order
+	if n == 0 then
+		BOT.pick = 1
+	else
+		BOT.pick = ((pick - 1) % n) + 1
+	end
+	BOT.step = 1
+	BOT.progress = 1
+	BOT.shown_at = nil
+	BOT.reached = {}
+	-- Chosen in the first seconds (e.g. while paused at the start): times count from
+	-- step 1. Chosen later: catch up to your game without inventing times.
+	local now = World_GetGameTime()
+	BOT.catch_up = now > 5
+	if not BOT.catch_up then BOT.reached[1] = now end
+	BOT.paused = false   -- keep following your game (tested: pausing here looked stuck)
+	BOT.finished = false
+end
+
+-----------------------------------------------------------------------
+-- Reading the local player's state (read-only calls)
+-----------------------------------------------------------------------
+
+function BOT_ReadState()
+	local p = BOT.player
+	return {
+		time = World_GetGameTime(),
+		vil = Player_GetEntityCountByUnitType(p, "villager"),
+		pop = Player_GetCurrentPopulation(p, CT_Personnel),
+		popcap = Player_GetCurrentPopulationCap(p, CT_Personnel),
+		age = Player_GetCurrentAge(p),
+		food = Player_GetNumGatheringSquads(p, RT_Food),
+		wood = Player_GetNumGatheringSquads(p, RT_Wood),
+		gold = Player_GetNumGatheringSquads(p, RT_Gold),
+		stone = Player_GetNumGatheringSquads(p, RT_Stone),
+	}
+end
+
+-----------------------------------------------------------------------
+-- Step logic
+--
+-- Two separate things:
+--  * BOT.progress: how far your game really is. Step k is reached when it asks
+--    for more villagers or a later age than the step before and you have them,
+--    or (if it asks for nothing more) when its target time has passed. A step
+--    with neither is passed when the next step that asks for more is reached.
+--    BOT.reached[k] = the game time that happened (false = not timed: caught up
+--    after choosing a build mid-match).
+--  * BOT.step: the step shown. While following, it moves toward BOT.progress one
+--    step at a time and stays on each for a few seconds, so no step flashes by.
+--    The buttons only move the view; they never record a time.
+-----------------------------------------------------------------------
+
+BOT_DWELL = 4          -- game seconds on each step while catching up
+BOT_DWELL_FAST = 1     -- when 3 or more steps behind
+
+-- Is step k reached, given step k-1 is? Returns true / false / "next" (wait for a later step).
+function BOT_StepCondition(build, k, s)
+	local prev, st = build.steps[k - 1], build.steps[k]
+	if prev == nil or st == nil then return false end
+	if st.vil > prev.vil or st.age > prev.age then
+		return s.vil >= st.vil and s.age >= st.age
+	end
+	if st.time ~= nil then
+		return s.time >= st.time
+	end
+	return "next"
+end
+
+function BOT_UpdateProgress(build, s)
+	local n = #build.steps
+	local stamp = (not BOT.catch_up) and s.time or false
+	local k = BOT.progress + 1
+	while k <= n do
+		local c = BOT_StepCondition(build, k, s)
+		if c == true then
+			BOT.progress = k
+			if BOT.reached[k] == nil then BOT.reached[k] = stamp end
+			k = k + 1
+		elseif c == "next" then
+			-- find the next step that decides; if it is reached, everything up to it is too
+			local j = k + 1
+			local cj = "next"
+			while j <= n do
+				cj = BOT_StepCondition(build, j, s)
+				if cj ~= "next" then break end
+				j = j + 1
+			end
+			if j <= n and cj == true then
+				for m = k, j do
+					if BOT.reached[m] == nil then BOT.reached[m] = stamp end
+				end
+				BOT.progress = j
+				k = j + 1
+			else
+				break
+			end
+		else
+			break
+		end
+	end
+	BOT.catch_up = false
+end
+
+-- Which step may be shown. Build authors write a step's notes either for reaching
+-- its villager count ("7 vil: send the 1st new villager to...") or for getting there
+-- from the step before ("9 vil: next 3 villagers to gold"). To suit both, step k is
+-- shown once step k-1 is reached and you are past it: one villager more than step
+-- k-1 asks for, its target time has passed (same villager count), or right away
+-- (same count, no time). Times are still recorded only when step k itself is reached.
+function BOT_ViewLimit(build, s)
+	local k = BOT.progress + 1
+	local st, prev = build.steps[k], build.steps[k - 1]
+	if st == nil or prev == nil then return BOT.progress end
+	if st.vil > prev.vil then
+		return (s.vil > prev.vil) and k or BOT.progress
+	end
+	if st.time ~= nil then
+		return (s.time >= st.time) and k or BOT.progress
+	end
+	return k
+end
+
+function BOT_Advance(build, s)
+	BOT_UpdateProgress(build, s)
+	if BOT.paused then return end
+	local limit = BOT_ViewLimit(build, s)
+	if BOT.step < limit then
+		local behind = limit - BOT.step
+		local dwell = (behind >= 3) and BOT_DWELL_FAST or BOT_DWELL
+		if BOT.shown_at == nil or s.time - BOT.shown_at >= dwell then
+			BOT.step = BOT.step + 1
+			BOT.shown_at = s.time
+		end
+	end
+	if BOT.step >= #build.steps then
+		BOT.finished = true
+	end
+end
+
+-----------------------------------------------------------------------
+-- Formatting
+-----------------------------------------------------------------------
+
+function BOT_FormatTime(sec)
+	if not sec then return "-" end
+	sec = math.floor(sec + 0.5)
+	return string.format("%d:%02d", sec // 60, sec % 60)
+end
+
+-- "~" marks a target time the author did not state (estimated like aoe4guides.com does).
+function BOT_FormatTarget(st)
+	if st.time == nil then return "-" end
+	return (st.est and "~" or "") .. BOT_FormatTime(st.time)
+end
+
+function BOT_FormatDelta(d)
+	if d == nil then return "" end
+	d = math.floor(d + 0.5)
+	local sign = (d >= 0) and "+" or "-"
+	d = math.abs(d)
+	return string.format("%s%d:%02d", sign, d // 60, d % 60)
+end
+
+function BOT_AgeName(a)
+	return BOT_AGE_NAMES[a] or tostring(a)
+end
+
+function BOT_Split(t)
+	local s = string.format("F %d  W %d  G %d  S %d", t.food or 0, t.wood or 0, t.gold or 0, t.stone or 0)
+	if t.builder ~= nil and t.builder > 0 then
+		s = s .. string.format("  build %d", t.builder)
+	end
+	return s
+end
+
+-- Notes as a list of lines; each line a list of pieces { is_text, text, is_icon, icon }.
+-- step.segs comes from the converter ({ t = "word" } / { i = "icons/..." }); builds made
+-- before icons existed only have step.notes, which are split into words.
+BOT_ICON_ROOT = "pack://application:,,,/WPFGUI;component/"
+BOT_ICON_DUMMY = BOT_ICON_ROOT .. "icons/shared/elapsed_time_icon.png"  -- valid path for hidden images
+
+function BOT_Lines(step)
+	local lines = {}
+	if step == nil then return lines end
+	local src = step.segs
+	if src == nil then
+		src = {}
+		for _, n in ipairs(step.notes or {}) do
+			local line = {}
+			for w in string.gmatch(n, "%S+") do table.insert(line, { t = w }) end
+			table.insert(src, line)
+		end
+	end
+	for _, note in ipairs(src) do
+		local segs = {}
+		for _, p in ipairs(note) do
+			if p.i ~= nil then
+				local age = string.find(p.i, "images/fe/icon_age", 1, true) ~= nil
+				table.insert(segs, { is_text = false, text = "", is_icon = not age, is_age = age, icon = BOT_ICON_ROOT .. p.i .. ".png" })
+			else
+				table.insert(segs, { is_text = true, text = p.t or "", is_icon = false, is_age = false, icon = BOT_ICON_DUMMY })
+			end
+		end
+		table.insert(lines, { segs = segs })
+	end
+	return lines
+end
+
+-- XAML for a list of note lines that wrap between words and icons (same list
+-- binding pattern as the game's campaignpanel.scar ItemsControls).
+function BOT_XamlLines(bind, font, icon, color, margin)
+	return string.format([[
+						<ItemsControl Margin="%s" ItemsSource="{Binding [%s]}" IsTabStop="False">
+							<ItemsControl.ItemTemplate>
+								<DataTemplate>
+									<ItemsControl ItemsSource="{Binding [segs]}" IsTabStop="False" Margin="0,1">
+										<ItemsControl.ItemsPanel>
+											<ItemsPanelTemplate>
+												<WrapPanel Orientation="Horizontal" />
+											</ItemsPanelTemplate>
+										</ItemsControl.ItemsPanel>
+										<ItemsControl.ItemTemplate>
+											<DataTemplate>
+												<Grid Margin="0,0,4,0" VerticalAlignment="Center">
+													<TextBlock VerticalAlignment="Center" Style="{StaticResource HUDGray80ParagraphTextBlock14ptStyle}"
+															   FontSize="%d" Foreground="%s" Text="{Binding [text]}"
+															   Visibility="{Binding [is_text], Converter={StaticResource BoolToVis}}" />
+													<Image Width="%d" Height="%d" VerticalAlignment="Center" Source="{Binding [icon]}"
+														   Visibility="{Binding [is_icon], Converter={StaticResource BoolToVis}}" />
+													<!-- Age I-IV icons have no padding, so they are drawn smaller to match -->
+													<Image Width="%d" Height="%d" VerticalAlignment="Center" Source="{Binding [icon]}"
+														   Visibility="{Binding [is_age], Converter={StaticResource BoolToVis}}" />
+												</Grid>
+											</DataTemplate>
+										</ItemsControl.ItemTemplate>
+									</ItemsControl>
+								</DataTemplate>
+							</ItemsControl.ItemTemplate>
+						</ItemsControl>]], margin, bind, font, color, icon, icon, math.floor(icon * 0.6), math.floor(icon * 0.6))
+end
+
+function BOT_JoinNotes(step)
+	if step == nil or step.notes == nil or #step.notes == 0 then return "" end
+	return "- " .. table.concat(step.notes, "\n- ")
+end
+
+-- Times table: one row per step that has a target time or a recorded time.
+-- Rows go to dc.summary_rows (a grid with fixed columns); dc.summary keeps a text copy.
+function BOT_BuildSummary(build)
+	local rows, lines = {}, { "Step   Target   You     +/-" }
+	for i, st in ipairs(build.steps) do
+		local got = BOT.reached[i] or nil      -- false (not timed) shows as "-"
+		if st.time ~= nil or got ~= nil then
+			local delta = nil
+			if st.time ~= nil and got ~= nil then delta = got - st.time end
+			local row = {
+				step = string.format("%d (%d vil)", i, st.vil),
+				target = BOT_FormatTarget(st),
+				you = BOT_FormatTime(got),
+				delta = BOT_FormatDelta(delta),
+				late = delta ~= nil and delta > 0,
+				current = (i == BOT.step),
+			}
+			table.insert(rows, row)
+			table.insert(lines, row.step .. "   " .. row.target .. "   " .. row.you .. "   " .. row.delta)
+		end
+	end
+	BOT.dc.summary_rows = rows
+	BOT.dc.has_summary_rows = #rows > 0
+	if #rows == 0 then
+		table.insert(lines, "This build has no target times.")
+	end
+	return table.concat(lines, "\n")
+end
+
+-----------------------------------------------------------------------
+-- Tick
+-----------------------------------------------------------------------
+
+function BOT_Tick()
+	if not BOT.enabled then return end
+	local ok, err = pcall(BOT_TickBody)
+	if not ok then
+		-- Local display only: show the problem instead of spamming script errors.
+		BOT.dc.subtitle = "Trainer error: " .. tostring(err)
+		BOT_Refresh()
+	end
+end
+
+BOT_ROMAN = { "I", "II", "III", "IV" }
+
+-- Title font size so the whole name fits on one line. The title style renders in capitals;
+-- measured in-game: a 35-character name at 17pt is about 410 px wide (~0.69 x size per
+-- character), and the title row has about 330 px.
+function BOT_TitleSize(name)
+	local n = math.max(1, string.len(name or ""))
+	local size = math.floor(330 / (0.7 * n))
+	return math.max(10, math.min(17, size)) + 0.0
+end
+
+function BOT_FillYou(dc, s)
+	dc.y.vil, dc.y.food, dc.y.wood = tostring(s.vil), tostring(s.food), tostring(s.wood)
+	dc.y.gold, dc.y.stone, dc.y.age = tostring(s.gold), tostring(s.stone), BOT_ROMAN[s.age] or tostring(s.age)
+	dc.clock = BOT_FormatTime(s.time)
+	dc.pop_txt = string.format("Pop %d/%d", s.pop, s.popcap)
+end
+
+function BOT_TickBody()
+	local build = BOT_CurrentBuild()
+	local dc = BOT.dc
+	local s = BOT_ReadState()
+	BOT_CheckResumed()
+	BOT_FillYou(dc, s)
+
+	if build == nil then
+		dc.has_build = false
+		dc.title = "Build Order Trainer"
+		dc.title_size = 17
+		dc.subtitle = "No build orders for " .. (BOT.civ_name or "this civ") .. " in this mod."
+		dc.step_label, dc.notes, dc.next_notes, dc.summary, dc.step_time, dc.delta = "", "", "", "", "", ""
+		dc.has_delta, dc.has_builder, dc.paused = false, false, false
+		dc.note_lines, dc.next_lines = {}, {}
+		BOT_Refresh()
+		return
+	end
+	dc.has_build = true
+
+	BOT_Advance(build, s)
+
+	local st = build.steps[BOT.step]
+	local nxt = build.steps[BOT.step + 1]
+	local own = (BOT.pick <= BOT.own_count)
+
+	dc.title = build.name
+	dc.title_size = BOT_TitleSize(build.name)
+	dc.subtitle = string.format("%s%s  -  build %d of %d", build.civ, own and "" or " (not your civ)", BOT.pick, #BOT.order)
+	dc.step_label = string.format("STEP %d / %d", BOT.step, #build.steps)
+	dc.paused = BOT.paused
+
+	-- Target vs you
+	dc.t.vil, dc.t.food, dc.t.wood = tostring(st.vil), tostring(st.food), tostring(st.wood)
+	dc.t.gold, dc.t.stone, dc.t.age = tostring(st.gold), tostring(st.stone), BOT_ROMAN[st.age] or tostring(st.age)
+	dc.ok.vil = s.vil >= st.vil
+	dc.ok.age = s.age >= st.age
+	for _, r in ipairs({ "food", "wood", "gold", "stone" }) do
+		dc.ok[r] = math.abs(s[r] - st[r]) <= 1
+	end
+	dc.has_builder = (st.builder or 0) > 0
+	dc.builder_txt = dc.has_builder and string.format("+ %d building", st.builder) or ""
+	if st.pop ~= nil and st.pop >= 0 then
+		dc.pop_txt = dc.pop_txt .. string.format("   (target %d)", st.pop)
+	end
+
+	-- Times
+	-- "target" = when the build reaches this step's villager count; "you" = when your
+	-- game actually got there. Green only when on time or early.
+	local parts = {}
+	local got = BOT.reached[BOT.step]
+	if st.time ~= nil then table.insert(parts, "target " .. BOT_FormatTarget(st)) end
+	if got then table.insert(parts, "you " .. BOT_FormatTime(got)) end
+	dc.step_time = table.concat(parts, "   ")
+	if st.time ~= nil and got then
+		local d = got - st.time
+		dc.delta = BOT_FormatDelta(d)
+		dc.has_delta = true
+		dc.late = d > 0
+	else
+		dc.delta, dc.has_delta, dc.late = "", false, false
+	end
+
+	dc.notes = BOT_JoinNotes(st)
+	dc.note_lines = BOT_Lines(st)
+	if nxt ~= nil then
+		local by = (nxt.time ~= nil) and (" by " .. BOT_FormatTime(nxt.time)) or ""
+		dc.next_notes = string.format("NEXT  %d vil, Age %s%s:", nxt.vil, BOT_ROMAN[nxt.age] or "?", by)
+		dc.next_lines = BOT_Lines(nxt)
+	else
+		dc.next_notes = "Last step."
+		dc.next_lines = {}
+	end
+	dc.summary = BOT_BuildSummary(build)
+
+	BOT_Refresh()
+end
+
+-----------------------------------------------------------------------
+-- Buttons (local only)
+-----------------------------------------------------------------------
+
+function BOT_Cmd_PrevBuild(context)
+	BOT_WakeForRedraw()
+	BOT_SelectBuild(BOT.pick - 1)
+	BOT_RememberBuild()
+	BOT_Tick()
+end
+
+function BOT_Cmd_NextBuild(context)
+	BOT_WakeForRedraw()
+	BOT_SelectBuild(BOT.pick + 1)
+	BOT_RememberBuild()
+	BOT_Tick()
+end
+
+function BOT_Cmd_StepBack(context)
+	BOT_WakeForRedraw()
+	-- Pause, or auto-advance would jump straight back to where your game is.
+	BOT.paused = true
+	if BOT.step > 1 then
+		BOT.step = BOT.step - 1
+	end
+	BOT_Tick()
+end
+
+-- Moves one step forward and resumes following your game.
+function BOT_Cmd_StepNext(context)
+	BOT_WakeForRedraw()
+	local build = BOT_CurrentBuild()
+	BOT.paused = false
+	if build ~= nil and BOT.step < #build.steps then
+		BOT.step = BOT.step + 1      -- view only: times come from your real progress
+		BOT.shown_at = World_GetGameTime()
+	end
+	BOT_Tick()
+end
+
+function BOT_Cmd_Toggle(context)
+	BOT_WakeForRedraw()
+	BOT.dc.is_expanded = not BOT.dc.is_expanded
+	BOT.dc.toggle_label = BOT.dc.is_expanded and "Hide" or "Show"
+	BOT.dc.is_collapsed = not BOT.dc.is_expanded
+	BOT_Refresh()
+end
+
+function BOT_Cmd_Summary(context)
+	BOT_WakeForRedraw()
+	BOT.dc.show_summary = not BOT.dc.show_summary
+	BOT_Refresh()
+end
+
+-----------------------------------------------------------------------
+-- Moving the panel
+--
+-- Script UI gets button clicks but no mouse positions, so the panel moves
+-- in steps with arrow buttons. The panel is rebuilt at the new margin
+-- (UI_Remove + UI_AddChild, the same way the game's own modes replace
+-- their panels). Lock hides the arrows and saves the position.
+-----------------------------------------------------------------------
+
+BOT_NUDGE = 40
+BOT_SETTINGS_ID = "BuildOrderTrainerSettings"
+BOT_SETTINGS_VERSION = 1
+
+-- Saved the same way the game saves its training tips (training.scar):
+-- Game_StoreTableData + Game_SaveBinaryDataStore. Local file only; never
+-- affects the match. pcall: if saving is unavailable we just keep the default.
+function BOT_LoadSettings()
+	pcall(function()
+		Game_LoadBinaryDataStore(BOT_SETTINGS_ID, "", BOT_SETTINGS_VERSION)
+		local t = Game_RetrieveTableData(BOT_SETTINGS_ID, false)
+		if type(t) == "table" and type(t.x) == "number" and type(t.y) == "number" then
+			BOT.pos.x = math.max(0, math.floor(t.x))
+			BOT.pos.y = math.max(0, math.floor(t.y))
+		end
+		if type(t) == "table" and type(t.last) == "table" then
+			for race, name in pairs(t.last) do
+				if type(race) == "string" and type(name) == "string" then BOT.last[race] = name end
+			end
+		end
+	end)
+end
+
+function BOT_SaveSettings()
+	pcall(function()
+		Game_StoreTableData(BOT_SETTINGS_ID, { x = BOT.pos.x, y = BOT.pos.y, last = BOT.last })
+		Game_SaveBinaryDataStore(BOT_SETTINGS_ID, "", BOT_SETTINGS_VERSION)
+	end)
+end
+
+function BOT_RebuildUI()
+	if BOT.is_ui_created then
+		UI_Remove(BOT.ui)
+		BOT.is_ui_created = false
+	end
+	BOT_CreateUI()
+	BOT_Refresh()
+end
+
+function BOT_Nudge(dx, dy)
+	-- x/y are distances from the right/top edges: moving right lowers x.
+	BOT.pos.x = math.max(0, BOT.pos.x - dx)
+	BOT.pos.y = math.max(0, BOT.pos.y + dy)
+	BOT_RebuildUI()
+end
+
+function BOT_Cmd_Move(context)
+	BOT.dc.move_mode = not BOT.dc.move_mode
+	BOT_Refresh()
+end
+
+function BOT_Cmd_Lock(context)
+	BOT.dc.move_mode = false
+	BOT_SaveSettings()
+	BOT_Refresh()
+end
+
+function BOT_Cmd_NudgeLeft(context) BOT_Nudge(-BOT_NUDGE, 0) end
+function BOT_Cmd_NudgeRight(context) BOT_Nudge(BOT_NUDGE, 0) end
+function BOT_Cmd_NudgeUp(context) BOT_Nudge(0, -BOT_NUDGE) end
+function BOT_Cmd_NudgeDown(context) BOT_Nudge(0, BOT_NUDGE) end
+
+-----------------------------------------------------------------------
+-- UI
+-----------------------------------------------------------------------
+
+function BOT_Refresh()
+	if BOT.is_ui_created then
+		UI_SetDataContext(BOT.ui, BOT.dc)
+	end
+end
+
+-- One value cell. With ok_key its colour follows dc.ok[key]: green on target, orange off.
+function BOT_XamlCell(col, row, bind, ok_key)
+	if ok_key == nil then
+		return string.format([[
+								<TextBlock Grid.Column="%d" Grid.Row="%d" Text="{Binding %s}" HorizontalAlignment="Center" Style="{StaticResource BotValue}" Foreground="#FFC8CCD4" />]], col, row, bind)
+	end
+	return string.format([[
+								<TextBlock Grid.Column="%d" Grid.Row="%d" Text="{Binding %s}" HorizontalAlignment="Center">
+									<TextBlock.Style>
+										<Style TargetType="TextBlock" BasedOn="{StaticResource BotValue}">
+											<Setter Property="Foreground" Value="#FFE89A3C" />
+											<Style.Triggers>
+												<DataTrigger Binding="{Binding [ok][%s]}" Value="True">
+													<Setter Property="Foreground" Value="#FF8FD17E" />
+												</DataTrigger>
+											</Style.Triggers>
+										</Style>
+									</TextBlock.Style>
+								</TextBlock>]], col, row, bind, ok_key)
+end
+
+-- Icons: same pack path scheme the game's scripts use (e.g. icons/resources/resource_food_icon.png
+-- is ui/icons/resources/resource_food_icon in UIArt.sga).
+function BOT_XamlTable()
+	local icons = {
+		"icons/caster_mode/balance_panel/villager_count",
+		"icons/resources/resource_food_icon",
+		"icons/resources/resource_wood_icon",
+		"icons/resources/resource_gold_icon",
+		"icons/resources/resource_stone_icon",
+	}
+	local keys = { "vil", "food", "wood", "gold", "stone", "age" }
+	local x = {}
+	for i, path in ipairs(icons) do
+		table.insert(x, string.format([[
+								<Image Grid.Column="%d" Grid.Row="0" Width="26" Height="26" HorizontalAlignment="Center" Source="pack://application:,,,/WPFGUI;component/%s.png" />]], i, path))
+	end
+	table.insert(x, [[
+								<TextBlock Grid.Column="6" Grid.Row="0" Text="Age" HorizontalAlignment="Center" VerticalAlignment="Center" Style="{StaticResource BotLabel}" />
+								<TextBlock Grid.Column="0" Grid.Row="1" Text="Target" VerticalAlignment="Center" Style="{StaticResource BotLabel}" />
+								<TextBlock Grid.Column="0" Grid.Row="2" Text="You" VerticalAlignment="Center" Style="{StaticResource BotLabel}" />]])
+	for i, k in ipairs(keys) do
+		table.insert(x, BOT_XamlCell(i, 1, "[t][" .. k .. "]", nil))
+		table.insert(x, BOT_XamlCell(i, 2, "[y][" .. k .. "]", k))
+	end
+	return table.concat(x, "\n")
+end
+
+function BOT_CreateUI()
+	if BOT.is_ui_created then return end
+
+	local xaml = [[<Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+		xmlns:esUtility="clr-namespace:WPFGUI.Shared.Utility;assembly=EngineUI"
+		HorizontalAlignment="Right"
+		VerticalAlignment="Top"
+		Margin="]] .. string.format("0,%d,%d,0", BOT.pos.y, BOT.pos.x) .. [["
+		Width="400"
+		SnapsToDevicePixels="True"
+		Visibility="{Binding [is_visible], Converter={StaticResource BoolToVis}}">
+	<Grid.Resources>
+		<ResourceDictionary>
+			<ResourceDictionary.MergedDictionaries>
+				<ResourceDictionary Source="pack://application:,,,ui/Resources/HUDResources.xaml" />
+			</ResourceDictionary.MergedDictionaries>
+			<Style x:Key="BotLabel" TargetType="TextBlock" BasedOn="{StaticResource HUDGray80ParagraphTextBlock14ptStyle}">
+				<Setter Property="FontSize" Value="13" />
+			</Style>
+			<Style x:Key="BotValue" TargetType="TextBlock" BasedOn="{StaticResource HUDGray80ParagraphTextBlock14ptStyle}">
+				<Setter Property="FontSize" Value="17" />
+				<Setter Property="FontWeight" Value="Bold" />
+			</Style>
+			<Style x:Key="BotSeparator" TargetType="Rectangle">
+				<Setter Property="Fill" Value="#616C8C" />
+				<Setter Property="Height" Value="1.2" />
+				<Setter Property="Margin" Value="0,6" />
+			</Style>
+			<Style x:Key="BotSmallLabel" TargetType="TextBlock" BasedOn="{StaticResource HUDGray80ParagraphTextBlock14ptStyle}">
+				<Setter Property="FontSize" Value="11" />
+			</Style>
+			<!-- HUD-style button (based on AGS's DiplomacyResourceButtonStyle, sized for text) -->
+			<Style x:Key="BotButton" TargetType="Button">
+				<Setter Property="SnapsToDevicePixels" Value="true" />
+				<Setter Property="OverridesDefaultStyle" Value="true" />
+				<Setter Property="MinWidth" Value="34" />
+				<Setter Property="Height" Value="28" />
+				<Setter Property="Margin" Value="4,0,0,0" />
+				<Setter Property="esUtility:AudioAttachedProperty.PreviewMouseLeftButtonUpSound" Value="sfx_ui_hud_inGame_button_play" />
+				<Setter Property="Template">
+					<Setter.Value>
+						<ControlTemplate TargetType="Button">
+							<Grid>
+								<Border Background="{DynamicResource TertiaryColorLightBrush}" BorderBrush="#FF616C8C" BorderThickness="1" />
+								<Rectangle Fill="#33505050" />
+								<Rectangle Name="Rollover" Fill="{StaticResource ButtonHighlightBrush}" Visibility="Collapsed" />
+								<Rectangle Name="Pressed" Fill="#FF93BED7" Opacity="0.5" Visibility="Collapsed" />
+								<ContentPresenter Margin="10,0" HorizontalAlignment="Center" VerticalAlignment="Center" />
+							</Grid>
+							<ControlTemplate.Triggers>
+								<Trigger Property="IsMouseOver" Value="true">
+									<Setter TargetName="Rollover" Property="Visibility" Value="Visible" />
+								</Trigger>
+								<Trigger Property="IsPressed" Value="true">
+									<Setter TargetName="Pressed" Property="Visibility" Value="Visible" />
+								</Trigger>
+							</ControlTemplate.Triggers>
+						</ControlTemplate>
+					</Setter.Value>
+				</Setter>
+			</Style>
+			<Style x:Key="BotSmallButton" TargetType="Button" BasedOn="{StaticResource BotButton}">
+				<Setter Property="MinWidth" Value="0" />
+				<Setter Property="Height" Value="20" />
+				<Setter Property="Margin" Value="3,0,0,0" />
+			</Style>
+		</ResourceDictionary>
+	</Grid.Resources>
+	<ContentControl Template="{StaticResource CanvasTertiaryVerticalGradientBackgroundBox}">
+		<ContentControl Template="{StaticResource TexturedTertiaryThickDoubleBorders}">
+			<StackPanel Orientation="Vertical" Margin="6,0,6,6">
+				<!-- Title: font size set from its length so it fits (BOT_TitleSize) -->
+				<Grid Margin="0,-4,0,0">
+					<Grid.ColumnDefinitions>
+						<ColumnDefinition Width="*" />
+						<ColumnDefinition Width="Auto" />
+					</Grid.ColumnDefinitions>
+					<TextBlock Grid.Column="0" VerticalAlignment="Center" TextTrimming="CharacterEllipsis"
+							   Style="{StaticResource HUDPrimaryColorGradientVerticalSubtitleTextBlock14ptStyle}"
+							   FontSize="{Binding [title_size]}" Text="{Binding [title]}" />
+					<!-- Only while hidden: the Show button (the button row is hidden with the rest) -->
+					<Button Grid.Column="1" Style="{StaticResource BotSmallButton}" Command="{Binding [command][toggle]}"
+							Visibility="{Binding [is_collapsed], Converter={StaticResource BoolToVis}}">
+						<TextBlock Style="{StaticResource BotSmallLabel}" Text="Show" />
+					</Button>
+				</Grid>
+				<!-- Move mode: nudge the panel, then Lock (position is remembered) -->
+				<StackPanel Orientation="Horizontal" Margin="0,6,0,0" HorizontalAlignment="Right"
+							Visibility="{Binding [move_mode], Converter={StaticResource BoolToVis}}">
+					<TextBlock VerticalAlignment="Center" Margin="0,0,4,0" Style="{StaticResource BotLabel}" Text="Move panel" />
+					<Button Style="{StaticResource BotButton}" Command="{Binding [command][nudge_left]}"><TextBlock Style="{StaticResource BotLabel}" Text="&lt;" /></Button>
+					<Button Style="{StaticResource BotButton}" Command="{Binding [command][nudge_up]}"><TextBlock Style="{StaticResource BotLabel}" Text="^" /></Button>
+					<Button Style="{StaticResource BotButton}" Command="{Binding [command][nudge_down]}"><TextBlock Style="{StaticResource BotLabel}" Text="v" /></Button>
+					<Button Style="{StaticResource BotButton}" Command="{Binding [command][nudge_right]}"><TextBlock Style="{StaticResource BotLabel}" Text="&gt;" /></Button>
+					<Button Style="{StaticResource BotButton}" Margin="10,0,0,0" Command="{Binding [command][lock]}"><TextBlock Style="{StaticResource BotLabel}" Text="Lock" /></Button>
+				</StackPanel>
+				<StackPanel Orientation="Vertical" Visibility="{Binding [is_expanded], Converter={StaticResource BoolToVis}}">
+					<Grid Margin="0,4,0,0">
+						<Grid.ColumnDefinitions>
+							<ColumnDefinition Width="*" />
+							<ColumnDefinition Width="Auto" />
+							<ColumnDefinition Width="Auto" />
+						</Grid.ColumnDefinitions>
+						<TextBlock Grid.Column="0" VerticalAlignment="Center" Style="{StaticResource BotLabel}" Text="{Binding [subtitle]}" />
+						<Button Grid.Column="1" Style="{StaticResource BotSmallButton}" Command="{Binding [command][prev_build]}">
+							<TextBlock Style="{StaticResource BotLabel}" Text="&lt;" />
+						</Button>
+						<Button Grid.Column="2" Style="{StaticResource BotSmallButton}" Command="{Binding [command][next_build]}">
+							<TextBlock Style="{StaticResource BotLabel}" Text="&gt;" />
+						</Button>
+					</Grid>
+					<Rectangle Style="{StaticResource BotSeparator}" />
+
+					<!-- Start paused: shown until the game runs again -->
+					<StackPanel Orientation="Vertical" Margin="0,0,0,6" Visibility="{Binding [is_waiting], Converter={StaticResource BoolToVis}}">
+						<TextBlock TextWrapping="Wrap" Style="{StaticResource HUDGray80ParagraphTextBlock14ptStyle}" FontSize="15"
+								   Foreground="#FFF2C94C" Text="{Binding [wait_text]}" />
+						<Button Margin="0,6,0,0" HorizontalAlignment="Left" Height="32" Style="{StaticResource BotButton}" Command="{Binding [command][start_game]}">
+							<TextBlock Style="{StaticResource BotValue}" Foreground="#FFF2F2F2" Text="Start" />
+						</Button>
+					</StackPanel>
+					<TextBlock Margin="0,0,0,4" Style="{StaticResource BotSmallLabel}" Foreground="#FF7F8799" Text="{Binding [pause_info]}" />
+
+					<StackPanel Orientation="Vertical" Visibility="{Binding [has_build], Converter={StaticResource BoolToVis}}">
+						<!-- Step and what to do -->
+						<StackPanel Orientation="Horizontal">
+							<TextBlock Style="{StaticResource HUDPrimaryColorGradientVerticalSubtitleTextBlock14ptStyle}" Text="{Binding [step_label]}" />
+						</StackPanel>
+]] .. BOT_XamlLines("note_lines", 16, 32, "#FFF2F2F2", "0,4,0,0") .. [[
+						<Rectangle Style="{StaticResource BotSeparator}" />
+
+						<!-- Target vs you -->
+						<Grid>
+							<Grid.ColumnDefinitions>
+								<ColumnDefinition Width="60" />
+								<ColumnDefinition Width="*" />
+								<ColumnDefinition Width="*" />
+								<ColumnDefinition Width="*" />
+								<ColumnDefinition Width="*" />
+								<ColumnDefinition Width="*" />
+								<ColumnDefinition Width="*" />
+							</Grid.ColumnDefinitions>
+							<Grid.RowDefinitions>
+								<RowDefinition Height="30" />
+								<RowDefinition Height="Auto" />
+								<RowDefinition Height="Auto" />
+							</Grid.RowDefinitions>
+]] .. BOT_XamlTable() .. [[
+
+						</Grid>
+						<TextBlock HorizontalAlignment="Right" Style="{StaticResource BotLabel}" Text="{Binding [builder_txt]}"
+								   Visibility="{Binding [has_builder], Converter={StaticResource BoolToVis}}" />
+						<Rectangle Style="{StaticResource BotSeparator}" />
+
+						<!-- Time -->
+						<Grid>
+							<Grid.ColumnDefinitions>
+								<ColumnDefinition Width="Auto" />
+								<ColumnDefinition Width="Auto" />
+								<ColumnDefinition Width="*" />
+								<ColumnDefinition Width="Auto" />
+							</Grid.ColumnDefinitions>
+							<Image Grid.Column="0" Width="22" Height="22" VerticalAlignment="Center"
+								   Source="pack://application:,,,/WPFGUI;component/icons/shared/elapsed_time_icon.png" />
+							<TextBlock Grid.Column="1" Margin="6,0,0,0" VerticalAlignment="Center" Style="{StaticResource BotValue}" Foreground="#FFF2F2F2" Text="{Binding [clock]}" />
+							<TextBlock Grid.Column="2" Margin="12,0,0,0" VerticalAlignment="Center" Style="{StaticResource BotLabel}" FontSize="15" Foreground="#FFE0E3EA" Text="{Binding [step_time]}" />
+							<TextBlock Grid.Column="3" VerticalAlignment="Center" Text="{Binding [delta]}"
+									   Visibility="{Binding [has_delta], Converter={StaticResource BoolToVis}}">
+								<TextBlock.Style>
+									<Style TargetType="TextBlock" BasedOn="{StaticResource BotValue}">
+										<Setter Property="Foreground" Value="#FF8FD17E" />
+										<Style.Triggers>
+											<DataTrigger Binding="{Binding [late]}" Value="True">
+												<Setter Property="Foreground" Value="#FFE89A3C" />
+											</DataTrigger>
+										</Style.Triggers>
+									</Style>
+								</TextBlock.Style>
+							</TextBlock>
+						</Grid>
+
+						<!-- Next step -->
+						<TextBlock Margin="0,8,0,0" TextWrapping="Wrap" Style="{StaticResource BotLabel}" Foreground="#FF9AA3B5" Text="{Binding [next_notes]}" />
+]] .. BOT_XamlLines("next_lines", 13, 24, "#FF9AA3B5", "0,2,0,0") .. [[
+
+						<!-- Controls -->
+						<Grid Margin="0,10,0,0">
+							<Grid.ColumnDefinitions>
+								<ColumnDefinition Width="Auto" />
+								<ColumnDefinition Width="Auto" />
+								<ColumnDefinition Width="*" />
+								<ColumnDefinition Width="Auto" />
+							</Grid.ColumnDefinitions>
+							<Button Grid.Column="0" Margin="0" Style="{StaticResource BotButton}" Command="{Binding [command][step_back]}">
+								<TextBlock Style="{StaticResource BotLabel}" Text="&lt; Step" />
+							</Button>
+							<Button Grid.Column="1" Style="{StaticResource BotButton}" Command="{Binding [command][step_next]}">
+								<TextBlock Style="{StaticResource BotLabel}" Text="Step &gt;" />
+							</Button>
+							<StackPanel Grid.Column="2" Orientation="Horizontal" HorizontalAlignment="Center">
+								<Button Style="{StaticResource BotButton}" Command="{Binding [command][move]}">
+									<TextBlock Style="{StaticResource BotLabel}" Text="Move" />
+								</Button>
+								<Button Style="{StaticResource BotButton}" Command="{Binding [command][toggle]}">
+									<TextBlock Style="{StaticResource BotLabel}" Text="Hide" />
+								</Button>
+							</StackPanel>
+							<Button Grid.Column="3" Style="{StaticResource BotButton}" Command="{Binding [command][summary]}">
+								<TextBlock Style="{StaticResource BotLabel}" Text="Times" />
+							</Button>
+						</Grid>
+						<StackPanel Orientation="Vertical" Visibility="{Binding [show_summary], Converter={StaticResource BoolToVis}}">
+							<Rectangle Style="{StaticResource BotSeparator}" />
+							<!-- Times table: fixed columns so values sit under their headings -->
+							<Grid>
+								<Grid.ColumnDefinitions>
+									<ColumnDefinition Width="110" />
+									<ColumnDefinition Width="70" />
+									<ColumnDefinition Width="70" />
+									<ColumnDefinition Width="*" />
+								</Grid.ColumnDefinitions>
+								<TextBlock Grid.Column="0" Style="{StaticResource BotLabel}" Foreground="#FF9AA3B5" Text="Step" />
+								<TextBlock Grid.Column="1" Style="{StaticResource BotLabel}" Foreground="#FF9AA3B5" Text="Target" />
+								<TextBlock Grid.Column="2" Style="{StaticResource BotLabel}" Foreground="#FF9AA3B5" Text="You" />
+								<TextBlock Grid.Column="3" Style="{StaticResource BotLabel}" Foreground="#FF9AA3B5" Text="+/-" />
+							</Grid>
+							<ItemsControl ItemsSource="{Binding [summary_rows]}" IsTabStop="False">
+								<ItemsControl.ItemTemplate>
+									<DataTemplate>
+										<Grid>
+											<Grid.ColumnDefinitions>
+												<ColumnDefinition Width="110" />
+												<ColumnDefinition Width="70" />
+												<ColumnDefinition Width="70" />
+												<ColumnDefinition Width="*" />
+											</Grid.ColumnDefinitions>
+											<TextBlock Grid.Column="0" Text="{Binding [step]}">
+												<TextBlock.Style>
+													<Style TargetType="TextBlock" BasedOn="{StaticResource BotLabel}">
+														<Style.Triggers>
+															<DataTrigger Binding="{Binding [current]}" Value="True">
+																<Setter Property="Foreground" Value="#FFF2C94C" />
+															</DataTrigger>
+														</Style.Triggers>
+													</Style>
+												</TextBlock.Style>
+											</TextBlock>
+											<TextBlock Grid.Column="1" Style="{StaticResource BotLabel}" Text="{Binding [target]}" />
+											<TextBlock Grid.Column="2" Style="{StaticResource BotLabel}" Text="{Binding [you]}" />
+											<TextBlock Grid.Column="3" Text="{Binding [delta]}">
+												<TextBlock.Style>
+													<Style TargetType="TextBlock" BasedOn="{StaticResource BotLabel}">
+														<Setter Property="Foreground" Value="#FF8FD17E" />
+														<Style.Triggers>
+															<DataTrigger Binding="{Binding [late]}" Value="True">
+																<Setter Property="Foreground" Value="#FFE89A3C" />
+															</DataTrigger>
+														</Style.Triggers>
+													</Style>
+												</TextBlock.Style>
+											</TextBlock>
+										</Grid>
+									</DataTemplate>
+								</ItemsControl.ItemTemplate>
+							</ItemsControl>
+							<TextBlock Text="This build has no target times.">
+								<TextBlock.Style>
+									<Style TargetType="TextBlock" BasedOn="{StaticResource BotLabel}">
+										<Style.Triggers>
+											<DataTrigger Binding="{Binding [has_summary_rows]}" Value="True">
+												<Setter Property="Visibility" Value="Collapsed" />
+											</DataTrigger>
+										</Style.Triggers>
+									</Style>
+								</TextBlock.Style>
+							</TextBlock>
+						</StackPanel>
+					</StackPanel>
+				</StackPanel>
+			</StackPanel>
+		</ContentControl>
+	</ContentControl>
+</Grid>
+]]
+
+	UI_AddChild("ScarDefault", "XamlPresenter", BOT.ui, { IsHitTestVisible = true, Xaml = xaml, DataContext = UI_CreateDataContext(BOT.dc) })
+	BOT.is_ui_created = true
+end

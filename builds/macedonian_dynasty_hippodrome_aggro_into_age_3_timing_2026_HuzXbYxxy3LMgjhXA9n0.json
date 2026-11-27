@@ -1,0 +1,202 @@
+{
+ "description": "See video link for elaborate guide",
+ "civilization": "Macedonian Dynasty",
+ "name": "Hippodrome Aggro Into Age 3 Timing (2026)",
+ "author": "Valdemar1902",
+ "source": "https://aoe4guides.com/builds/HuzXbYxxy3LMgjhXA9n0",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "6 @unit_worker/villager.webp@ to @resource/sheep.webp@ & @unit_cavalry/scout.webp@ around base for @resource/deer.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:20",
+   "villager_count": 7,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 1,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ 3 @unit_worker/villager.webp@ to @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "~0:30",
+   "villager_count": 7,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 1,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Pull 5 @unit_worker/villager.webp@ to @resource/deer.webp@ from @resource/sheep.webp@ when u find @resource/deer.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@technology_economy/survival-techniques.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:20",
+   "villager_count": 10,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ back to @resource/sheep.webp@ until @age/age_2.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:45",
+   "villager_count": 13,
+   "resources": {
+    "food": 5,
+    "wood": 1,
+    "gold": 3,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "Age up with @landmark_byzantines/imperial-hippodrome-1.webp@ around 2:45 with 4 @unit_worker/villager.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:50",
+   "villager_count": 9,
+   "resources": {
+    "food": 5,
+    "wood": 1,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Macro 8 on @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:20",
+   "villager_count": 19,
+   "resources": {
+    "food": 9,
+    "wood": 7,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Age-up @unit_worker/villager.webp@ go to @resource/sheep.webp@ again. Queue @technology_economy/wheelbarrow.webp@ & @unit_cavalry/horseman-1.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:10",
+   "villager_count": 21,
+   "resources": {
+    "food": 10,
+    "wood": 8,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Queue @technology_economy/double-broadaxe.webp@ & build @building_macedonian/varangian_stronghold.webp@ with @resource/deer.webp@ @unit_worker/villager.webp@ and an @building_defensive/outpost.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Now produce the units u need and secure boar + 2nd deer while harassing opponent"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:00",
+   "villager_count": 24,
+   "resources": {
+    "food": 13,
+    "wood": 8,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_macedonian/varangian_arsenal.webp@ on @resource/resource_gold.webp@ & prio upgrades for Cav Armor and Archer Dmg (if you have archers)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Around 9-10 mins you macro towards castle by pulling your woodline to gold :) See video for rest"
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/LKH4uwXd24E",
+ "season": "Season 12",
+ "map": "Land",
+ "strategy": null
+}

@@ -1,0 +1,227 @@
+{
+ "description": "Vortix's some horse into varangian guard spam build order. Utilizing the Hippodrome for early cavalry support and map control before transitioning into a lethal infantry based push. Ideal for countering double Town Center openings.",
+ "civilization": "Macedonian Dynasty",
+ "name": "VortiX Feudal Varangian Guard Rush",
+ "author": "Birteet",
+ "source": "https://aoe4guides.com/builds/AhBLWhlwd3NBoRd8oWOc",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "6  @unit_worker/villager.webp@@resource/resource_food.webp@, @resource/rally.webp@ 2  @unit_worker/villager.webp@@resource/resource_gold.webp@also @abilities/repair.webp@@building_macedonian/varangian_warcamp.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:00",
+   "villager_count": 9,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 2,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Now @resource/rally.webp@@unit_worker/villager.webp@@resource/resource_food.webp@until age up at 11 @unit_worker/villager.webp@@resource/resource_food.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:22",
+   "villager_count": 13,
+   "resources": {
+    "food": 6,
+    "wood": 3,
+    "gold": 0,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "@age/age_2.webp@with 4 @unit_worker/villager.webp@@resource/resource_food.webp@ and back to @resource/resource_food.webp@(with 1 @abilities/repair.webp@@building_economy/house.webp@ before)",
+    "Now @resource/rally.webp@@unit_worker/villager.webp@@resource/resource_wood.webp@, Move 1 @unit_worker/villager.webp@@resource/resource_food.webp@+2 @unit_worker/villager.webp@@resource/resource_gold.webp@to @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:03",
+   "villager_count": 18,
+   "resources": {
+    "food": 10,
+    "wood": 8,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@landmark_byzantines/imperial-hippodrome-1.webp@finishes at 4:03, age uppers back to @resource/resource_food.webp@ (with 1 @abilities/repair.webp@@building_economy/house.webp@before)",
+    "Make @unit_cavalry/horseman-1.webp@ until 3-4 and pressure"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:30",
+   "villager_count": 19,
+   "resources": {
+    "food": 15,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "5 @unit_worker/villager.webp@@resource/resource_wood.webp@to @resource/deer.webp@ and 1 also@abilities/repair.webp@@building_macedonian/varangian_stronghold.webp@ (for defense)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:10",
+   "villager_count": 21,
+   "resources": {
+    "food": 15,
+    "wood": 4,
+    "gold": 2,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "2 @unit_worker/villager.webp@@resource/resource_wood.webp@ to @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:30",
+   "villager_count": 22,
+   "resources": {
+    "food": 15,
+    "wood": 5,
+    "gold": 2,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Make 2nd @building_macedonian/varangian_stronghold.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:50",
+   "villager_count": 23,
+   "resources": {
+    "food": 12,
+    "wood": 6,
+    "gold": 5,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "3 @unit_worker/villager.webp@@resource/resource_food.webp@ to @resource/resource_gold.webp@, also @abilities/repair.webp@@building_economy/house.webp@",
+    "Research @technology_economy/survival-techniques.webp@ when have enough gold"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:20",
+   "villager_count": 25,
+   "resources": {
+    "food": 12,
+    "wood": 8,
+    "gold": 5,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@abilities/repair.webp@@building_macedonian/varangian_arsenal.webp@ near @resource/resource_gold.webp@",
+    "Now spam @unit_byzantines/varangian-guard-3.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:20",
+   "villager_count": 28,
+   "resources": {
+    "food": 12,
+    "wood": 6,
+    "gold": 10,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "When have 200 @resource/resource_wood.webp@, Move 5 @unit_worker/villager.webp@@resource/resource_wood.webp@ to @resource/resource_gold.webp@",
+    "Make the 3rd @building_macedonian/varangian_stronghold.webp@, Research 1st @technology_macedonian/butted-chainmail-2.webp@ then 1st @technology_macedonian/pattern-welding-2.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "8:10",
+   "villager_count": 30,
+   "resources": {
+    "food": 17,
+    "wood": 3,
+    "gold": 10,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "5 @unit_worker/villager.webp@@resource/resource_wood.webp@ to @resource/berrybush.webp@ with @building_economy/mill.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "9:00",
+   "villager_count": 33,
+   "resources": {
+    "food": 17,
+    "wood": 6,
+    "gold": 10,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Research"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "9:50",
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "17@unit_byzantines/varangian-guard-3.webp@+ 4 @unit_cavalry/horseman-1.webp@+ champions",
+    "Research @technology_military/siege-engineering.webp@ if @unit_byzantines/cheirosiphon-3.webp@ push needed"
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/OezixLpYQEw",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": "Rush"
+}

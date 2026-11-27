@@ -1,0 +1,803 @@
+{
+ "description": "Defensive build order with early spears to counter early raids and block pro scouts and relics.\n\nGood to secure sacred sites early against cavalry civs and in team games to protect your allies building walls around the bases.\n\nCheck my other delhi guides:\n- Ghazi aggression / Fast Castle: https://aoe4guides.com/builds/lqCTiEwm9Awa7szrZFig",
+ "civilization": "Delhi Sultanate",
+ "name": "Delhi | Feudal tempo (ToV)",
+ "author": "Jockxtar",
+ "source": "https://aoe4guides.com/builds/PfkaGj9MlMiRmBPefOSx",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 0,
+    "wood": 5,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "5 @unit_worker/villager-delhi.webp@ -> @resource/resource_wood.webp@",
+    "1 @unit_worker/villager-delhi.webp@ builds @building_economy/mill.webp@ -&gt; @building_economy/house.webp@ -&gt; @resource/berrybush.webp@",
+    "First @unit_worker/villager-delhi.webp@builds @building_religious/mosque.webp@ -&gt; @resource/berrybush.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:25",
+   "villager_count": 7,
+   "resources": {
+    "food": 5,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "After dropping 50 @resource/resource_wood.webp@, @unit_worker/villager-delhi.webp@ -> @resource/berrybush.webp@",
+    "Second @unit_worker/villager-delhi.webp@ -&gt; @resource/berrybush.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Research @technology_economy/wheelbarrow.webp@, @technology_economy/survival-techniques.webp@, @technology_delhi/efficient-production.webp@ & @technology_religious/piety.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:45",
+   "villager_count": 8,
+   "resources": {
+    "food": 8,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Third @unit_worker/villager-delhi.webp@ ->@building_economy/mining-camp.webp@@resource/resource_gold.webp@",
+    "@resource/rally.webp@ -&gt;@resource/resource_gold.webp@ (3)"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:45",
+   "villager_count": 11,
+   "resources": {
+    "food": 8,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ -> @resource/sheep.webp@ (2, 10 total in @resource/resource_food.webp@)"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:25",
+   "villager_count": 13,
+   "resources": {
+    "food": 10,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ ->@resource/resource_wood.webp@ (8)"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:35",
+   "villager_count": 13,
+   "resources": {
+    "food": 3,
+    "wood": 5,
+    "gold": 3,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "2 @resource/sheep.webp@@unit_worker/villager-delhi.webp@ -> @landmark_delhi/tower-of-victory.webp@ -&gt; @resource/sheep.webp@",
+    "5 @resource/berrybush.webp@@unit_worker/villager-delhi.webp@ -&gt; @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:05",
+   "villager_count": 14,
+   "resources": {
+    "food": 3,
+    "wood": 6,
+    "gold": 3,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "1 @resource/resource_wood.webp@@unit_worker/villager-delhi.webp@ -> @abilities/repair.webp@@building_economy/lumber-camp.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:25",
+   "villager_count": 16,
+   "resources": {
+    "food": 3,
+    "wood": 8,
+    "gold": 3,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "@resource/rally.webp@ -> @resource/berrybush.webp@ (14)"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:45",
+   "villager_count": 16,
+   "resources": {
+    "food": 4,
+    "wood": 7,
+    "gold": 3,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "1 @resource/resource_wood.webp@@unit_worker/villager-delhi.webp@ -> @abilities/repair.webp@@building_economy/house.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:00",
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_religious/mosque.webp@ cancel @technology_religious/piety.webp@ and make 1 @unit_delhi/scholar.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:10",
+   "villager_count": 17,
+   "resources": {
+    "food": 5,
+    "wood": 7,
+    "gold": 3,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "1 @resource/resource_wood.webp@@unit_worker/villager-delhi.webp@ -> @abilities/repair.webp@@building_military/barracks.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:40",
+   "villager_count": 19,
+   "resources": {
+    "food": 6,
+    "wood": 8,
+    "gold": 3,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "Make 2 @unit_infantry/spearman-1.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:10",
+   "villager_count": 20,
+   "resources": {
+    "food": 9,
+    "wood": 8,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Queue UPGRADES: @technology_economy/double-broadaxe.webp@, @technology_economy/professional-scouts.webp@, @technology_economy/survival-techniques.webp@, @technology_economy/horticulture.webp@, @technology_economy/specialized-pick.webp@",
+    "@landmark_delhi/tower-of-victory.webp@: @technology_military/iron-undermesh.webp@ -> @technology_military/steeled-arrow.webp@ -&gt; @technology_military/bloomery.webp@ -&gt; @technology_military/fitted-leatherwork.webp@ -&gt; @technology_military/siege-engineering.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Make @unit_delhi/scholar.webp@ at @building_religious/mosque.webp@ and queue @technology_delhi/sanctity.webp@, @technology_religious/piety.webp@ & @technology_delhi/all-seeing-eye.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:15",
+   "villager_count": 20,
+   "resources": {
+    "food": 9,
+    "wood": 8,
+    "gold": 2,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "1 @resource/resource_gold.webp@@unit_worker/villager-delhi.webp@ -> @abilities/repair.webp@@building_military/stable.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Research @unit_infantry/spearman-1.webp@@age/age_2.webp@ while you spend @resource/resource_food.webp@on @unit_delhi/ghazi-raider-2.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:50",
+   "villager_count": 22,
+   "resources": {
+    "food": 11,
+    "wood": 8,
+    "gold": 2,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "1 @resource/resource_gold.webp@@unit_worker/villager-delhi.webp@ -> @abilities/repair.webp@@building_military/archery-range.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Two options:"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:45",
+   "villager_count": 25,
+   "resources": {
+    "food": 14,
+    "wood": 8,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "---------------------------------------- @age/age_2.webp@ aggro -------------------------------------------",
+    "@resource/rally.webp@ -> @resource/resource_wood.webp@ (16)",
+    "Put 1 @unit_delhi/scholar.webp@ inside @building_military/archery-range.webp@ once you start floating @resource/resource_wood.webp@ and mass a big ball of @unit_infantry/archer-2.webp@. Make enough @unit_infantry/spearman-1.webp@ to defend the @unit_infantry/archer-2.webp@ and spend the rest of the @resource/resource_food.webp@ on @unit_delhi/ghazi-raider-2.webp@",
+    "If you want to all-in, change @landmark_delhi/tower-of-victory.webp@ upgrade order to: @technology_military/iron-undermesh.webp@ -&gt; @technology_military/steeled-arrow.webp@ -&gt; @technology_military/siege-engineering.webp@ -&gt; @technology_military/bloomery.webp@ -&gt; @technology_military/fitted-leatherwork.webp@",
+    "So you can start making @unit_siege/battering-ram.webp@ early."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:45",
+   "villager_count": 25,
+   "resources": {
+    "food": 14,
+    "wood": 8,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "----------------------------------------- Fast @age/age_3.webp@ --------------------------------------------",
+    "@resource/rally.webp@ -> @resource/resource_gold.webp@ (8)",
+    "Make only units if necessary to defend.",
+    "Build @building_defensive/palisade-wall.webp@ with @unit_infantry/spearman-1.webp@ and @unit_infantry/archer-2.webp@ while @unit_delhi/ghazi-raider-2.webp@ raid enemy economy.",
+    "Move 3 @resource/resource_wood.webp@@unit_worker/villager-delhi.webp@ to @resource/resource_gold.webp@ if you are not making @unit_infantry/archer-2.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:45",
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Move @unit_delhi/scholar.webp@ to @resource/sacred_sites.webp@ a few seconds before @technology_delhi/sanctity.webp@ finishes. If a @resource/sacred_sites.webp@ is not safe, scort the @unit_delhi/scholar.webp@ with your army.",
+    "Never risk loosing @unit_delhi/scholar.webp@, they are very expensive without @landmark_delhi/dome-of-the-faith.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "8:00",
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "After @technology_delhi/sanctity.webp@ is researched, spend @resource/resource_gold.webp@ on @unit_delhi/scholar.webp@ (at least 5 before @age/age_3.webp@)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "9:30",
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_military/stable.webp@ make @unit_cavalry/scout.webp@ to grab @resource/deer.webp@ once @technology_economy/professional-scouts.webp@ finishes"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "If you are forced to stay in @age/age_2.webp@ for too long, train additional @unit_delhi/scholar.webp@ so you don't float over 600 @resource/resource_gold.webp@, or trade it for @resource/resource_food.webp@ at a @building_economy/market.webp@ for a faster @age/age_3.webp@."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Build small @building_defensive/palisade-wall.webp@ around @resource/relics.webp@ to deny them from opponents playing for Fast Castle."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": 24,
+   "resources": {
+    "food": 8,
+    "wood": 0,
+    "gold": 4,
+    "stone": 0,
+    "builder": 12
+   },
+   "notes": [
+    "8 @resource/resource_food.webp@@unit_worker/villager-delhi.webp@ & 4 @resource/resource_gold.webp@@unit_worker/villager-delhi.webp@ ->@age/age_3.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@landmark_delhi/house-of-learning.webp@: Better in most situations. Good for scaling both the army and the economy.",
+    "@landmark_delhi/compound-of-the-defender.webp@: Good in match-ups where you want to play defensive and boom your economy as soon as possible, extending @age/age_3.webp@ until you can safely go to @age/age_4.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Move 2 @resource/resource_gold.webp@@unit_worker/villager-delhi.webp@ to @resource/resource_food.webp@ per @resource/sacred_sites.webp@ captured."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@abilities/repair.webp@@building_technology/blacksmith.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Train additional @unit_delhi/scholar.webp@. At least 5 before @age/age_3.webp@, but never going below 200 @resource/resource_gold.webp@, you will need it for units.",
+    "Build second @building_religious/mosque.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Put 1 @unit_delhi/scholar.webp@ inside @building_military/stable.webp@ right before landmark is completed"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_military/stable.webp@ with @unit_delhi/scholar.webp@ make @unit_cavalry/lancer-3.webp@ nonstop."
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Research:",
+    "@landmark_delhi/house-of-learning.webp@: @technology_delhi/honed-blades.webp@@technology_delhi/hearty-rations.webp@@technology_delhi/paiks.webp@@technology_delhi/tranquil-venue.webp@@technology_delhi/reinforced-foundations.webp@@technology_delhi/mahouts.webp@",
+    "@landmark_delhi/compound-of-the-defender.webp@: @technology_delhi/village-fortresses.webp@@technology_defensive/boiling-oil.webp@@technology_defensive/court-architects.webp@@technology_delhi/slow-burning-defenses.webp@",
+    "@building_economy/mill.webp@, @building_economy/lumber-camp.webp@, @building_economy/mining-camp.webp@: @technology_economy/fertilization.webp@@technology_economy/lumber-preservation.webp@@technology_economy/acid-distilization.webp@",
+    "@building_religious/mosque.webp@: @technology_delhi/swiftness.webp@@technology_religious/herbal-medicine.webp@",
+    "@building_technology/blacksmith.webp@: @technology_military/balanced-projectiles.webp@@technology_military/wedge-rivets.webp@@technology_military/decarbonization.webp@@technology_military/insulated-helm.webp@@technology_military/military-academy.webp@@technology_delhi/forced-march.webp@"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "If you have enough economy, make @unit_infantry/crossbowman-3.webp@ and @unit_infantry/man-at-arms-1.webp@ depending on the enemy army.",
+    "Research @unit_infantry/spearman-1.webp@, @unit_infantry/archer-2.webp@ and @unit_delhi/ghazi-raider-2.webp@ @age/age_3.webp@ upgrade with the second @building_military/barracks.webp@/@building_military/archery-range.webp@/@building_military/stable.webp@"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Depending on how defensive the enemies are playing:",
+    "@abilities/repair.webp@@building_defensive/keep.webp@ in your base to defend against raids.",
+    "OR",
+    "@abilities/repair.webp@@building_defensive/keep.webp@ to protect key resources in the middle of the map.",
+    "*@landmark_delhi/compound-of-the-defender.webp@: Build @building_defensive/stone-wall.webp@ with infantry to protect your base.",
+    "3 @building_defensive/keep.webp@ is a good amount to stop gathering @resource/resource_stone.webp@.",
+    "After that move @resource/resource_stone.webp@@unit_worker/villager-delhi.webp@ -> @resource/resource_wood.webp@ for @building_economy/farm.webp@"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": 50,
+   "resources": {
+    "food": 30,
+    "wood": 0,
+    "gold": 10,
+    "stone": 10,
+    "builder": -1
+   },
+   "notes": [
+    "&lt;- Ideal economy should look like this"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Production buildings:",
+    "2 @building_military/barracks.webp@ ; 2 @building_military/archery-range.webp@ ; 2 @building_military/stable.webp@ ; 1 @building_military/siege-workshop.webp@"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "After technologies are done, garrison @unit_delhi/scholar.webp@ inside military buildings or move them out to heal units after fights."
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Delay @building_economy/farm.webp@ transition as much as possible, gather from @resource/berrybush.webp@ and @resource/deer.webp@ instead."
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@landmark_delhi/hisar-academy.webp@: for faster tempo (faster late game upgrades) and better food economy. Allows you to liberate population space for a bigger army while keeping high production of @unit_infantry/man-at-arms-1.webp@ and @unit_delhi/ghazi-raider-2.webp@",
+    "@landmark_delhi/palace-of-the-sultan.webp@: produces @unit_delhi/sultans-elite-tower-elephant-4.webp@, which are very strong, but not quite as strong as @unit_infantry/handcannoneer-4.webp@ with @landmark_delhi/tower-of-victory.webp@"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Make @unit_delhi/scholar.webp@ up to 20, but don't build more than 3 @building_religious/mosque.webp@, the other will garrison on @landmark_delhi/hisar-academy.webp@."
+   ]
+  },
+  {
+   "age": 4,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Garrison @unit_delhi/scholar.webp@ inside @landmark_delhi/hisar-academy.webp@/@building_technology/madrasa.webp@.",
+    "Research:",
+    "@landmark_delhi/hisar-academy.webp@/@building_technology/madrasa.webp@: @technology_military/elite-army-tactics.webp@@technology_military/biology.webp@@technology_military/serpentine-powder.webp@@technology_military/siege-works.webp@@technology_military/chemistry.webp@@technology_defensive/court-architects.webp@@technology_military/incendiary-arrows.webp@@technology_military/silk-bowstrings.webp@",
+    "Don't forget about @building_religious/mosque.webp@: @technology_delhi/zeal.webp@@technology_religious/tithe-barns.webp@",
+    "Research all upgrades, both economic and military, even the ones from @building_military/dock.webp@ if the map has water."
+   ]
+  },
+  {
+   "age": 4,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@abilities/repair.webp@ 1 @building_technology/madrasa.webp@ to speed up upgrades."
+   ]
+  },
+  {
+   "age": 4,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "After unit upgrades, economic technologies, @technology_military/elite-army-tactics.webp@ and @technology_military/biology.webp@ are completed: Garrison a few @unit_delhi/scholar.webp@ inside military buildings.",
+    "With this army composition, @unit_delhi/scholar.webp@ healing is not as important as if we were playing with elephants."
+   ]
+  },
+  {
+   "age": 4,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Build @building_defensive/palisade-wall.webp@/@building_defensive/stone-wall.webp@ with your units as you push into the opponent's side of the map to protect reinforcements and control resources."
+   ]
+  },
+  {
+   "age": 4,
+   "population_count": -1,
+   "villager_count": 90,
+   "resources": {
+    "food": 40,
+    "wood": 20,
+    "gold": 30,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "&lt;- Ideal economy should look like this"
+   ]
+  },
+  {
+   "age": 4,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Production buildings:",
+    "10 @building_military/barracks.webp@; 5 @building_military/archery-range.webp@; 10 @building_military/stable.webp@; 1 @building_military/siege-workshop.webp@"
+   ]
+  }
+ ],
+ "video": "",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": null
+}

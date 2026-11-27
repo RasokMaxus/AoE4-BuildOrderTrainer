@@ -1,0 +1,109 @@
+{
+ "description": "",
+ "civilization": "Mongols",
+ "name": "Dark Age Horsemen Rush",
+ "author": "BravoPopeye",
+ "source": "https://aoe4guides.com/builds/MWHMDD1GvbvhknZGJaII",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 0,
+    "wood": 5,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "5 @unit_worker/villager-mongols.webp@ to @resource/gaiatreeprototypetree.webp@, 1 @unit_worker/villager-mongols.webp@@abilities/repair.webp@@building_mongols/ovoo.webp@ then @resource/resource_food.webp@, @building_mongols/ger.webp@ on @resource/resource_gold.webp@, @resource/rally.webp@@resource/resource_food.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:20",
+   "villager_count": 9,
+   "resources": {
+    "food": 6,
+    "wood": 2,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "At 150 @resource/resource_wood.webp@, send 2 @unit_worker/villager-mongols.webp@ to @resource/resource_food.webp@ 2@unit_worker/villager-mongols.webp@ to  , 1 @unit_worker/villager-mongols.webp@@abilities/repair.webp@@building_military/stable.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:20",
+   "villager_count": 11,
+   "resources": {
+    "food": 9,
+    "wood": 0,
+    "gold": 2,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Build up to 4 @unit_cavalry/horseman-1.webp@ to pressure, 2@unit_worker/villager-mongols.webp@ from @resource/resource_wood.webp@to @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:15",
+   "villager_count": 17,
+   "resources": {
+    "food": 9,
+    "wood": 2,
+    "gold": 2,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "Age up with 4@resource/resource_food.webp@@unit_worker/villager-mongols.webp@ to @abilities/repair.webp@@landmark_mongols/deer-stones.webp@ then to @resource/resource_wood.webp@, @resource/rally.webp@@resource/resource_gold.webp@ until 6"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:30",
+   "villager_count": 21,
+   "resources": {
+    "food": 9,
+    "wood": 6,
+    "gold": 6,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Upgrade @unit_cavalry/horseman-1.webp@, build @unit_mongols/keshik-2.webp@ to keep up pressure"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:45",
+   "villager_count": 23,
+   "resources": {
+    "food": 11,
+    "wood": 6,
+    "gold": 6,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "add blacksmith, upgrades, pastures"
+   ]
+  }
+ ],
+ "video": "",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": "Rush"
+}

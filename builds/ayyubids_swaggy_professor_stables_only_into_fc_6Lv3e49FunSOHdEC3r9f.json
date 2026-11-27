@@ -1,0 +1,229 @@
+{
+ "description": "Swaggy Professor adaptation of MarineLord final match in RedBull Wololo 2026 (MarineLord won). Land map adaptation. Good against civs with poor horsemen or archers",
+ "civilization": "Ayyubids",
+ "name": "Swaggy Stables Only into FC",
+ "author": "MattBigg",
+ "source": "https://aoe4guides.com/builds/6Lv3e49FunSOHdEC3r9f",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "00:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 4,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "4 @unit_worker/villager-abbasid.webp@ -> @resource/berrybush.webp@, 2@unit_worker/villager-abbasid.webp@ build  @building_economy/mill.webp@ then go to @resource/berrybush.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "00:40",
+   "villager_count": 8,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 2,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "1st @unit_worker/villager-abbasid.webp@ -> @building_economy/mining-camp.webp@ -&gt; @resource/resource_gold.webp@, 2nd @unit_worker/villager-abbasid.webp@ -&gt; @building_economy/house.webp@ -&gt; @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "02:10",
+   "villager_count": 12,
+   "resources": {
+    "food": 9,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "1st @unit_worker/villager-abbasid.webp@ -> @landmark_abbasid/house-of-wisdom.webp@ -&gt; @resource/sheep.webp@, 2nd @unit_worker/villager-abbasid.webp@ -&gt; @resource/sheep.webp@, 3rd @unit_worker/villager-abbasid.webp@ -&gt; @resource/resource_gold.webp@, 4th @unit_worker/villager-abbasid.webp@ -&gt; @resource/sheep.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "02:15",
+   "villager_count": 12,
+   "resources": {
+    "food": 6,
+    "wood": 3,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@technology_ayyubids/military-wing-reinforcement-1.webp@, 3 @unit_worker/villager-abbasid.webp@@resource/sheep.webp@ -> @resource/resource_wood.webp@ Stagger, @resource/rally.webp@ on @resource/resource_wood.webp@ Stagger"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "03:50",
+   "villager_count": 17,
+   "resources": {
+    "food": 6,
+    "wood": 7,
+    "gold": 3,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "When enough @resource/resource_wood.webp@ all @unit_worker/villager-abbasid.webp@@resource/resource_wood.webp@ builds @building_economy/lumber-camp.webp@. 1 @unit_worker/villager-abbasid.webp@ builds @building_economy/house.webp@ -> @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "04:10",
+   "villager_count": 19,
+   "resources": {
+    "food": 6,
+    "wood": 8,
+    "gold": 5,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Aged Up, When enough @resource/resource_gold.webp@ -> @technology_economy/wheelbarrow.webp@. @resource/rally.webp@ on @resource/resource_gold.webp@ until 5 @unit_worker/villager-abbasid.webp@. Harass with @unit_ayyubids/desert-raider-2.webp@ (dont loose them)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "04:30",
+   "villager_count": 19,
+   "resources": {
+    "food": 6,
+    "wood": 8,
+    "gold": 1,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "4 @unit_worker/villager-abbasid.webp@@resource/resource_gold.webp@ Builds @building_military/stable.webp@ -> @resource/resource_gold.webp@. @resource/rally.webp@ on @resource/resource_food.webp@",
+    "Meta: 8@unit_ayyubids/desert-raider-2.webp@ but watchout for Archers, use @unit_cavalry/horseman-1.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "05:20",
+   "villager_count": 21,
+   "resources": {
+    "food": 8,
+    "wood": 5,
+    "gold": 5,
+    "stone": 0,
+    "builder": 3
+   },
+   "notes": [
+    "3@unit_worker/villager-abbasid.webp@ builds 3@building_economy/house.webp@ to activate @age/goldenagetier1.webp@ -> @resource/resource_wood.webp@. @resource/rally.webp@ on"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "06:23",
+   "villager_count": 23,
+   "resources": {
+    "food": 10,
+    "wood": 8,
+    "gold": 5,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "When enough @resource/resource_wood.webp@, 1 @unit_worker/villager-abbasid.webp@@resource/resource_wood.webp@ builds @building_military/stable.webp@",
+    "When enough @resource/resource_gold.webp@, @technology_economy/double-broadaxe.webp@ , @technology_economy/horticulture.webp@",
+    "@resource/rally.webp@ on @resource/resource_food.webp@/@resource/resource_wood.webp@ / (balanced)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "07:00",
+   "villager_count": 29,
+   "resources": {
+    "food": 13,
+    "wood": 9,
+    "gold": 7,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "1 @unit_worker/villager-abbasid.webp@@resource/resource_wood.webp@ builds @building_technology/blacksmith.webp@ ->  @technology_military/steeled-arrow.webp@@technology_military/fitted-leatherwork.webp@",
+    "Then 3rd @building_military/stable.webp@",
+    "(At this point consider @unit_siege/battering-ram.webp@ and @building_economy/town-center.webp@)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "08:45",
+   "villager_count": 32,
+   "resources": {
+    "food": 13,
+    "wood": 10,
+    "gold": 9,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Continue Harass",
+    "OR",
+    "@age/age_3.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "11:20",
+   "villager_count": 39,
+   "resources": {
+    "food": 18,
+    "wood": 11,
+    "gold": 10,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@technology_ayyubids/culture-wing-logistics-1.webp@, @resource/rally.webp@ on @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "time": "13:30",
+   "villager_count": 43,
+   "resources": {
+    "food": 18,
+    "wood": 15,
+    "gold": 10,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "When enough @resource/resource_wood.webp@, build 2@building_religious/mosque.webp@ -> @resource/relics.webp@, @resource/sacred_sites.webp@",
+    "Queue @unit_ayyubids/camel-lancer-3.webp@"
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/2OtQXWrtYrI",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": "Fast Castle"
+}

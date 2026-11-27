@@ -1,0 +1,248 @@
+{
+ "description": "Build order based on VortiX's guide. Uses 2 early Spearmen and a Kōka Township transition into 3 Shinobis + 3 Horsemen. This creates heavy Feudal pressure and delays the opponent while ensuring a completely safe ~8-minute Castle Age transition into Mounted Samurai",
+ "civilization": "Japanese",
+ "name": "Vortix Feudal Pressure + FC",
+ "author": "Bluw",
+ "source": "https://aoe4guides.com/builds/5la83Z7aSk2b01tjnNhD",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 3,
+    "wood": 2,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "3 Vill to @resource/resource_food.webp@ 2 Vill to @resource/resource_wood.webp@, and 1 vill build @building_military/barracks.webp@ that same vill builds a @building_japanese/farmhouse-1.webp@ on the berrys, the @resource/rally.webp@ to @resource/sheep.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:00",
+   "villager_count": 12,
+   "resources": {
+    "food": 8,
+    "wood": 1,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Upon reaching 8 vill on @resource/resource_food.webp@: shift 1 Vill from @resource/resource_wood.webp@to @resource/resource_gold.webp@ with @building_japanese/forge-1.webp@, and @resource/rally.webp@ go to Gold until you have 3 on @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:00",
+   "villager_count": 13,
+   "resources": {
+    "food": 9,
+    "wood": 1,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "With 3 Vill on @resource/resource_gold.webp@, change the @resource/rally.webp@to @resource/sheep.webp@, when @technology_japanese/towara-1.webp@is almost complete, move 7-8 vill from @resource/sheep.webp@ to @resource/berrybush.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:50",
+   "villager_count": 15,
+   "resources": {
+    "food": 11,
+    "wood": 1,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Age up with 4 villagers from @resource/sheep.webp@ to build @landmark_japanese/koka-township-1.webp@@age/age_2.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:00",
+   "villager_count": 17,
+   "resources": {
+    "food": 5,
+    "wood": 5,
+    "gold": 3,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "During the construccion: shift 3 vill from @resource/berrybush.webp@ to @resource/resource_wood.webp@ and the @resource/rally.webp@ go to @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:00",
+   "villager_count": 21,
+   "resources": {
+    "food": 9,
+    "wood": 3,
+    "gold": 7,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "finished the @landmark_japanese/koka-township-1.webp@@age/age_2.webp@ queue @unit_japanese/shinobi-2.webp@, the 4 builders of @landmark_japanese/koka-township-1.webp@@age/age_2.webp@ move to @resource/resource_gold.webp@, 2 from @resource/resource_wood.webp@ build a @building_military/stable.webp@ -> when finished, they move to @resource/sheep.webp@, with the @building_military/stable.webp@ produce 3 @unit_cavalry/horseman-1.webp@ to apply presure"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:40-8:00",
+   "villager_count": 29,
+   "resources": {
+    "food": 19,
+    "wood": 3,
+    "gold": 7,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Age up with 9-12 villagers from @resource/sheep.webp@ to build @landmark_japanese/floating-gate-2.webp@@age/age_3.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "8:00",
+   "villager_count": 29,
+   "resources": {
+    "food": 7,
+    "wood": 3,
+    "gold": 7,
+    "stone": 0,
+    "builder": 12
+   },
+   "notes": [
+    "@resource/rally.webp@ on @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "time": "9:00",
+   "villager_count": 32,
+   "resources": {
+    "food": 15,
+    "wood": 5,
+    "gold": 12,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Redistribute using the @landmark_japanese/floating-gate-2.webp@ @age/age_3.webp@ builders to achieve: 12 on @resource/resource_gold.webp@ and 13-15 on @resource/resource_food.webp@"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  }
+ ],
+ "video": "https://www.youtube.com/embed/wHXYEzL2hCI",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": "Fast Castle"
+}

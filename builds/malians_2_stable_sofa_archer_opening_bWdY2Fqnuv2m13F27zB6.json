@@ -1,0 +1,188 @@
+{
+ "description": "20 sofas, 12 archers with upgrades at min 10:30",
+ "civilization": "Malians",
+ "name": "2 Stable Sofa Archer Opening",
+ "author": "Valdemar1902",
+ "source": "https://aoe4guides.com/builds/bWdY2Fqnuv2m13F27zB6",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 0,
+    "wood": 5,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "5 @unit_worker/villager-malians.webp@ to @resource/gaiatreeprototypetree.webp@ and chop 150 @resource/resource_wood.webp@ then to @resource/resource_food.webp@. 1 @unit_worker/villager-malians.webp@ to @building_malians/pit-mine-1.webp@ and build 7 @building_economy/house.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:20",
+   "villager_count": 7,
+   "resources": {
+    "food": 0,
+    "wood": 6,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@resource/rally.webp@1 @unit_worker/villager-malians.webp@ to a 2nd @resource/gaiatreeprototypetree.webp@ and chop an additional 25 @resource/resource_wood.webp@. Then @resource/rally.webp@ @resource/resource_food.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:45",
+   "villager_count": 12,
+   "resources": {
+    "food": 12,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "4 @unit_worker/villager-malians.webp@ to build @landmark_malians/mansa-quarry-2.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:50",
+   "villager_count": 14,
+   "resources": {
+    "food": 4,
+    "wood": 6,
+    "gold": 0,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "Gather 50 @resource/resource_wood.webp@ from @resource/gaiatreeprototypetree.webp@ then switch to @building_economy/lumber-camp.webp@. @resource/rally.webp@ until 10 on @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:00",
+   "villager_count": 16,
+   "resources": {
+    "food": 4,
+    "wood": 9,
+    "gold": 0,
+    "stone": 0,
+    "builder": 3
+   },
+   "notes": [
+    "send 1 @unit_worker/villager-malians.webp@ from LM to build 2nd @building_malians/pit-mine-1.webp@@building_economy/house.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:24",
+   "villager_count": 19,
+   "resources": {
+    "food": 8,
+    "wood": 10,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@resource/rally.webp@@resource/resource_food.webp@ until 19 / then @resource/resource_wood.webp@ until 10 / then @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:55",
+   "villager_count": 19,
+   "resources": {
+    "food": 8,
+    "wood": 8,
+    "gold": 0,
+    "stone": 0,
+    "builder": 3
+   },
+   "notes": [
+    "Take 2 @resource/resource_wood.webp@ @unit_worker/villager-malians.webp@ and build @building_military/stable.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:30",
+   "villager_count": 20,
+   "resources": {
+    "food": 11,
+    "wood": 8,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "Take 2 @resource/resource_wood.webp@ @unit_worker/villager-malians.webp@ and build 2nd @building_military/stable.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "When 2nd stable being constructed take vills from wood and go to 19 food"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:25",
+   "villager_count": 25,
+   "resources": {
+    "food": 18,
+    "wood": 6,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@building_economy/mill.webp@ and @resource/cattle.webp@ production"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:00",
+   "villager_count": 27,
+   "resources": {
+    "food": 19,
+    "wood": 8,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_technology/blacksmith.webp@ if enemy FC and need dive, 2 @building_military/archery-range.webp@ if feudal v feudal"
+   ]
+  }
+ ],
+ "video": "",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": "Rush"
+}

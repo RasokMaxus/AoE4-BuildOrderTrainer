@@ -1,0 +1,588 @@
+{
+ "description": "WHAT?\nImproved French build order with two town centers. Because of the faster French villager production, this will result in an eco lead or will push the opponent in a 3 TC strategy, which then gives French full map control.\n\nWHEN?\n- When your opponent plays 2TC himself (e.g. English, OTD, Abbasid...) and when you usually struggle to punish that boom-strategy with aggression (especially in the S13 meta which favors booming).\n- When the map is food-heavy (e.g. Carmel) and therefore supports French greed.",
+ "civilization": "French",
+ "name": "French 2TC Boom",
+ "author": "Moeshken",
+ "source": "https://aoe4guides.com/builds/CPwvVGI3cmJaLs1PPtTR",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "6@unit_worker/villager.webp@ on the @resource/sheep.webp@. @resource/rally.webp@ on @resource/sheep.webp@ (1x)."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:19",
+   "villager_count": 7,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ on @resource/resource_gold.webp@ (up to 4)."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:36",
+   "villager_count": 8,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "Before mining @resource/resource_gold.webp@, the new @unit_worker/villager.webp@ builds a @building_economy/house.webp@ and a @building_economy/mining-camp.webp@."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:54",
+   "villager_count": 9,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 1,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "While the first @resource/resource_gold.webp@-@unit_worker/villager.webp@ finishes the @building_economy/mining-camp.webp@, the other can already start mining."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:11",
+   "villager_count": 10,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:29",
+   "villager_count": 11,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 4,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ back on @resource/sheep.webp@ (up to 10 / until age up)."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:46",
+   "villager_count": 12,
+   "resources": {
+    "food": 8,
+    "wood": 0,
+    "gold": 4,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:04",
+   "villager_count": 13,
+   "resources": {
+    "food": 9,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "With 200 @resource/resource_gold.webp@ gathered, the @resource/resource_gold.webp@-@unit_worker/villager.webp@ build a @building_economy/lumber-camp.webp@ and start gathering @resource/resource_wood.webp@."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:22",
+   "villager_count": 14,
+   "resources": {
+    "food": 10,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:27",
+   "villager_count": 14,
+   "resources": {
+    "food": 8,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "2 @resource/sheep.webp@-@unit_worker/villager.webp@ start building the @landmark_french/school-of-cavalry.webp@. It is recommended to place it (together with the other military buildings) forward, to boost it with a @building_defensive/keep.webp@ later."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:33",
+   "villager_count": 14,
+   "resources": {
+    "food": 4,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": 6
+   },
+   "notes": [
+    "4 additional @resource/sheep.webp@-@unit_worker/villager.webp@ change to @resource/resource_stone.webp@, of course building a @building_economy/mining-camp.webp@ first. @resource/rally.webp@ on @resource/resource_wood.webp@ (up to 7)."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:39",
+   "villager_count": 15,
+   "resources": {
+    "food": 4,
+    "wood": 5,
+    "gold": 0,
+    "stone": 0,
+    "builder": 6
+   },
+   "notes": [
+    "@civilization_flag/fre.webp@ produces @unit_worker/villager.webp@ faster, so you might have to force drop off @resource/resource_food.webp@ with only 4 @resource/sheep.webp@-@unit_worker/villager.webp@to queue them constantly."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:57",
+   "villager_count": 16,
+   "resources": {
+    "food": 4,
+    "wood": 6,
+    "gold": 0,
+    "stone": 4,
+    "builder": 2
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:14",
+   "villager_count": 17,
+   "resources": {
+    "food": 4,
+    "wood": 7,
+    "gold": 0,
+    "stone": 4,
+    "builder": 2
+   },
+   "notes": [
+    "@resource/rally.webp@ on @resource/resource_stone.webp@ (up to 7)."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:31",
+   "villager_count": 18,
+   "resources": {
+    "food": 4,
+    "wood": 7,
+    "gold": 0,
+    "stone": 5,
+    "builder": 2
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:53",
+   "villager_count": 19,
+   "resources": {
+    "food": 4,
+    "wood": 7,
+    "gold": 0,
+    "stone": 6,
+    "builder": 2
+   },
+   "notes": [
+    "@unit_cavalry/scout.webp@ whether your opponent really gives signs of a 2TC play and which age-up is used. But also do not forget to drop off additional @resource/sheep.webp@ soon enough."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:10",
+   "villager_count": 20,
+   "resources": {
+    "food": 4,
+    "wood": 7,
+    "gold": 0,
+    "stone": 7,
+    "builder": 2
+   },
+   "notes": [
+    "@resource/rally.webp@ on @resource/sheep.webp@ (up to 28 / until @age/age_3.webp@ or @unit_infantry/archer-2.webp@ are needed)."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:28",
+   "villager_count": 21,
+   "resources": {
+    "food": 5,
+    "wood": 7,
+    "gold": 0,
+    "stone": 7,
+    "builder": 2
+   },
+   "notes": [
+    "While finishing age-up, you should already have 400 @resource/resource_wood.webp@ and 300 @resource/resource_stone.webp@. If so, the 7 @resource/resource_stone.webp@-@unit_worker/villager.webp@ and 1 additional @resource/resource_wood.webp@-@unit_worker/villager.webp@ can start moving towards the designated 2nd @building_economy/town-center.webp@-place. 8 @unit_worker/villager.webp@ is the go-to-option for the pros in this case; only in case you need to rush you should use more."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:48",
+   "villager_count": 22,
+   "resources": {
+    "food": 6,
+    "wood": 6,
+    "gold": 0,
+    "stone": 0,
+    "builder": 10
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:52",
+   "villager_count": 22,
+   "resources": {
+    "food": 8,
+    "wood": 6,
+    "gold": 0,
+    "stone": 0,
+    "builder": 8
+   },
+   "notes": [
+    "The @landmark_french/school-of-cavalry.webp@-@unit_worker/villager.webp@ go back to @resource/sheep.webp@."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:06",
+   "villager_count": 23,
+   "resources": {
+    "food": 9,
+    "wood": 6,
+    "gold": 0,
+    "stone": 0,
+    "builder": 8
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:24",
+   "villager_count": 24,
+   "resources": {
+    "food": 10,
+    "wood": 6,
+    "gold": 0,
+    "stone": 0,
+    "builder": 8
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:26",
+   "villager_count": 23,
+   "resources": {
+    "food": 10,
+    "wood": 5,
+    "gold": 0,
+    "stone": 0,
+    "builder": 8
+   },
+   "notes": [
+    "1 @resource/resource_wood.webp@-@unit_worker/villager.webp@ builds the @building_military/stable.webp@ next to the @landmark_french/school-of-cavalry.webp@ and is then going to swith to @resource/sheep.webp@. Remember leaving space for a @building_defensive/keep.webp@."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:40",
+   "villager_count": 24,
+   "resources": {
+    "food": 11,
+    "wood": 5,
+    "gold": 0,
+    "stone": 0,
+    "builder": 8
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:45",
+   "villager_count": 24,
+   "resources": {
+    "food": 11,
+    "wood": 5,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Once the 2nd @building_economy/town-center.webp@ is finished, all 8 @unit_worker/villager.webp@ start mining @resource/resource_gold.webp@. @resource/rally.webp@ still on @resource/sheep.webp@ (if still available). At least 10 @resource/resource_food.webp@-@unit_worker/villager.webp@ are now needed just to constantly produce @unit_worker/villager.webp@."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:58",
+   "villager_count": 25,
+   "resources": {
+    "food": 12,
+    "wood": 5,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:05",
+   "villager_count": 27,
+   "resources": {
+    "food": 14,
+    "wood": 5,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:21",
+   "villager_count": 29,
+   "resources": {
+    "food": 16,
+    "wood": 5,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Start producing @unit_french/royal-knight-2.webp@."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:38",
+   "villager_count": 31,
+   "resources": {
+    "food": 18,
+    "wood": 5,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Remember to keep your @unit_cavalry/scout.webp@ looking for your opponent."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:51",
+   "villager_count": 31,
+   "resources": {
+    "food": 18,
+    "wood": 4,
+    "gold": 8,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "1 @resource/resource_wood.webp@-@unit_worker/villager.webp@ builds a @building_technology/blacksmith.webp@. This was done in this particular game to be able to harass with @unit_french/royal-knight-2.webp@, while the opponent was looking for a Boom into Fast Castle."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:56",
+   "villager_count": 33,
+   "resources": {
+    "food": 20,
+    "wood": 3,
+    "gold": 8,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "1 @resource/resource_wood.webp@-@unit_worker/villager.webp@ builds a @building_economy/house.webp@."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:13",
+   "villager_count": 35,
+   "resources": {
+    "food": 22,
+    "wood": 3,
+    "gold": 8,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "In this game, this was the moment the @resource/sheep.webp@ were almost depleted and a @resource/resource_food.webp@-switch was needed. A bunch of @unit_worker/villager.webp@ build a @building_economy/mill.webp@ on nearby @resource/deer.webp@. If you move farther out and don´t have map control yet, just use 5 @unit_worker/villager.webp@ per @building_defensive/outpost.webp@. Aim to get @technology_economy/survival-techniques.webp@."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:30",
+   "villager_count": 37,
+   "resources": {
+    "food": 24,
+    "wood": 5,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Start harassing with your @unit_french/royal-knight-2.webp@. Aim to get @technology_military/iron-undermesh.webp@ to limit TC-damage."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:48",
+   "villager_count": 39,
+   "resources": {
+    "food": 26,
+    "wood": 5,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "8:06",
+   "villager_count": 41,
+   "resources": {
+    "food": 28,
+    "wood": 5,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ to @resource/resource_gold.webp@ and stop the @unit_french/royal-knight-2.webp@-production to move slowly towards . Aim to get @technology_economy/specialized-pick.webp@ and @technology_economy/wheelbarrow.webp@."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  }
+ ],
+ "video": "https://www.youtube.com/embed/b4BfCqoyQuE",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": "Boom"
+}

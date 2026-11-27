@@ -1,0 +1,381 @@
+{
+ "description": "This is the standard byzantines 3 stone opener, which can be used against French, JD, Malians etc. This is very prone to early rushes, so stick to the mill opener in those matchups: https://aoe4guides.com/builds/D7Jsk12Fl2FCyiJf7q9L\n\nenjoy!",
+ "civilization": "Byzantines",
+ "name": "Grand Winery 3 Stone Opener",
+ "author": "Valdemar1902",
+ "source": "https://aoe4guides.com/builds/dbmBFjUqxyRYFSWCVHXH",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 1,
+    "wood": 0,
+    "gold": 1,
+    "stone": 3,
+    "builder": 1
+   },
+   "notes": [
+    "Split @unit_worker/villager.webp@: 3 to @building_economy/mining-camp.webp@@resource/resource_stone.webp@ + 1 to @building_economy/mining-camp.webp@@resource/resource_gold.webp@ + 1 to build @building_byzantines/cistern-1.webp@ & @building_economy/house.webp@ and rest to @resource/sheep.webp@ until ageup"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:20",
+   "villager_count": 7,
+   "resources": {
+    "food": 3,
+    "wood": 0,
+    "gold": 1,
+    "stone": 3,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@@resource/sheep.webp@ until @age/age_2.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:20",
+   "villager_count": 10,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 1,
+    "stone": 2,
+    "builder": 1
+   },
+   "notes": [
+    "Build 2nd @building_byzantines/cistern-1.webp@ and connect with @building_byzantines/aqueduct-1.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:38",
+   "villager_count": 13,
+   "resources": {
+    "food": 8,
+    "wood": 0,
+    "gold": 1,
+    "stone": 3,
+    "builder": 1
+   },
+   "notes": [
+    "3rd @building_byzantines/cistern-1.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:57",
+   "villager_count": 13,
+   "resources": {
+    "food": 9,
+    "wood": 0,
+    "gold": 1,
+    "stone": 3,
+    "builder": -1
+   },
+   "notes": [
+    "Now take 4 @resource/sheep.webp@@unit_worker/villager.webp@ and build @landmark_byzantines/grand-winery-1.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:17",
+   "villager_count": 14,
+   "resources": {
+    "food": 4,
+    "wood": 5,
+    "gold": 1,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "Take all @unit_worker/villager.webp@ off @resource/resource_stone.webp@ and go to @resource/gaiatreeprototypetree.webp@ + Build your 4th @building_byzantines/cistern-1.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:20",
+   "villager_count": 18,
+   "resources": {
+    "food": 4,
+    "wood": 6,
+    "gold": 1,
+    "stone": 3,
+    "builder": 4
+   },
+   "notes": [
+    "remacro and @resource/rally.webp@@resource/gaiatreeprototypetree.webp@ until 8 on wood. Take @resource/resource_gold.webp@@unit_worker/villager.webp@ to @resource/gaiatreeprototypetree.webp@ as well after you bank 35 gold for @unit_byzantines/limitanei-1.webp@ upgrade."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:00",
+   "villager_count": 19,
+   "resources": {
+    "food": 5,
+    "wood": 8,
+    "gold": 0,
+    "stone": 0,
+    "builder": 6
+   },
+   "notes": [
+    "@building_economy/house.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:27",
+   "villager_count": 19,
+   "resources": {
+    "food": 6,
+    "wood": 8,
+    "gold": 0,
+    "stone": 0,
+    "builder": 5
+   },
+   "notes": [
+    "@building_military/barracks.webp@ & make @unit_byzantines/limitanei-1.webp@ constantly"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:38",
+   "villager_count": 18,
+   "resources": {
+    "food": 9,
+    "wood": 8,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "Put all @resource/resource_food.webp@@unit_worker/villager.webp@ on @resource/berrybush.webp@ by the @landmark_byzantines/grand-winery-1.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:50",
+   "villager_count": 19,
+   "resources": {
+    "food": 10,
+    "wood": 8,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@building_byzantines/mercenary-house-2.webp@ and contract: @unit_byzantines/javelin-thrower-2.webp@ if against knight civs, and @unit_byzantines/longbowman-2.webp@ as default."
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:55",
+   "villager_count": 23,
+   "resources": {
+    "food": 12,
+    "wood": 8,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@unit_byzantines/longbowman-2.webp@ in queue"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:00",
+   "villager_count": 25,
+   "resources": {
+    "food": 13,
+    "wood": 8,
+    "gold": 4,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_technology/blacksmith.webp@ and queue @technology_military/steeled-arrow.webp@@technology_military/iron-undermesh.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:00",
+   "villager_count": 27,
+   "resources": {
+    "food": 14,
+    "wood": 8,
+    "gold": 5,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Start building @building_defensive/outpost.webp@ & @building_economy/mill.webp@ + 5th @building_byzantines/cistern-1.webp@ on 2nd @resource/berrybush.webp@ with 5 @unit_worker/villager.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:08",
+   "villager_count": 26,
+   "resources": {
+    "food": 13,
+    "wood": 8,
+    "gold": 5,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "2nd @unit_byzantines/longbowman-2.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "8:18",
+   "villager_count": 29,
+   "resources": {
+    "food": 18,
+    "wood": 6,
+    "gold": 5,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@technology_economy/wheelbarrow.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "8:30",
+   "villager_count": 29,
+   "resources": {
+    "food": 18,
+    "wood": 6,
+    "gold": 5,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "3rd @unit_byzantines/longbowman-2.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "11:00",
+   "villager_count": 38,
+   "resources": {
+    "food": 23,
+    "wood": 3,
+    "gold": 12,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "11 mins in you stop making units and macro towards castle age with 2-3 on wood and rest on food and gold"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": 41,
+   "resources": {
+    "food": 23,
+    "wood": 3,
+    "gold": 15,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Build  @landmark_byzantines/golden-horn-tower-2.webp@ with 8-12 vills and @building_military/stable.webp@. Keep gathering wood for @building_religious/monastery.webp@ and then start making @unit_byzantines/cataphract-3.webp@ + @unit_byzantines/longbowman-2.webp@ and take @resource/relics.webp@. This is also crucial timing for attack since your upgrades come in very rapidly with Byz cistern scaling, so find dmg! GL!"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  }
+ ],
+ "video": "https://www.youtube.com/embed/0pkvLN16f4o",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": "Timing Attack"
+}

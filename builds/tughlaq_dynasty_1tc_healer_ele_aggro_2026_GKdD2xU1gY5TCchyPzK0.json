@@ -1,0 +1,156 @@
+{
+ "description": "",
+ "civilization": "Tughlaq Dynasty",
+ "name": "1TC Healer Ele Aggro (2026)",
+ "author": "Valdemar1902",
+ "source": "https://aoe4guides.com/builds/GKdD2xU1gY5TCchyPzK0",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "6 @unit_worker/villager-delhi.webp@ go to @resource/berrybush.webp@ with @unit_tughluq/worker_elephant.webp@. You also want to spawn a 2nd @unit_tughluq/worker_elephant.webp@ to collect sheep around base and go to @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:20",
+   "villager_count": 7,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "1 @unit_worker/villager-delhi.webp@ to @resource/sheep.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:40",
+   "villager_count": 8,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 1,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ 3 new @unit_worker/villager-delhi.webp@ to @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:40",
+   "villager_count": 11,
+   "resources": {
+    "food": 8,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ back to @resource/sheep.webp@ until @age/age_2.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:05",
+   "villager_count": 12,
+   "resources": {
+    "food": 9,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Age up with 3 @resource/sheep.webp@@unit_worker/villager-delhi.webp@ on @landmark_delhi/dome-of-the-faith.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:10",
+   "villager_count": 13,
+   "resources": {
+    "food": 6,
+    "wood": 1,
+    "gold": 3,
+    "stone": 0,
+    "builder": 3
+   },
+   "notes": [
+    "@resource/rally.webp@@resource/resource_wood.webp@ until 8 + 3rd @unit_tughluq/worker_elephant.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:05",
+   "villager_count": 18,
+   "resources": {
+    "food": 7,
+    "wood": 8,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Queue @unit_tughluq/healer_elephant.webp@ & macro villagers correctly and @resource/rally.webp@ @resource/resource_food.webp@ (see vill split on the left side of this build order)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:20",
+   "villager_count": 19,
+   "resources": {
+    "food": 8,
+    "wood": 6,
+    "gold": 3,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "Make first production buildings now. You want to scout and go counter units. If no units to counter, default to @unit_infantry/spearman-1.webp@ + @unit_infantry/archer-2.webp@ + @unit_tughluq/healer_elephant.webp@ spam"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Start attacking opponent very aggressively when you get the first units out, and get blacksmith techs and push. You can find feudal dmg and try to win there, or go for a timing attack in early castle age."
+   ]
+  }
+ ],
+ "video": "",
+ "season": "Season 12",
+ "map": "Land",
+ "strategy": "Rush"
+}

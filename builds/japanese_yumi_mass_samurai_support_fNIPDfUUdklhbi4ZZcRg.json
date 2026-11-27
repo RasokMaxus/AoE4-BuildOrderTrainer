@@ -1,0 +1,167 @@
+{
+ "description": "Swaggy professors yumi mass",
+ "civilization": "Japanese",
+ "name": "YUMI mass SAMURAI support",
+ "author": "Pedros007",
+ "source": "https://aoe4guides.com/builds/fNIPDfUUdklhbi4ZZcRg",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "00:00",
+   "villager_count": 7,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "1@unit_worker/villager-japanese.webp@ @abilities/repair.webp@ @building_japanese/farmhouse-1.webp@on@resource/berrybush.webp@ take 1@resource/sheep.webp@ to @building_japanese/farmhouse-1.webp@ eat it",
+    "5@unit_worker/villager-japanese.webp@ @resource/sheep.webp@",
+    "@resource/rally.webp@@resource/sheep.webp@ until 7"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "00:40",
+   "villager_count": 10,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ 3 on@resource/resource_gold.webp@ build @building_japanese/forge-1.webp@",
+    "after @resource/rally.webp@ on @resource/resource_food.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:15",
+   "villager_count": 14,
+   "resources": {
+    "food": 4,
+    "wood": 3,
+    "gold": 3,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "age up build @landmark_japanese/kura-storehouse-1.webp@ on @resource/resource_wood.webp@ with 4@unit_worker/villager-japanese.webp@ from @resource/resource_food.webp@",
+    "send 3@unit_worker/villager-japanese.webp@ from food on @resource/gaiatreeprototypetree.webp@",
+    "leave 4@unit_worker/villager-japanese.webp@ on food",
+    "@resource/rally.webp@ @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:00",
+   "villager_count": 16,
+   "resources": {
+    "food": 4,
+    "wood": 9,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "get ECO upgrades in this order -@technology_japanese/towara-1.webp@ @technology_economy/double-broadaxe.webp@ @technology_japanese/takezaiku-2.webp@",
+    "after @building_japanese/forge-1.webp@ upgrades in order - @technology_military/steeled-arrow.webp@ @technology_military/iron-undermesh.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:00",
+   "villager_count": 17,
+   "resources": {
+    "food": 5,
+    "wood": 9,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@abilities/repair.webp@@unit_worker/villager-japanese.webp@@landmark_japanese/kura-storehouse-1.webp@ go 3@resource/resource_wood.webp@ and 1@unit_worker/villager-japanese.webp@->@landmark_japanese/kura-storehouse-1.webp@-&gt;@building_economy/farm.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:30",
+   "villager_count": 18,
+   "resources": {
+    "food": 5,
+    "wood": 10,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "When 12@unit_worker/villager-japanese.webp@ on @resource/resource_wood.webp@ -> @resource/rally.webp@@resource/resource_food.webp@ for the rest of @age/age_2.webp@",
+    "in case of need 1@unit_worker/villager-japanese.webp@from@resource/resource_gold.webp@@abilities/repair.webp@ @building_defensive/outpost.webp@ on @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:45",
+   "villager_count": 19,
+   "resources": {
+    "food": 5,
+    "wood": 11,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@unit_worker/villager-japanese.webp@on@resource/berrybush.webp@ builds @building_japanese/farmhouse-1.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:00",
+   "villager_count": 20,
+   "resources": {
+    "food": 5,
+    "wood": 11,
+    "gold": 3,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "1@resource/resource_wood.webp@@unit_worker/villager-japanese.webp@@abilities/repair.webp@ 2x@building_military/archery-range.webp@ and 1x@building_military/barracks.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:00",
+   "villager_count": 22,
+   "resources": {
+    "food": 8,
+    "wood": 11,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Start producing @unit_japanese/yumi-ashigaru-2.webp@",
+    "Start producing@unit_japanese/samurai-1.webp@",
+    "Get @unit_japanese/yumi-bannerman-2.webp@"
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/Hqqb8te_3oI",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": null
+}

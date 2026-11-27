@@ -1,0 +1,126 @@
+{
+ "description": "",
+ "civilization": "Holy Roman Empire",
+ "name": "HRE Pro Scouts - Meinwork Feudal Aggro",
+ "author": "Zack Matson",
+ "source": "https://aoe4guides.com/builds/Pgizv82hzcp7iHryFm0K",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 3,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@Rally Food until Age up:  @unit_hre/prelate.webp@Prelate inspiring food & gold"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:20",
+   "villager_count": 12,
+   "resources": {
+    "food": 3,
+    "wood": 1,
+    "gold": 4,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "Take 4 vills@unit_worker/villager.webp@ from food and build Meinwork @landmark_hre/meinwerk-palace.webp@",
+    "Keep 3 vills @unit_worker/villager.webp@ on Food while aging up",
+    "Take one @unit_worker/villager.webp@ from Food to Gold in order to get @technology_economy/professional-scouts.webp@Pro Scouting",
+    "@resource/rally.webp@Rally Wood - Get @resource/gaiatreeprototypetree.webp@trees around TC"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:40",
+   "villager_count": 16,
+   "resources": {
+    "food": 3,
+    "wood": 5,
+    "gold": 4,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "Close to finish the Landmark, take one vill from food or gold and build @building_economy/mill.webp@ Mill on Berries",
+    "Take all vill's from Wood and build @building_economy/lumber-camp.webp@Lumber Camp on treeline"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "04:00",
+   "villager_count": 18,
+   "resources": {
+    "food": 4,
+    "wood": 10,
+    "gold": 4,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Finishing the age up, all vills from the @landmark_hre/meinwerk-palace.webp@Landmark go to Wood to finish 10@unit_worker/villager.webp@ on Wood.",
+    "Then, @resource/rally.webp@Rally @unit_worker/villager.webp@Vills on Food.",
+    "Research @technology_economy/professional-scouts.webp@Pro Scouting ASAP"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:50",
+   "villager_count": 20,
+   "resources": {
+    "food": 6,
+    "wood": 10,
+    "gold": 4,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Build @building_military/stable.webp@Stable as soon as Wood is available with one vill.",
+    "Produce 2 @unit_cavalry/scout.webp@ on Stable"
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/vNY7YpNWpdc",
+ "season": "Season 12",
+ "map": "Land",
+ "strategy": "Rush"
+}

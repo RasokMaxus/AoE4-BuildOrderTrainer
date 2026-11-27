@@ -1,0 +1,257 @@
+{
+ "description": "Vortix's Kremlin 2TC",
+ "civilization": "Rus",
+ "name": "Vortix's Kremlin 2TC",
+ "author": "murtuk",
+ "source": "https://aoe4guides.com/builds/6OeLNF7uPNmYQXfaac9j",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 4,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "4 to @resource/resource_food.webp@, 2 @abilities/repair.webp@ 2@building_rus/hunting-cabin.webp@+1@building_economy/house.webp@ then back to @resource/resource_food.webp@",
+    "@resource/rally.webp@@resource/resource_food.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:05",
+   "villager_count": 9,
+   "resources": {
+    "food": 9,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:25",
+   "villager_count": 13,
+   "resources": {
+    "food": 4,
+    "wood": 6,
+    "gold": 0,
+    "stone": 0,
+    "builder": 3
+   },
+   "notes": [
+    "Start @age/age_2.webp@@landmark_rus/kremlin.webp@with 3 from @resource/resource_food.webp@ back to @resource/resource_wood.webp@",
+    "6 @resource/resource_food.webp@to @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:00",
+   "villager_count": 15,
+   "resources": {
+    "food": 2,
+    "wood": 6,
+    "gold": 0,
+    "stone": 4,
+    "builder": 3
+   },
+   "notes": [
+    "4@resource/resource_food.webp@to@resource/resource_stone.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:30",
+   "villager_count": 16,
+   "resources": {
+    "food": 3,
+    "wood": 6,
+    "gold": 0,
+    "stone": 4,
+    "builder": 3
+   },
+   "notes": [
+    "@abilities/repair.webp@@building_economy/lumber-camp.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:55",
+   "villager_count": 17,
+   "resources": {
+    "food": 4,
+    "wood": 6,
+    "gold": 0,
+    "stone": 4,
+    "builder": 3
+   },
+   "notes": [
+    "@abilities/repair.webp@ 2nd @building_economy/house.webp@, @resource/rally.webp@@resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:25",
+   "villager_count": 19,
+   "resources": {
+    "food": 4,
+    "wood": 11,
+    "gold": 0,
+    "stone": 4,
+    "builder": -1
+   },
+   "notes": [
+    "@landmark_rus/kremlin.webp@finishes at 4:25 builders go to @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:20",
+   "villager_count": 22,
+   "resources": {
+    "food": 18,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@abilities/repair.webp@2nd @building_economy/town-center.webp@(on @resource/resource_gold.webp@) with 8 from @resource/resource_wood.webp@ back to @resource/resource_gold.webp@",
+    "Go to @resource/deer.webp@ with (4 @resource/resource_stone.webp@+2@resource/resource_wood.webp@), Research @technology_economy/survival-techniques.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:40",
+   "villager_count": 23,
+   "resources": {
+    "food": 19,
+    "wood": 4,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Now @resource/rally.webp@@resource/resource_food.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:20",
+   "villager_count": 25,
+   "resources": {
+    "food": 13,
+    "wood": 4,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "2nd @building_economy/town-center.webp@ finishes builders go to @resource/resource_gold.webp@ , that will @resource/rally.webp@@resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:00",
+   "villager_count": 29,
+   "resources": {
+    "food": 15,
+    "wood": 5,
+    "gold": 9,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@@resource/resource_food.webp@+@resource/resource_gold.webp@, Research @technology_economy/wheelbarrow.webp@ when possible"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "8:20",
+   "villager_count": 37,
+   "resources": {
+    "food": 19,
+    "wood": 5,
+    "gold": 3,
+    "stone": 0,
+    "builder": 10
+   },
+   "notes": [
+    "Start @age/age_3.webp@@landmark_rus/abbey-of-the-trinity.webp@with 10 from @resource/resource_gold.webp@ back to 3@resource/resource_gold.webp@+7@resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "8:30",
+   "villager_count": 37,
+   "resources": {
+    "food": 12,
+    "wood": 12,
+    "gold": 3,
+    "stone": 0,
+    "builder": 10
+   },
+   "notes": [
+    "@resource/rally.webp@@resource/resource_wood.webp@, 7 @resource/resource_food.webp@ to @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "8:50",
+   "villager_count": 34,
+   "resources": {
+    "food": 12,
+    "wood": 9,
+    "gold": 3,
+    "stone": 0,
+    "builder": 10
+   },
+   "notes": [
+    "@abilities/repair.webp@3x@building_military/archery-range.webp@, Research @technology_economy/double-broadaxe.webp@",
+    "@abilities/repair.webp@@building_technology/blacksmith.webp@ when possible"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "time": "9:20",
+   "villager_count": 40,
+   "resources": {
+    "food": 12,
+    "wood": 22,
+    "gold": 6,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@landmark_rus/abbey-of-the-trinity.webp@ finishes at 9:20",
+    "Make @unit_rus/horse-archer-3.webp@ + non stop @unit_rus/warrior-monk.webp@",
+    "When having extra @resource/resource_wood.webp@, make @building_economy/farm.webp@"
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/VbGj_0kgLhE",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": null
+}

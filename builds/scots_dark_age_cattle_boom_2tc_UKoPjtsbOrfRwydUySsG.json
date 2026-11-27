@@ -1,0 +1,158 @@
+{
+ "description": "Max out your safe berry bushes with cattle into a 5:48 2nd TC for a greedy economic lead.",
+ "civilization": "Scots",
+ "name": "Dark Age Cattle Boom 2TC",
+ "author": "Mango",
+ "source": "https://aoe4guides.com/builds/UKoPjtsbOrfRwydUySsG",
+ "build_order": [
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 5,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "Immediately build @building_scots/tower-house.webp@ on @resource/berrybush.webp@ then back on @resource/sheep.webp@",
+    "@unit_scots/highland-cattle.webp@ on @resource/berrybush.webp@"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 8,
+   "resources": {
+    "food": 5,
+    "wood": 2,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "Rally 2 @unit_worker/villager.webp@@resource/gaiatreeprototypetree.webp@ for 25 wood, then back on @resource/sheep.webp@"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "0:40",
+   "villager_count": 8,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "Rally 3 @unit_worker/villager.webp@@resource/resource_gold.webp@@building_economy/mining-camp.webp@"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "1:13",
+   "villager_count": 9,
+   "resources": {
+    "food": 8,
+    "wood": 0,
+    "gold": 1,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Que 5@unit_scots/highland-cattle.webp@ on @resource/berrybush.webp@"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "1:40",
+   "villager_count": 11,
+   "resources": {
+    "food": 8,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Rally 3@unit_worker/villager.webp@@resource/gaiatreeprototypetree.webp@ then @resource/resource_wood.webp@@building_economy/lumber-camp.webp@"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "3:34",
+   "villager_count": 17,
+   "resources": {
+    "food": 0,
+    "wood": 6,
+    "gold": 0,
+    "stone": 7,
+    "builder": 4
+   },
+   "notes": [
+    "@age/age_2.webp@@landmark_scots/stone-of-destiny.webp@ with 4@resource/resource_food.webp@@unit_worker/villager.webp@",
+    "Other 4@resource/resource_food.webp@@unit_worker/villager.webp@ on @resource/resource_stone.webp@@building_economy/mining-camp.webp@",
+    "3@resource/resource_gold.webp@@unit_worker/villager.webp@ to @resource/resource_stone.webp@"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "5:26",
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@age/age_2.webp@ finishes",
+    "Start @building_economy/town-center.webp@ immediately"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "time": "5:48",
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_economy/town-center.webp@ finishes with all @unit_worker/villager.webp@ building"
+   ]
+  },
+  {
+   "age": -1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": []
+  }
+ ],
+ "video": "",
+ "season": "Season 14",
+ "map": "Land",
+ "strategy": "Boom"
+}

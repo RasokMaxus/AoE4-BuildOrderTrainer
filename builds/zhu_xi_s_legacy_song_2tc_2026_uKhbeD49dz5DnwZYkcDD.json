@@ -1,0 +1,205 @@
+{
+ "description": "See video for guide",
+ "civilization": "Zhu Xi's Legacy",
+ "name": "Song 2TC (2026)",
+ "author": "Valdemar1902",
+ "source": "https://aoe4guides.com/builds/uKhbeD49dz5DnwZYkcDD",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 5,
+   "resources": {
+    "food": 5,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "5 starting @unit_worker/villager-china.webp@ build a @building_economy/mill.webp@ on @resource/berrybush.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:20",
+   "villager_count": 6,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_chinese/village.webp@ between mill and tc"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:40",
+   "villager_count": 7,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ @resource/resource_food.webp@ until 8 @unit_worker/villager-china.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:20",
+   "villager_count": 9,
+   "resources": {
+    "food": 8,
+    "wood": 0,
+    "gold": 1,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@@resource/resource_gold.webp@ until 4 @unit_worker/villager-china.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:30",
+   "villager_count": 12,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 4,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "Age up with @landmark_zhuxi/meditation-gardens-1.webp@ on a resource cluster with 1 @unit_worker/villager-china.webp@ from @resource/resource_food.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:40",
+   "villager_count": 13,
+   "resources": {
+    "food": 7,
+    "wood": 1,
+    "gold": 4,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "Rally @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:25",
+   "villager_count": 15,
+   "resources": {
+    "food": 7,
+    "wood": 3,
+    "gold": 0,
+    "stone": 4,
+    "builder": 1
+   },
+   "notes": [
+    "Pull all 4 @resource/resource_gold.webp@ to @building_economy/mining-camp.webp@@resource/resource_stone.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:00",
+   "villager_count": 17,
+   "resources": {
+    "food": 4,
+    "wood": 5,
+    "gold": 0,
+    "stone": 4,
+    "builder": 4
+   },
+   "notes": [
+    "Build @landmark_zhuxi/jiangnan-tower-2.webp@ with 3 @resource/resource_food.webp@@unit_worker/villager-china.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:05",
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Switch @unit_chinese/imperial-official.webp@ to supervise @resource/resource_stone.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:25",
+   "villager_count": 15,
+   "resources": {
+    "food": 4,
+    "wood": 7,
+    "gold": 0,
+    "stone": 4,
+    "builder": -1
+   },
+   "notes": [
+    "Done with @landmark_zhuxi/meditation-gardens-1.webp@ (vill go to wood)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:15",
+   "villager_count": 20,
+   "resources": {
+    "food": 7,
+    "wood": 9,
+    "gold": 0,
+    "stone": 4,
+    "builder": -1
+   },
+   "notes": [
+    "Done with @landmark_zhuxi/jiangnan-tower-2.webp@ (vills go to food)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:30",
+   "villager_count": 21,
+   "resources": {
+    "food": 7,
+    "wood": 10,
+    "gold": 0,
+    "stone": 4,
+    "builder": -1
+   },
+   "notes": [
+    "2nd @building_economy/town-center.webp@"
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/UnHyHX9YQ9Y",
+ "season": "Season 12",
+ "map": "Land",
+ "strategy": "Boom"
+}
