@@ -77,6 +77,7 @@ send them the folder `Documents\My Games\Age of Empires IV\mods\extension\local\
 | `tools\convert_builds.py` | Converts `builds\*.json` into `bot_builds.scar`, fills in estimated times and icons |
 | `tools\make_icon_map.py`, `tools\names_to_icons.py`, `tools\list_sga.py` | Rebuild the icon map after a game patch (see each script's header) |
 | `tools\mock_trainer.py` | Developer tests on a mock engine (needs the `lupa` Python package) |
+| `tools\art\make_thumb.py` | Makes the mod image (`assets\mod.png`) from an in-game screenshot, using the game's own fonts |
 
 ## Credits
 

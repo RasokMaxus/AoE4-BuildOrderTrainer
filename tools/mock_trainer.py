@@ -107,6 +107,7 @@ def tick(**kw):
     return lua.eval('DC.step_label')
 
 check(lua.eval('DC.show_summary') == False, "Times closed by default")
+check(lua.eval('#DC.summary_rows') == 1, "Times shows only the rows reached so far (1 at the start)")
 check(tick(time=30, vil=7) == "STEP 2 / 6", "7th villager -> shows step 2 (its notes lead to 8 vil)")
 check(lua.eval('BOT.reached[2]') is None and lua.eval('DC.step_time') == "target 0:40", "step 2 not timed until 8 vil")
 check(tick(time=45, vil=8, wood=2) == "STEP 3 / 6", "8 vil at 0:45 -> step 2 reached, step 3 (same count, no time) shown")

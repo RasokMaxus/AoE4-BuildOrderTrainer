@@ -582,13 +582,15 @@ function BOT_JoinNotes(step)
 	return "- " .. table.concat(step.notes, "\n- ")
 end
 
--- Times table: one row per step that has a target time or a recorded time.
+-- Times table: one row per step that has a target time or a recorded time, only up to
+-- the step you are on (rows appear as you get there, not the whole build at once).
 -- Rows go to dc.summary_rows (a grid with fixed columns); dc.summary keeps a text copy.
 function BOT_BuildSummary(build)
 	local rows, lines = {}, { "Step   Target   You     +/-" }
 	for i, st in ipairs(build.steps) do
 		local got = BOT.reached[i] or nil      -- false (not timed) shows as "-"
-		if st.time ~= nil or got ~= nil then
+		local shown = i <= math.max(BOT.step, BOT.progress or 1)
+		if shown and (st.time ~= nil or got ~= nil) then
 			local delta = nil
 			if st.time ~= nil and got ~= nil then delta = got - st.time end
 			local row = {
@@ -596,7 +598,7 @@ function BOT_BuildSummary(build)
 				target = BOT_FormatTarget(st),
 				you = BOT_FormatTime(got),
 				delta = BOT_FormatDelta(delta),
-				late = delta ~= nil and delta > 0,
+				late = delta ~= nil and math.floor(delta + 0.5) > 0,   -- same rounding as the shown +/-
 				current = (i == BOT.step),
 			}
 			table.insert(rows, row)
@@ -701,7 +703,7 @@ function BOT_TickBody()
 		local d = got - st.time
 		dc.delta = BOT_FormatDelta(d)
 		dc.has_delta = true
-		dc.late = d > 0
+		dc.late = math.floor(d + 0.5) > 0   -- "+0:00" counts as on time
 	else
 		dc.delta, dc.has_delta, dc.late = "", false, false
 	end
