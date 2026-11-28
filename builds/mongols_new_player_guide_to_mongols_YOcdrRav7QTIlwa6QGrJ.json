@@ -78,6 +78,9 @@
    },
    "notes": [
     "Once enough @resource/resource_wood.webp@ for the 5 @unit_infantry/spearman-1.webp@ + @building_defensive/outpost.webp@, re-macro to @resource/resource_food.webp@/@resource/resource_gold.webp@ and age up with 6 @unit_worker/villager-mongols.webp@ on @landmark_mongols/deer-stones.webp@"
+   ],
+   "gameplan": [
+    "If can't tower rush, a fast @building_mongols/pasture.webp@ opening is okay"
    ]
   },
   {
@@ -93,6 +96,9 @@
    },
    "notes": [
     "Rally to @resource/resource_wood.webp@ until 7 total, then back to @resource/resource_food.webp@ to 12. Get @technology_economy/wheelbarrow.webp@ when you can."
+   ],
+   "gameplan": [
+    "Leave 5 on @resource/resource_food.webp@ and 4 on @resource/resource_gold.webp@ as you age up. @landmark_mongols/deer-stones.webp@ @unit_worker/villager-mongols.webp@ will go back to @resource/resource_food.webp@ once done with 1 to @resource/resource_gold.webp@ ."
    ]
   },
   {
@@ -153,6 +159,9 @@
    },
    "notes": [
     "Add @building_technology/blacksmith.webp@ when able and research @technology_military/steeled-arrow.webp@+@technology_military/iron-undermesh.webp@. Slowly add @building_mongols/pasture.webp@ while being aggressive."
+   ],
+   "gameplan": [
+    "Either all in in Feudal or re-arrange @unit_worker/villager-mongols.webp@ and go up to Castle with @landmark_mongols/kurultai.webp@ !"
    ]
   }
  ],

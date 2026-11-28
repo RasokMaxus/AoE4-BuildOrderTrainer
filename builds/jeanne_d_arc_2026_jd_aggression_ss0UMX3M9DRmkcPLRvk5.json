@@ -98,6 +98,9 @@
    },
    "notes": [
     "@unit_jeanne/jeanne-darc-peasant-1.webp@ + 3 @resource/sheep.webp@@unit_worker/villager.webp@ build @landmark_french/school-of-cavalry.webp@"
+   ],
+   "gameplan": [
+    "@unit_jeanne/jeanne-darc-peasant-1.webp@ stays on sheep the whole Dark Age"
    ]
   },
   {

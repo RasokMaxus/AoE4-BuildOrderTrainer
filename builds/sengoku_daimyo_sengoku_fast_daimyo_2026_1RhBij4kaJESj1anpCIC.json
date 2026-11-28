@@ -163,6 +163,9 @@
    },
    "notes": [
     "Age up with 5 @resource/sheep.webp@@unit_worker/villager-japanese.webp@ @landmark_japanese/koka-township-1.webp@"
+   ],
+   "gameplan": [
+    "Remember to scout enemy for rush. if they are rushing you in dark age, only build 1 @unit_sengoku/yatai.webp@ and no @technology_japanese/towara-1.webp@ . Instant up to feudal and make archers."
    ]
   },
   {

@@ -217,6 +217,9 @@
    },
    "notes": [
     "1 @resource/resource_wood.webp@@unit_worker/villager-delhi.webp@ -> @abilities/repair.webp@@building_economy/house.webp@"
+   ],
+   "gameplan": [
+    "The next sections assume that you chose the second option."
    ]
   },
   {
@@ -416,6 +419,12 @@
    },
    "notes": [
     "If you are forced to stay in @age/age_2.webp@ for longer and make units, train additional @unit_delhi/scholar.webp@ so you don't float over 600 @resource/resource_gold.webp@, or trade it for @resource/resource_food.webp@ at a @building_economy/market.webp@ for a faster @age/age_3.webp@"
+   ],
+   "gameplan": [
+    "Army composition:",
+    "@unit_delhi/ghazi-raider-2.webp@",
+    "Add @unit_infantry/spearman-1.webp@ vs @unit_cavalry/lancer-3.webp@",
+    "Add @unit_infantry/archer-2.webp@ vs @unit_infantry/spearman-1.webp@"
    ]
   },
   {
@@ -462,6 +471,10 @@
    },
    "notes": [
     "A few seconds before @age/age_3.webp@ move @unit_delhi/scholar.webp@ near @resource/relics.webp@ to grab them as soon as you age up."
+   ],
+   "gameplan": [
+    "Make sure to have at least 2 @building_military/barracks.webp@ , 2 @building_military/archery-range.webp@ and 2 @building_military/stable.webp@ by the time you age up to start producing @unit_infantry/man-at-arms-1.webp@ + @unit_infantry/crossbowman-3.webp@ + @unit_cavalry/lancer-3.webp@ at the same time that you get upgrades.",
+    "Order of priority is @building_military/stable.webp@ always first, then either @building_military/barracks.webp@ or @building_military/archery-range.webp@ depeding on whether you need @unit_infantry/spearman-1.webp@ or @unit_infantry/archer-2.webp@ upgraded first."
    ]
   },
   {
@@ -575,6 +588,12 @@
    },
    "notes": [
     "Delay @building_economy/farm.webp@ transition as much as possible, gather from @resource/berrybush.webp@ and @resource/deer.webp@ instead."
+   ],
+   "gameplan": [
+    "Army composition:",
+    "@unit_cavalry/lancer-3.webp@ + @unit_infantry/archer-2.webp@",
+    "Add @unit_infantry/spearman-1.webp@ and @unit_infantry/crossbowman-3.webp@ vs @unit_cavalry/lancer-3.webp@",
+    "Switch @unit_cavalry/lancer-3.webp@ for @unit_delhi/ghazi-raider-2.webp@ when enemy starts making @unit_infantry/crossbowman-3.webp@ and make @unit_infantry/man-at-arms-1.webp@ as frontline"
    ]
   },
   {
@@ -672,6 +691,12 @@
    "notes": [
     "Military buildings proportions:",
     "10 @building_military/barracks.webp@; 5 @building_military/archery-range.webp@; 10 @building_military/stable.webp@"
+   ],
+   "gameplan": [
+    "Ideal army composition:",
+    "@unit_delhi/ghazi-raider-2.webp@ + @unit_delhi/war-elephant.webp@ + @unit_delhi/sultans-elite-tower-elephant-4.webp@ + @unit_delhi/scholar.webp@",
+    "Add @unit_infantry/man-at-arms-1.webp@ and @unit_infantry/archer-2.webp@ vs @unit_infantry/spearman-1.webp@",
+    "Add @unit_infantry/crossbowman-3.webp@ vs @unit_cavalry/lancer-3.webp@"
    ]
   }
  ],

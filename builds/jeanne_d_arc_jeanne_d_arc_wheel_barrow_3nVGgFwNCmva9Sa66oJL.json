@@ -112,7 +112,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "Shift + Click your 2 @unit_worker/villager.webp@ building the @landmark_french/school-of-cavalry.webp@ back to @resource/resource_gold.webp@"
+   ]
   },
   {
    "age": 2,
@@ -138,7 +141,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "if you are producing only @unit_french/royal-knight-2.webp@ I recommand to keep a 50/50 split between @resource/resource_food.webp@ and @resource/resource_gold.webp@ because @unit_jeanne/jeanne-darc-woman-at-arms-2.webp@ can @ability_jeanne/ability-consecrate-1.webp@ your @building_military/stable.webp@"
+   ]
   }
  ],
  "video": "https://www.youtube.com/embed/qopjNhzmL3Q",

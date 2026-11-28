@@ -32,7 +32,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "Remember to build your cistern and hosue inside TC Range without blocking buildings later."
+   ]
   },
   {
    "age": 1,
@@ -125,7 +128,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "You will get the final 100 @resource/resource_stone.webp@ for the 5th cistern with the Landmark and buildings in early feudal. Then construct the 5th @building_byzantines/cistern-1.webp@ on the 2nd @resource/berrybush.webp@"
+   ]
   },
   {
    "age": 1,
@@ -218,7 +224,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "For now, stay in your base, and start securing 2nd and 3rd berries after each other with your infantry units, while your horsemen are raiding. If your opponent is playing greedy like FC or 2TC, then you pull infantry fwd and make @unit_byzantines/cheirosiphon-3.webp@ and find timing. If they are playing 1tc aggression, then you just focus on making units and aging to castle at 12 mins."
+   ]
   },
   {
    "age": 2,
@@ -327,7 +336,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "Every time you secure a resource, do it with 5 @unit_worker/villager.webp@ and build an @building_defensive/outpost.webp@ to house all of them in case of raids to buy you time to respond. Think of @building_defensive/outpost.webp@ as delays, that give you time to defend with units."
+   ]
   },
   {
    "age": 2,

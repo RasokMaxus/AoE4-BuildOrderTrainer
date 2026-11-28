@@ -160,6 +160,12 @@
    },
    "notes": [
     "Build @building_japanese/farmhouse-1.webp@ with @resource/resource_food.webp@@unit_worker/villager-japanese.webp@. Research @technology_japanese/towara-1.webp@."
+   ],
+   "gameplan": [
+    "Decide:",
+    "- Leave 10 on @resource/resource_wood.webp@ for Feudal rush with @unit_sengoku/yari-2.webp@ . For double @building_military/stable.webp@ and @technology_sengoku/takeda_daimyo_1.webp@ .",
+    "For example against knight civs, you can outmass with @unit_sengoku/yari-2.webp@ .",
+    "- Leave 13 on @resource/resource_wood.webp@ for Feudal rush with @unit_japanese/yumi-ashigaru-2.webp@ + @unit_sengoku/yari-2.webp@ , i.e. @building_military/stable.webp@ + @building_military/archery-range.webp@"
    ]
   },
   {
@@ -273,6 +279,9 @@
    },
    "notes": [
     "Build @landmark_sengoku/sake_brewery.webp@ with 14@resource/resource_food.webp@@unit_worker/villager-japanese.webp@."
+   ],
+   "gameplan": [
+    "Build another @technology_sengoku/takeda_daimyo_2.webp@ and later @technology_sengoku/takeda_daimyo_3.webp@ for deflective armor on ."
    ]
   },
   {

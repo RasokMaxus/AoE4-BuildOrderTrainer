@@ -16,7 +16,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "Keep making @unit_jin/mounted-villager.webp@ , with 1 or 2 at que"
+   ]
   },
   {
    "age": -1,
@@ -154,7 +157,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "send Emissary to closest trade post and build tributary"
+   ]
   },
   {
    "age": -1,
@@ -182,7 +188,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "focus on relics and Iron Pagodas"
+   ]
   }
  ],
  "video": "https://www.youtube.com/embed/d_vP08tT3NY",

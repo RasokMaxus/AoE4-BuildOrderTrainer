@@ -145,7 +145,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "At 12:00, you can have around 15 @unit_french/royal-knight-2.webp@ and 10 @unit_infantry/archer-2.webp@ and be on your way to aging up."
+   ]
   }
  ],
  "video": "https://www.youtube.com/embed/4DLhhb91xSg",

@@ -115,6 +115,9 @@
    },
    "notes": [
     "Force drop @resource/resource_food.webp@ for faster @age/age_2.webp@"
+   ],
+   "gameplan": [
+    "@unit_cavalry/scout.webp@ around your base. Search nearest @resource/deer.webp@ pack for @building_economy/town-center.webp@ positioning."
    ]
   },
   {
@@ -374,6 +377,9 @@
    },
    "notes": [
     "Move 5 @unit_jin/mounted-villager.webp@ from @resource/resource_gold.webp@ to @resource/sheep.webp@"
+   ],
+   "gameplan": [
+    "Place @landmark_jin/dragon-pavilion.webp@ on main @resource/resource_gold.webp@ if opponent is aggressive or on @resource/boar.webp@ / @resource/deer.webp@ if you are not under pressure. Ideally you want to place it somewhere where 2 resources are protected (like 2 @resource/resource_food.webp@ sources or 1 @resource/resource_food.webp@ source and 1 @resource/resource_gold.webp@ vein)."
    ]
   },
   {

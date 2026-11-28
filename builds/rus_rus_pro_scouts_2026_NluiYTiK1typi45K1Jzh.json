@@ -83,6 +83,9 @@
    },
    "notes": [
     "Age up to feudal with @landmark_rus/the-golden-gate.webp@ with 5 @unit_worker/villager.webp@"
+   ],
+   "gameplan": [
+    "Your vills on wood will gather 2x rounds of 40 @resource/resource_wood.webp@"
    ]
   },
   {

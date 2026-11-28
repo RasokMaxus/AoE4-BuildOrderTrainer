@@ -67,6 +67,9 @@
    },
    "notes": [
     "@landmark_chinese/imperial-academy.webp@ with 5 @unit_worker/villager-china.png@ from @resource/sheep.png@"
+   ],
+   "gameplan": [
+    "Remember to eat sheep and not @resource/berrybush.png@"
    ]
   },
   {

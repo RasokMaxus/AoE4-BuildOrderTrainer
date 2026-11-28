@@ -131,6 +131,9 @@
    },
    "notes": [
     "Build @landmark_ottomans/twin-minaret-medrese-1.webp@ with 4 @resource/resource_food.webp@@unit_worker/villager-ottomans.webp@"
+   ],
+   "gameplan": [
+    "Use your @unit_infantry/spearman-1.webp@ to harass or push @resource/deer.webp@ to @building_economy/town-center.webp@"
    ]
   },
   {
@@ -289,6 +292,10 @@
    },
    "notes": [
     "End of build order. Decide now if you want to continue to build army or go castle and grab relics and get 2nd tc / timing attack. Up to you to make these decisions :)"
+   ],
+   "gameplan": [
+    "Remember to switch @building_ottomans/military-school-1.webp@ to @unit_ottomans/sipahi-2.webp@ . Your 2nd or 3rd @building_ottomans/military-school-1.webp@ will build @unit_ottomans/mehter-2.webp@",
+    "For Vizier points go @technology_ottomans/field-work-1.webp@ -> @technology_ottomans/military-campus-1.webp@ -> two routes: All in route: @technology_ottomans/janissary-company-1.webp@ @technology_ottomans/great-bombard-vizier.webp@ . Long game route: @technology_ottomans/advanced-academy-1.webp@ @technology_ottomans/siege-crews-1.webp@"
    ]
   }
  ],

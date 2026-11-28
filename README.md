@@ -54,6 +54,10 @@ send them the folder `Documents\My Games\Age of Empires IV\mods\extension\local\
 
 ## How it works
 
+- **Info texts:** the notes a build's author adds under a step or at the end of an age (the (i) rows on aoe4guides.com)
+  are shown with that step. The site's overlay download leaves them out, so the importer fetches them separately.
+  For builds imported before this, run `py -3 tools/import_aoe4guides.py --gameplans` once. Rows that are blank on the
+  site are skipped.
 - **Step progress:** a step is reached when you have its villager count and age (or, for a step that asks for
   nothing more, when its target time passes). A step's instructions appear as soon as you're past the step before it,
   so instructions written either as "do this at 7 villagers" or as "next 3 villagers go to gold" both show in time.

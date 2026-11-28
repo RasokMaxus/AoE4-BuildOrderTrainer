@@ -441,6 +441,12 @@
    },
    "notes": [
     "Build small @building_defensive/palisade-wall.webp@ around @resource/relics.webp@ to deny them from opponents playing for Fast Castle."
+   ],
+   "gameplan": [
+    "Army composition:",
+    "@unit_delhi/ghazi-raider-2.webp@ to raid",
+    "@unit_infantry/spearman-1.webp@ vs @unit_cavalry/lancer-3.webp@",
+    "@unit_infantry/archer-2.webp@ vs @unit_infantry/spearman-1.webp@ & @unit_infantry/archer-2.webp@"
    ]
   },
   {
@@ -533,6 +539,9 @@
    },
    "notes": [
     "Put 1 @unit_delhi/scholar.webp@ inside @building_military/stable.webp@ right before landmark is completed"
+   ],
+   "gameplan": [
+    "Make sure to have at least 2 of each @building_military/barracks.webp@ @building_military/archery-range.webp@ @building_military/stable.webp@ by the time you age up to start producing @unit_infantry/man-at-arms-1.webp@ + @unit_infantry/crossbowman-3.webp@ + @unit_cavalry/lancer-3.webp@ at the same time that you get upgrades."
    ]
   },
   {
@@ -666,6 +675,13 @@
    },
    "notes": [
     "Delay @building_economy/farm.webp@ transition as much as possible, gather from @resource/berrybush.webp@ and @resource/deer.webp@ instead."
+   ],
+   "gameplan": [
+    "Ideal army composition:",
+    "@unit_infantry/man-at-arms-1.webp@ + @unit_infantry/crossbowman-3.webp@",
+    "Add @unit_delhi/ghazi-raider-2.webp@ vs @unit_infantry/crossbowman-3.webp@",
+    "Add @unit_infantry/spearman-1.webp@ vs @unit_cavalry/horseman-1.webp@ & @unit_cavalry/lancer-3.webp@",
+    "Make a handful of @unit_cavalry/lancer-3.webp@ to raid."
    ]
   },
   {
@@ -697,6 +713,9 @@
    },
    "notes": [
     "Make @unit_delhi/scholar.webp@ up to 20, but don't build more than 3 @building_religious/mosque.webp@, the other will garrison on @landmark_delhi/hisar-academy.webp@."
+   ],
+   "gameplan": [
+    "We are making @landmark_delhi/hisar-academy.webp@ for the final infantry army composition"
    ]
   },
   {
@@ -793,6 +812,12 @@
    "notes": [
     "Production buildings:",
     "10 @building_military/barracks.webp@; 5 @building_military/archery-range.webp@; 10 @building_military/stable.webp@; 1 @building_military/siege-workshop.webp@"
+   ],
+   "gameplan": [
+    "Ideal army composition:",
+    "@unit_infantry/man-at-arms-1.webp@ + @unit_infantry/handcannoneer-4.webp@ + @unit_delhi/ghazi-raider-2.webp@",
+    "Add @unit_infantry/spearman-1.webp@ / @unit_delhi/war-elephant.webp@ vs @unit_cavalry/lancer-3.webp@",
+    "Add @unit_siege/mangonel-3.webp@ vs big masses of @unit_infantry/crossbowman-3.webp@ / @unit_infantry/handcannoneer-4.webp@ . Although @unit_delhi/ghazi-raider-2.webp@ should be enough to deal with them."
    ]
   }
  ],

@@ -31,6 +31,17 @@ CIV_DIRS = {
 }
 
 MANUAL = {
+    # Added 2026-11-28 (verified in game data; see icon_map.json history)
+    "technology_economy/double-broadaxe": "icons/races/common/upgrades/wood_gather_1",
+    "technology_economy/acid-distilization": "icons/races/common/upgrades/gold_gather_2",
+    "building_technology/madrasa": "icons/races/common/buildings/university",
+    "civilization_flag/eng": "images/civ_flags/civ_icon_medium_britons",
+    "civilization_flag/fre": "images/civ_flags/civ_icon_medium_french",
+    "civilization_flag/jda": "images/civ_flags/civ_icon_medium_historic_fre",
+    "civilization_flag/hol": "images/civ_flags/civ_icon_medium_house_of_lancaster",
+    "civilization_flag/mal": "images/civ_flags/civ_icon_medium_malian",
+    "civilization_flag/rus": "images/civ_flags/civ_icon_medium_rus",
+    "civilization_flag/hos": "icons/races/templar/commanderieflags/civ_icon_medium_knight_hospitalier",
     "resource/resource_food": "icons/resources/resource_food_icon",
     "resource/resource_wood": "icons/resources/resource_wood_icon",
     "resource/resource_gold": "icons/resources/resource_gold_icon",

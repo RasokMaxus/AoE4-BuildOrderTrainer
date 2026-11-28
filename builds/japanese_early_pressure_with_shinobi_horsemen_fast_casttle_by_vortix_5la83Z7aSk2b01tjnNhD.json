@@ -32,7 +32,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "Queue up two @unit_infantry/spearman-1.webp@ at the @building_military/barracks.webp@ and use them to pressure the enemy's gold"
+   ]
   },
   {
    "age": 1,
@@ -61,7 +64,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "By this point, you will already have the resources to have @technology_japanese/towara-1.webp@"
+   ]
   },
   {
    "age": 1,
@@ -122,7 +128,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "After having 5 vill in @resource/resource_wood.webp@ , the @resource/rally.webp@ will be switched to @resource/sheep.webp@"
+   ]
   },
   {
    "age": 1,
@@ -135,7 +144,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "If the opponent is purely booming without army, consider sending villagers to @resource/deer.webp@ ; if they are playing aggressive, stay on @resource/sheep.webp@ and @resource/berrybush.webp@"
+   ]
   },
   {
    "age": 2,
@@ -164,7 +176,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "Once the 3 @unit_cavalry/horseman-1.webp@ are out, research @technology_military/iron-undermesh.webp@ , As soon as you gain Stone, upgrade @technology_japanese/daimyo-manor-1.webp@ from the tc"
+   ]
   },
   {
    "age": 2,
@@ -225,7 +240,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "The spawning @unit_japanese/shinto-priest-3.webp@ from the @landmark_japanese/floating-gate-2.webp@ places his @ability_japanese/ability-place-yorishiro.webp@ into the @building_military/stable.webp@ and then goes to collect relics. Start your standard composition: @unit_japanese/mounted-samurai-3.webp@ + @unit_japanese/yumi-ashigaru-2.webp@ + @unit_japanese/yumi-bannerman-2.webp@"
+   ]
   },
   {
    "age": 3,
@@ -238,7 +256,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "@ability_japanese/ability-place-yorishiro.webp@ placement: the 2nd @ability_japanese/ability-place-yorishiro.webp@ on @building_military/archery-range.webp@ , the 3rd @ability_japanese/ability-place-yorishiro.webp@ on @building_economy/town-center.webp@ , an the las 4th @ability_japanese/ability-place-yorishiro.webp@ on the eco building you need most @resource/resource_food.webp@ @resource/resource_wood.webp@ @resource/resource_gold.webp@"
+   ]
   }
  ],
  "video": "https://www.youtube.com/embed/wHXYEzL2hCI",

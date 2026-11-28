@@ -101,6 +101,11 @@
    },
    "notes": [
     "@landmark_delhi/dome-of-the-faith.webp@ on @resource/berrybush.webp@ with 4 @resource/berrybush.webp@@unit_worker/villager-delhi.webp@"
+   ],
+   "gameplan": [
+    "@building_economy/mill.webp@ : @technology_economy/wheelbarrow.webp@ @technology_economy/professional-scouts.webp@ @technology_economy/survival-techniques.webp@ @technology_economy/horticulture.webp@",
+    "@building_religious/mosque.webp@ : @technology_delhi/efficient-production.webp@ @technology_religious/piety.webp@ (cancel @technology_religious/piety.webp@ for instant research of @technology_delhi/sanctity.webp@ on feudal age up) @technology_delhi/sanctity.webp@ @technology_delhi/all-seeing-eye.webp@",
+    "@building_economy/lumber-camp.webp@ : @technology_economy/forestry.webp@ @technology_economy/double-broadaxe.webp@"
    ]
   },
   {

@@ -143,7 +143,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "Get @technology_economy/survival-techniques.webp@ whenever you start @resource/deer.webp@"
+   ]
   },
   {
    "age": 2,
@@ -220,7 +223,11 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "End of build order. Consider sending it in feudal with full hirdmen, or adding in more production for @unit_cavalry/horseman-1.webp@ / @unit_infantry/archer-2.webp@",
+    "Age 3 you can go @landmark_vikings/gullinn-temple.webp@ temple for more production out of your existing sacred groves. If they have been burnt down, go Valdemar Castle and xbows instead."
+   ]
   }
  ],
  "video": "https://www.youtube.com/embed/GR8f06In3Fw",

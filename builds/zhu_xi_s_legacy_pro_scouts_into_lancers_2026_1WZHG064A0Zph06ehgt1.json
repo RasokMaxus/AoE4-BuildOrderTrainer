@@ -210,6 +210,9 @@
    },
    "notes": [
     "When @resource/deer.webp@ come in, switch @unit_worker/villager-china.webp@ food sources from @resource/sheep.webp@ to @resource/deer.webp@"
+   ],
+   "gameplan": [
+    "make enough units to take 2 @resource/deer.webp@ packs. Then go castle."
    ]
   },
   {

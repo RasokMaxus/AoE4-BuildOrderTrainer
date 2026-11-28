@@ -185,7 +185,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "Villager counts shown as A+B. A as the normal villager, B is either @unit_scots/highland-cattle.webp@ on berry or @unit_scots/kirkman.webp@ on gold"
+   ]
   }
  ],
  "video": "https://www.youtube.com/embed/H37JNp7pVBU",

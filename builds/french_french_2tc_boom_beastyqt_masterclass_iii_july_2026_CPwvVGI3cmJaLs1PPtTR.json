@@ -262,7 +262,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "Already start looking for your 2nd @building_economy/town-center.webp@ -spot: It is recommended not to pace it too far away, because it is more difficult to defend and the idle time is too high. Usually its a good idea to protect a 2nd @resource/resource_gold.webp@ with it."
+   ]
   },
   {
    "age": 1,
@@ -365,7 +368,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "Think about your military strategy: Against cav-aggression, you might need to add @building_military/barracks.webp@ / @unit_infantry/spearman-1.webp@ . Despite of that, you can decide between (A) @building_military/archery-range.webp@ or (B) @building_military/stable.webp@ followed up by @building_military/archery-range.webp@ only if your opponent adds spears. The following build order shows case B (despite a @civilization_flag/eng.webp@ king),"
+   ]
   },
   {
    "age": 2,
@@ -578,7 +584,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "I decided to end the build order here. Beasty started aging-up to @age/age_3.webp@ at around 10:00 with 8 @unit_worker/villager.webp@ and @landmark_french/guild-hall.webp@ . His opponent added the King's palace (3rd TC) to catch up on eco, but this rendered Beasty full map-control (= @resource/resource_gold.webp@ @resource/relics.webp@ ) with @unit_french/royal-knight-2.webp@ @unit_french/arbaletrier-3.webp@ @unit_cavalry/scout.webp@ , especially against a no cav composition. He added a @building_defensive/keep.webp@ to boost production and switched to a @unit_cavalry/horseman-1.webp@ @unit_french/arbaletrier-3.webp@ -comp. The typical @landmark_french/guild-hall.webp@ to @age/age_4.webp@ with @landmark_french/red-palace.webp@ followed. But watch the full Masterclass (and kindly leave a like on YT) for that, including late-game tips and additional build-orders."
+   ]
   }
  ],
  "video": "https://www.youtube.com/embed/b4BfCqoyQuE",

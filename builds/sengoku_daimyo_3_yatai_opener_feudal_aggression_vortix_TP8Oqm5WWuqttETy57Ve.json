@@ -1,0 +1,261 @@
+{
+ "description": "Standard 3 Yatai Opener into Feudal Aggression with a focus on Yumi archers. I adjusted the timings a little bit based on VortiX's comments during the build order. As always, watch the video for a full picture of how to play the build order.",
+ "civilization": "Sengoku Daimyo",
+ "name": "3 Yatai Opener -> Feudal Aggression [VortiX]",
+ "author": "skiv",
+ "source": "https://aoe4guides.com/builds/TP8Oqm5WWuqttETy57Ve",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 0,
+    "wood": 2,
+    "gold": 3,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "2 @unit_worker/villager.webp@ to @resource/gaiatreeprototypetree.webp@",
+    "4 @unit_worker/villager.webp@ to @resource/resource_gold.webp@ ( 1 @unit_worker/villager.webp@@abilities/repair.webp@ @building_sengoku/matsuri.webp@ on @resource/resource_gold.webp@)",
+    "@building_economy/town-center.webp@ @resource/rally.webp@ to @resource/sheep.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:38",
+   "villager_count": 7,
+   "resources": {
+    "food": 1,
+    "wood": 2,
+    "gold": 4,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@130 @resource/resource_gold.webp@ buy @resource/resource_wood.webp@ at @building_sengoku/matsuri.webp@ to make 1st @unit_sengoku/yatai.webp@ -> @resource/boar.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:00",
+   "villager_count": 9,
+   "resources": {
+    "food": 2,
+    "wood": 2,
+    "gold": 4,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "10th @unit_worker/villager-japanese.webp@ @abilities/repair.webp@@building_japanese/farmhouse-1.webp@ at @resource/berrybush.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:35",
+   "villager_count": 10,
+   "resources": {
+    "food": 4,
+    "wood": 2,
+    "gold": 4,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@130 @resource/resource_gold.webp@ buy @resource/resource_wood.webp@ at @building_sengoku/matsuri.webp@ to make 2nd @unit_sengoku/yatai.webp@ -> @resource/deer.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:20",
+   "villager_count": 15,
+   "resources": {
+    "food": 5,
+    "wood": 2,
+    "gold": 4,
+    "stone": 0,
+    "builder": 4
+   },
+   "notes": [
+    "@abilities/repair.webp@ @landmark_japanese/koka-township-1.webp@ (or @landmark_sengoku/ryokan.webp@ if preferred) with 4 @unit_worker/villager-japanese.webp@@resource/sheep.webp@ -> @resource/sheep.webp@",
+    "@125 @resource/resource_wood.webp@ make 3rd @unit_sengoku/yatai.webp@ -&gt; in base between @resource/sheep.webp@ + @resource/berrybush.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:30",
+   "villager_count": 16,
+   "resources": {
+    "food": 1,
+    "wood": 6,
+    "gold": 4,
+    "stone": 0,
+    "builder": 5
+   },
+   "notes": [
+    "Move 5 @unit_worker/villager-japanese.webp@ @resource/sheep.webp@ to woodline. 1 @unit_worker/villager-japanese.webp@ builds @building_economy/lumber-camp.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:51",
+   "villager_count": 17,
+   "resources": {
+    "food": 2,
+    "wood": 6,
+    "gold": 4,
+    "stone": 0,
+    "builder": 5
+   },
+   "notes": [
+    "@building_economy/town-center.webp@@resource/rally.webp@@resource/resource_wood.webp@ after 2 @unit_worker/villager-japanese.webp@ on @resource/sheep.webp@ (up to 16 @unit_worker/villager-japanese.webp@@resource/resource_wood.webp@)",
+    "@technology_japanese/towara-1.webp@ then @abilities/repair.webp@ 2nd @building_japanese/farmhouse-1.webp@ at @resource/berrybush.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:56",
+   "villager_count": 20,
+   "resources": {
+    "food": 5,
+    "wood": 10,
+    "gold": 4,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@age/age_2.webp@. @abilities/repair.webp@ @technology_sengoku/oda_daimyo_1.webp@ immediately with 1 @unit_worker/villager-japanese.webp@@resource/sheep.webp@ and get @technology_economy/double-broadaxe.webp@",
+    "Scout using @ability_sengoku/ability-shinobi-scout.webp@ @landmark_japanese/koka-township-1.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:15",
+   "villager_count": 22,
+   "resources": {
+    "food": 5,
+    "wood": 11,
+    "gold": 4,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "@abilities/repair.webp@@building_military/barracks.webp@ vs cavalry, otherwise @abilities/repair.webp@@building_military/archery-range.webp@ (using 1 @unit_worker/villager-japanese.webp@@resource/resource_wood.webp@)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:30",
+   "villager_count": 22,
+   "resources": {
+    "food": 6,
+    "wood": 11,
+    "gold": 4,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "Make @unit_sengoku/daimyo.webp@and use to raid.  @abilities/repair.webp@ 2 @building_military/archery-range.webp@ (giving total of 1 @building_military/barracks.webp@ and 2 @building_military/archery-range.webp@, or just 2 @building_military/archery-range.webp@)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:10",
+   "villager_count": 24,
+   "resources": {
+    "food": 4,
+    "wood": 13,
+    "gold": 4,
+    "stone": 0,
+    "builder": 3
+   },
+   "notes": [
+    "@building_economy/town-center.webp@@resource/rally.webp@@resource/sheep.webp@ after 16 @unit_worker/villager-japanese.webp@@resource/resource_wood.webp@ (the 3 builders are sent back to @resource/resource_wood.webp@)",
+    "Start spamming @unit_japanese/yumi-ashigaru-2.webp@ (and @unit_infantry/spearman-1.webp@ if needed)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:00",
+   "villager_count": 26,
+   "resources": {
+    "food": 6,
+    "wood": 16,
+    "gold": 3,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@abilities/repair.webp@@building_japanese/forge-1.webp@ with 1 @unit_worker/villager-japanese.webp@@resource/resource_gold.webp@",
+    "Get @technology_sengoku/higoyumi.webp@ then @technology_military/steeled-arrow.webp@. Use @building_sengoku/matsuri.webp@ to buy resources if needed"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "8:15",
+   "villager_count": 30,
+   "resources": {
+    "food": 9,
+    "wood": 16,
+    "gold": 4,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "@abilities/repair.webp@ 3rd @building_military/archery-range.webp@ (and eventually 2nd @building_military/barracks.webp@ if needed)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "8:30",
+   "villager_count": 31,
+   "resources": {
+    "food": 8,
+    "wood": 16,
+    "gold": 4,
+    "stone": 0,
+    "builder": 3
+   },
+   "notes": [
+    "@abilities/repair.webp@@technology_sengoku/takeda_daimyo_1.webp@ @125 @resource/resource_stone.webp@. Get @technology_military/iron-undermesh.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [],
+   "gameplan": [
+    "End of build order. Non-stop pressure from here on out.",
+    "Benchmark: At 10:00, VortiX has 2 @unit_sengoku/daimyo.webp@ , 6 @unit_infantry/spearman-1.webp@ , and 23 @unit_japanese/yumi-ashigaru-2.webp@"
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/yEqKNVfzBXg",
+ "season": "Season 14",
+ "map": "Land",
+ "strategy": "Timing Attack"
+}

@@ -227,7 +227,11 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "BONUS: Auto villager timings (with 1 TC)",
+    "00:00 6 vils, 00:22 7 vils, 00:44 8 vils, 01:06 9 vils, 01:28 10 vils, 01:50 11 vils, 02:12 12 vils, 02:34 13 vils, 02:56 14 vils, 03:18 15 vils, 03:40 16 vils, 04:02 17 vils, 04:24 18 vils, 04:46 19 vils, 05:08 20 vils, 05:30 21 vils, 05:52 22 vils, 06:14 23 vils, 06:36 24 vils, 06:58 25 vils, 07:20 26 vils, 07:42 27 vils, 08:04 28 vils, 08:26 29 vils, 08:48 30 vils"
+   ]
   }
  ],
  "video": "https://www.youtube.com/embed/3AqIiuRbd_w",

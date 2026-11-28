@@ -1,0 +1,262 @@
+{
+ "description": "The Disgusting Border Reiver Mustering Build of Swaggy Professor that needs to be nerfed",
+ "civilization": "Scots",
+ "name": "Swaggy's Border Reiver",
+ "author": "murtuk",
+ "source": "https://aoe4guides.com/builds/ZDOq0hgMof9iDHZItWg5",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 5,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 1
+   },
+   "notes": [
+    "5@resource/resource_food.webp@ + 1 @unit_scots/highland-cattle.webp@ to @resource/berrybush.webp@",
+    "1@abilities/repair.webp@ to @building_scots/tower-house.webp@+@building_economy/mining-camp.webp@ on @resource/resource_gold.webp@",
+    "2 more @resource/rally.webp@ to @resource/resource_gold.webp@ to help builders"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:20",
+   "villager_count": 7,
+   "resources": {
+    "food": 5,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "3@resource/resource_food.webp@to @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:00",
+   "villager_count": 9,
+   "resources": {
+    "food": 3,
+    "wood": 3,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Now @resource/rally.webp@@resource/resource_food.webp@ until age up",
+    "Make 5 more @unit_scots/highland-cattle.webp@from @building_scots/tower-house.webp@ to each near @resource/berrybush.webp@ WITHOUT distrupting constant vil production"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:30",
+   "villager_count": 10,
+   "resources": {
+    "food": 7,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "After having 75 @resource/resource_wood.webp@, those 3 go to @resource/resource_food.webp@ (wood for @building_economy/mill.webp@on @resource/deer.webp@)"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:50",
+   "villager_count": 11,
+   "resources": {
+    "food": 8,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@building_economy/mill.webp@on @resource/deer.webp@with 8 from @resource/sheep.webp@, Research @technology_economy/survival-techniques.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:55",
+   "villager_count": 17,
+   "resources": {
+    "food": 8,
+    "wood": 1,
+    "gold": 6,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "Start @age/age_2.webp@@landmark_scots/abbey-of-the-isles.webp@with 2 from@resource/resource_food.webp@ and back to @resource/resource_wood.webp@",
+    "1@resource/sheep.webp@ to @resource/resource_wood.webp@, all other @resource/sheep.webp@to@resource/resource_gold.webp@ and @resource/rally.webp@@resource/resource_gold.webp@ until 8"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "4:40",
+   "villager_count": 20,
+   "resources": {
+    "food": 9,
+    "wood": 1,
+    "gold": 8,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "Now @resource/rally.webp@@resource/resource_food.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "5:45",
+   "villager_count": 23,
+   "resources": {
+    "food": 12,
+    "wood": 1,
+    "gold": 8,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "@resource/rally.webp@@building_economy/house.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:20",
+   "villager_count": 25,
+   "resources": {
+    "food": 14,
+    "wood": 3,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@age/age_2.webp@ finishes at 6:20"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:21",
+   "villager_count": 25,
+   "resources": {
+    "food": 14,
+    "wood": 3,
+    "gold": 0,
+    "stone": 0,
+    "builder": 8
+   },
+   "notes": [
+    "Start @age/age_3.webp@@landmark_scots/tower-of-skye.webp@ with all (8)@resource/resource_gold.webp@and back to@resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:15",
+   "villager_count": 27,
+   "resources": {
+    "food": 16,
+    "wood": 3,
+    "gold": 0,
+    "stone": 0,
+    "builder": 8
+   },
+   "notes": [
+    "@abilities/repair.webp@@building_scots/mustering-hall.webp@"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "time": "7:35",
+   "villager_count": 28,
+   "resources": {
+    "food": 17,
+    "wood": 3,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@age/age_3.webp@finishes at 7:35",
+    "Now @resource/rally.webp@to @resource/resource_wood.webp@, Send all other (7)@resource/resource_food.webp@ to"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "time": "8:00",
+   "villager_count": 30,
+   "resources": {
+    "food": 9,
+    "wood": 13,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Muster the 12 [::borderreiver] and KILL SOME VILS",
+    "10@resource/resource_food.webp@to@resource/resource_wood.webp@, Research@technology_economy/double-broadaxe.webp@"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "time": "8:45",
+   "villager_count": 32,
+   "resources": {
+    "food": 11,
+    "wood": 13,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@abilities/repair.webp@@building_military/stable.webp@ and make @unit_cavalry/knight-2.webp@ non-stop",
+    "Also put [::saintsrelic] into @building_military/stable.webp@ to produce faster",
+    "After 2 mins, make @building_technology/blacksmith.webp@ close to enemy, put the relic there to heal",
+    "You can finish the game like this"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [],
+   "gameplan": [
+    "Villager counts shown as A+B. A as the normal villager, B is either @unit_scots/highland-cattle.webp@ on berry or @unit_scots/kirkman.webp@ on gold"
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/vRM5B-84laA",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": null
+}

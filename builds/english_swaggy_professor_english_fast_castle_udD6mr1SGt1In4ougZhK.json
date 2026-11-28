@@ -96,7 +96,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "scout opponent around this time if they are building units, build a tower near your gold."
+   ]
   },
   {
    "age": 1,
@@ -125,7 +128,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "just farm now,keep scouting the enemy and if they are building troops remember to build a tower to defend your gold. the farm is defended by the TC."
+   ]
   },
   {
    "age": 2,
@@ -170,7 +176,13 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "From here, start researching.",
+    "Build Monastery, get Relics.",
+    "Go to stone, build a second TC.",
+    "Train knights and harass the enemy with king."
+   ]
   }
  ],
  "video": "https://www.youtube.com/embed/LoOd-2GUuCY",

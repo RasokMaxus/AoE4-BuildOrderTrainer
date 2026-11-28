@@ -31,7 +31,10 @@ CIVS = {
     "Tughlaq Dynasty", "Vikings", "Zhu Xi's Legacy",
 }
 
-ICON = re.compile(r"@([^@]+)@")
+# An icon is @path.webp@ (no spaces). Authors also type a lone "@" as text ("@130 gold",
+# "barracks @ ovoo"); matching any @...@ pair paired those wrongly and shifted every icon
+# after them into plain text.
+ICON = re.compile(r"@([^@\s]+?\.(?:webp|png|jpg))@", re.I)
 
 
 def lua_str(s):
@@ -69,7 +72,7 @@ def icon_word(m):
 
 
 def clean_note(n):
-    n = html.unescape(str(n))
+    n = re.sub(r"<[^>]+>", "", html.unescape(str(n)))
     n = ICON.sub(icon_word, n)
     return re.sub(r"\s+", " ", n).strip()
 
@@ -79,15 +82,42 @@ _MAP_FILE = Path(__file__).resolve().parent / "icon_map.json"
 ICON_MAP = json.loads(_MAP_FILE.read_text(encoding="utf-8")) if _MAP_FILE.exists() else {}
 
 
+# Some authors write an icon as text, "[::name]". Names -> game icons, checked in the game data
+# (screen_name -> icon_name in ReferenceAttributes, 2026-11-28).
+TEXT_ICONS = {
+    "borderreiver": "icons/races/scots/units/border_reiver",                       # Border Reiver (unit_border_reiver_4_sco)
+    "saintsrelic": "icons/races/scots/abilities/abbey_of_the_isles_healing_aura_sco",  # Saint's Relic (Abbey of the Isles ability)
+}
+TEXT_ICON = re.compile(r"\[::([A-Za-z0-9_]+)\]")
+
+
+def text_segments(text):
+    """Words of plain text; "[::name]" with a known name becomes an icon (unknown ones stay as text)."""
+    segs = []
+    for w in text.split():
+        pos = 0
+        for m in TEXT_ICON.finditer(w):
+            icon = TEXT_ICONS.get(m.group(1).lower())
+            if icon is None:
+                continue
+            if w[pos:m.start()]:
+                segs.append(("t", w[pos:m.start()]))
+            segs.append(("i", icon))
+            pos = m.end()
+        if w[pos:]:
+            segs.append(("t", w[pos:]))
+    return segs
+
+
 def note_segments(n):
     """Split a note into ("t", word) and ("i", game icon path) pieces, in order.
     Words are separate pieces so the panel can wrap between them. Icons with no
     game equivalent stay as [word] text."""
-    n = html.unescape(str(n))
+    n = re.sub(r"<[^>]+>", "", html.unescape(str(n)))   # drop HTML tags like <b>OR</b>
     segs = []
     pos = 0
     for m in ICON.finditer(n):
-        segs += [("t", w) for w in n[pos:m.start()].split()]
+        segs += text_segments(n[pos:m.start()])
         key = re.sub(r"\.(webp|png|jpg)$", "", m.group(1).strip(), flags=re.I)
         if key in ICON_MAP:
             segs.append(("i", ICON_MAP[key]))
@@ -96,7 +126,7 @@ def note_segments(n):
             if w:
                 segs.append(("t", w))
         pos = m.end()
-    segs += [("t", w) for w in n[pos:].split()]
+    segs += text_segments(n[pos:])
     return segs
 
 
@@ -217,6 +247,12 @@ def convert(path):
         res = st.get("resources") or {}
         food, wood, gold, stone = (max(0, to_int(res.get(k))) for k in ("food", "wood", "gold", "stone"))
         builder = max(0, to_int(res.get("builder"), 0))
+        # A row that is blank on the site (no text, info, time, villagers or resources) shows as an empty
+        # step on the panel: skip it.
+        if (not any(clean_note(n) for n in (st.get("notes") or []) + (st.get("gameplan") or []))
+                and parse_time(st.get("time")) is None and to_int(st.get("villager_count"), -1) <= 0
+                and food + wood + gold + stone + builder == 0):
+            continue
         vil = to_int(st.get("villager_count"), -1)
         if vil < 0:
             vil = food + wood + gold + stone + builder
@@ -228,7 +264,8 @@ def convert(path):
         last_age = age
         pop = to_int(st.get("population_count"), -1)
         time = parse_time(st.get("time"))
-        raw = [n for n in (st.get("notes") or []) if clean_note(n)]
+        # "gameplan" = the site's (i) info text, added by import_aoe4guides.py (the overlay format leaves it out).
+        raw = [n for n in (st.get("notes") or []) + (st.get("gameplan") or []) if clean_note(n)]
         notes = [clean_note(n) for n in raw]
         segs = [note_segments(n) for n in raw]
         raw_vil = to_int(st.get("villager_count"), -1)

@@ -51,7 +51,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "@unit_hre/prelate.webp@ Keep Prelate on wood & Food while aging up, away from Meinwork: Prelate must inspire resource gathering villagers."
+   ]
   },
   {
    "age": 1,
@@ -64,7 +67,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "You may take 3 @unit_worker/villager.webp@ villagers from gold or wood to take one row of @resource/resource_stone.webp@ stone, in order to get the @technology_defensive/arrow-slits.webp@ Arrowslit Upgrade and build a @building_defensive/outpost.webp@ Tower on gold for protection if against aggro civ."
+   ]
   },
   {
    "age": 1,

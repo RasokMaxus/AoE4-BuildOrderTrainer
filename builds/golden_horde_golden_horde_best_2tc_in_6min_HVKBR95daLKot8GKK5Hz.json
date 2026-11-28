@@ -125,7 +125,10 @@
     "stone": 0,
     "builder": -1
    },
-   "notes": []
+   "notes": [],
+   "gameplan": [
+    "After you finish building 2nd @building_economy/town-center.webp@ you will need to go heavy on food or else you will have a hard time to make military units and villagers constantly."
+   ]
   }
  ],
  "video": "",
