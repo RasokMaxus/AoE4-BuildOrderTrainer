@@ -127,6 +127,10 @@ BOT_AGE_NAMES = { "Dark", "Feudal", "Castle", "Imperial" }
 Core_RegisterModule(BOT_MODULE)
 
 function BOTrainer_OnGameSetup()
+	-- Remove a panel left over from an earlier match (seen in AGS Plus: a player saw the panel
+	-- after leaving a match with it on, without restarting the game). The panel is created
+	-- later, in Start. Local UI only; the saved position and last build per civ are not touched.
+	pcall(UI_Remove, BOT.ui)
 	if UI_IsReplay() then
 		Core_UnregisterModule(BOT_MODULE)
 	end
@@ -152,11 +156,10 @@ end
 -- (it depends only on the lobby option and the player list).
 --  * One human player (solo / vs AI): setsimpause(); Start resumes with
 --    Misc_SetSimRate(default) (the call the game's speed cheats use).
---  * Two or more humans: Game_AddScheduledMPPause(0, 1), the multiplayer pause
---    the game's own boon mode uses ("must be called from all human players on
---    game initialization"); each player's Start sends Game_RequestDisableMPPause().
--- None of this is proven outside the game's own modes yet: every call is
--- wrapped in pcall and the panel shows what happened (dc.pause_info).
+--  * Two or more humans: no pause (single player only). Game_AddScheduledMPPause
+--    was tried: it returned without error but never paused a normal 2-player
+--    match (tested in AGS Plus 2026-11-28); the game only uses it in Crucible mode.
+-- Calls are wrapped in pcall and the panel shows what happened (dc.pause_info).
 -----------------------------------------------------------------------
 
 function BOT_OptionStartPaused()
@@ -180,22 +183,14 @@ end
 -- after the panel is created (tested: freezing in the same step left the panel
 -- undrawn, since the next step was ~100 s away).
 BOT_FREEZE_DELAY = 0.5       -- game seconds (solo)
-BOT_MP_PAUSE_TICKS = 8       -- simulation ticks ahead (multiplayer, ~1 s)
 
 function BOT_StartPaused()
 	BOT.dc.is_waiting = false
 	if not BOT_OptionStartPaused() then return end
 	BOT.humans = BOT_CountHumans()
 	if BOT.humans >= 2 then
-		BOT.wait_mode = "mp"
-		-- Called at match start on every machine, as the docs require; the pause
-		-- itself is scheduled a few ticks ahead so the panel is drawn first.
-		local okt, ticks = pcall(World_GetGameTicks)
-		local frame = okt and (ticks + BOT_MP_PAUSE_TICKS) or 0
-		local ok, err = pcall(Game_AddScheduledMPPause, frame, 1)
-		BOT.dc.wait_text = "Game paused. Pick your build, then press Start. The game resumes when every player has pressed Start."
-		BOT.dc.pause_info = ok and ("pause scheduled at tick " .. tostring(frame)) or ("pause failed: " .. tostring(err))
-		BOT.dc.is_waiting = ok
+		BOT.wait_mode = "none"   -- multiplayer: no pause (see above)
+		return
 	else
 		BOT.wait_mode = "sp"
 		BOT.dc.wait_text = "Game paused. Pick your build, then press Start."
@@ -253,28 +248,13 @@ end
 
 function BOT_Cmd_StartGame(context)
 	local info = {}
-	if BOT.wait_mode == "mp" then
-		local ok, err = pcall(Game_RequestDisableMPPause)
-		table.insert(info, ok and "ready sent" or ("ready failed: " .. tostring(err)))
-		BOT.dc.wait_text = "Waiting for the other players to press Start..."
-	else
-		local ok1, rate = pcall(Misc_GetSimDefaultStepsPerSecond)
-		local ok2, err2 = pcall(Misc_SetSimRate, ok1 and rate or 8)
-		BOT.frozen = false
-		if not ok2 then table.insert(info, "rate failed: " .. tostring(err2)) end
-		BOT.dc.is_waiting = false
-	end
+	local ok1, rate = pcall(Misc_GetSimDefaultStepsPerSecond)
+	local ok2, err2 = pcall(Misc_SetSimRate, ok1 and rate or 8)
+	BOT.frozen = false
+	if not ok2 then table.insert(info, "rate failed: " .. tostring(err2)) end
+	BOT.dc.is_waiting = false
 	BOT.dc.pause_info = table.concat(info, ", ")
 	BOT_Tick()
-end
-
--- The waiting box closes by itself once game time moves again.
-function BOT_CheckResumed()
-	-- Multiplayer only: solo closes on Start (each click there moves the clock a little).
-	if BOT.wait_mode == "mp" and BOT.dc.is_waiting and BOT.pause_time ~= nil and World_GetGameTime() > BOT.pause_time + 0.5 then
-		BOT.dc.is_waiting = false
-		BOT.dc.pause_info = ""   -- game is running: clear the status line
-	end
 end
 
 function BOTrainer_OnGameRestore()
@@ -649,7 +629,6 @@ function BOT_TickBody()
 	local build = BOT_CurrentBuild()
 	local dc = BOT.dc
 	local s = BOT_ReadState()
-	BOT_CheckResumed()
 	BOT_FillYou(dc, s)
 
 	if build == nil then

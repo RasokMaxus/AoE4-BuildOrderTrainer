@@ -146,7 +146,7 @@ def main():
         lambda s, ind: bool_opt("reveal_fow_on_elimination", False, 11217779, 11217782, s, ind, 11217782),  # Reveal On Elimination
         # Build Order Trainer's own option (strings in this mod's locdb, ids 100+)
         lambda s, ind: bool_opt("option_bot_start_paused", True, "Start Paused",
-                                "The match starts paused so you can pick your build order. Press Start on the panel to begin.",
+                                "Single player only: the match starts paused so you can pick your build order. Press Start on the panel to begin. Multiplayer matches start normally.",
                                 s, ind),
     ]
     s1, x1 = section("section_inner_win_conditions", True, 11162694, owner, win, 5)

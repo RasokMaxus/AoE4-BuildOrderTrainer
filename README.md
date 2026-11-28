@@ -8,7 +8,8 @@ for you, using your real game state. Inspired by the build order tools StarCraft
   green when you're on target, orange when you're not.
 - Advances by itself as you reach each step, and records when you did, so **Times** shows each step's target time,
   your time and the difference.
-- Starts paused (lobby option **Start Paused**, on by default) so you can pick your build first.
+- Starts paused (lobby option **Start Paused**, on by default) so you can pick your build first. Single player only:
+  multiplayer matches start normally (the game's multiplayer pause is not available to mods outside Crucible).
 - Remembers the last build you used for each civilization, and where you put the panel.
 - Ships with community build orders from [aoe4guides.com](https://aoe4guides.com) for every civilization.
 - Same lobby settings as Standard (win conditions, starting resources and age, map state, scores, reveal on

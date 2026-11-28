@@ -39,7 +39,7 @@ ONESHOTS = {}
 function Rule_AddOneShot(f, d) table.insert(ONESHOTS, f) end
 function Player_IsHuman(p) return p <= HUMANS end
 STORE = {}; DISK = {}
-function UI_Remove(n) UI_ADDED = UI_ADDED - 1 end
+function UI_Remove(n) if UI_ADDED > 0 then UI_ADDED = UI_ADDED - 1 end end
 function Game_StoreTableData(id, t) STORE[id] = t end
 function Game_SaveBinaryDataStore(id, path, v) DISK[id] = STORE[id] end
 function Game_LoadBinaryDataStore(id, path, v) STORE[id] = DISK[id] end
@@ -183,12 +183,11 @@ lua.execute('ONESHOTS[1]()')
 check(lua.eval('CALLS.rate') == 0.01 and lua.eval('BOT.dc.is_waiting') == True, "solo paused: next step freezes again, box stays")
 lua.execute('BOT_Cmd_StartGame()')
 check(lua.eval('CALLS.rate') == 8 and lua.eval('BOT.dc.is_waiting') == False, "solo: Start restores default sim rate, box closes")
-lua.execute('CALLS = {}; HUMANS = 2; STATE.time = 0; BOTrainer_Start()')
-check(lua.eval('CALLS.mppause') == 1 and lua.eval('BOT.dc.pause_info') == 'pause scheduled at tick 8' and lua.eval('CALLS.simpause') is None, "multiplayer: uses the MP pause, not the sim rate")
-lua.execute('BOT_Cmd_StartGame()')
-check(lua.eval('CALLS.mpready') == True and lua.eval('BOT.dc.is_waiting') == True, "multiplayer: Start sends ready, waits for others")
-lua.execute('STATE.time = 2; BOT_Tick()')
-check(lua.eval('BOT.dc.is_waiting') == False, "multiplayer: box closes once game time moves")
+lua.execute('CALLS = {}; HUMANS = 2; STATE.time = 0; ONESHOTS = {}; BOTrainer_Start(); for _, f in ipairs(ONESHOTS) do f() end')
+check(lua.eval('CALLS.mppause') is None and lua.eval('CALLS.simpause') is None and lua.eval('CALLS.rate') is None and lua.eval('BOT.dc.is_waiting') == False,
+      "multiplayer: no pause (single player only), no Start box")
+lua.execute('UI_ADDED = 1; BOTrainer_OnGameSetup()')
+check(lua.eval('UI_ADDED') == 0, "match setup removes a leftover panel")
 lua.execute('CALLS = {}; _match.options.section_starting_conditions = { option_bot_start_paused = false }; BOTrainer_Start()')
 check(lua.eval('CALLS.simpause') is None and lua.eval('CALLS.mppause') is None and lua.eval('BOT.dc.is_waiting') == False, "lobby option off: no pause")
 _ = lua.execute('_match.options.section_starting_conditions = nil')
