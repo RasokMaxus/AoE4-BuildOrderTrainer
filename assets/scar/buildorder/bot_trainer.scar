@@ -323,7 +323,9 @@ function BOT_SelectBuild(pick)
 	end
 	BOT.step = 1
 	BOT.progress = 1
-	BOT.shown_at = nil
+	-- Step 1 counts as shown from now, so it stays up for BOT_DWELL like every other step
+	-- (when step 2 is also at 0:00 with the same villagers, it used to be skipped at once).
+	BOT.shown_at = World_GetGameTime()
 	BOT.reached = {}
 	-- Chosen in the first seconds (e.g. while paused at the start): times count from
 	-- step 1. Chosen later: catch up to your game without inventing times.
@@ -494,6 +496,7 @@ end
 -- Notes as a list of lines; each line a list of pieces { is_text, text, is_icon, icon }.
 -- step.segs comes from the converter ({ t = "word" } / { i = "icons/..." }); builds made
 -- before icons existed only have step.notes, which are split into words.
+BOT_NOTES_MAX_HEIGHT = 300   -- px; current-step notes taller than this scroll
 BOT_ICON_ROOT = "pack://application:,,,/WPFGUI;component/"
 BOT_ICON_DUMMY = BOT_ICON_ROOT .. "icons/shared/elapsed_time_icon.png"  -- valid path for hidden images
 
@@ -1014,7 +1017,12 @@ function BOT_CreateUI()
 						<StackPanel Orientation="Horizontal">
 							<TextBlock Style="{StaticResource HUDPrimaryColorGradientVerticalSubtitleTextBlock14ptStyle}" Text="{Binding [step_label]}" />
 						</StackPanel>
-]] .. BOT_XamlLines("note_lines", 16, 32, "#FFF2F2F2", "0,4,0,0") .. [[
+						<!-- Current step: 14pt text, 26px icons. Long notes scroll (game's own HUD scroll style;
+						     the scrollbar only appears when needed) so the panel stays a sensible height. -->
+						<ScrollViewer MaxHeight="]] .. BOT_NOTES_MAX_HEIGHT .. [[" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"
+									  Style="{StaticResource DefaultScrollViewerStyle}">
+]] .. BOT_XamlLines("note_lines", 14, 26, "#FFF2F2F2", "0,4,0,0") .. [[
+						</ScrollViewer>
 						<Rectangle Style="{StaticResource BotSeparator}" />
 
 						<!-- Target vs you -->

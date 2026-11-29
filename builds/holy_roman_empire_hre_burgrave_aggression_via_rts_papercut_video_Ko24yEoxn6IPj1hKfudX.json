@@ -1,0 +1,285 @@
+{
+ "description": "HRE Aggression via Burgrave timing, brought to you by the goat himself - RTS_Papercut on youtube!\n(Also, this is my first build order and is a work in progress! Any advice or thoughts are appreciated!)",
+ "civilization": "Holy Roman Empire",
+ "name": "RTS_Papercut Burgrave Aggression",
+ "author": "Blondeyboy",
+ "source": "https://aoe4guides.com/builds/Ko24yEoxn6IPj1hKfudX",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [],
+   "gameplan": [
+    "If @resource/deer.webp@ near your @building_economy/town-center.webp@ , you can send 6 @unit_worker/villager.webp@ to @resource/deer.webp@ then @resource/rally.webp@ 4 @unit_worker/villager.webp@ to @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "0:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 3,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "3@unit_worker/villager.webp@ to @resource/resource_gold.webp@ - 3@unit_worker/villager.webp@ to @resource/sheep.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": 7,
+   "resources": {
+    "food": 3,
+    "wood": 0,
+    "gold": 4,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Put 1@unit_worker/villager.webp@ on @resource/resource_gold.webp@, then @resource/rally.webp@ to @resource/sheep.webp@ until age up. Move @resource/sheep.webp@ to same side of @building_economy/town-center.webp@ as @resource/resource_gold.webp@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": 7,
+   "resources": {
+    "food": 3,
+    "wood": 0,
+    "gold": 4,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Have @unit_hre/prelate.webp@ visit @resource/resource_gold.webp@@unit_worker/villager.webp@ 1 or 2 times for buffs. @resource/resource_gold.webp@@unit_worker/villager.webp@ build @building_economy/house.webp@ when needed."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:00?",
+   "villager_count": 12,
+   "resources": {
+    "food": 6,
+    "wood": 0,
+    "gold": 4,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "2@unit_worker/villager.webp@ build @landmark_hre/aachen-chapel.webp@ near Woods and Gold"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": 13,
+   "resources": {
+    "food": 6,
+    "wood": 1,
+    "gold": 4,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "@resource/rally.webp@ to @resource/resource_wood.webp@ until you have about 250-300 @resource/resource_wood.webp@ (Wood for 2@building_economy/house.webp@ and 1@building_defensive/outpost.webp@)"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": 13,
+   "resources": {
+    "food": 6,
+    "wood": 1,
+    "gold": 4,
+    "stone": 0,
+    "builder": 2
+   },
+   "notes": [
+    "3@resource/resource_food.webp@@unit_worker/villager.webp@ to gather 1 load of @resource/resource_stone.webp@ for Tower @technology_defensive/arrow-slits.webp@ (Against Knight civs like @civilization_flag/fre.webp@,@civilization_flag/rus.webp@ etc, get more @resource/resource_stone.webp@ to upgrade @building_defensive/outpost.webp@)"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "5:00",
+   "villager_count": 17,
+   "resources": {
+    "food": 6,
+    "wood": 1,
+    "gold": 5,
+    "stone": 0,
+    "builder": 5
+   },
+   "notes": [
+    "Build @building_defensive/outpost.webp@ on @resource/resource_gold.webp@.  Have 5@unit_worker/villager.webp@ on @resource/resource_gold.webp@ after Tower is done."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Produce 1@unit_hre/prelate.webp@ from @building_economy/town-center.webp@ before age up is done! He will go into @landmark_hre/aachen-chapel.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [],
+   "gameplan": [
+    "Put 3 @unit_worker/villager.webp@ onto @resource/resource_wood.webp@ near @landmark_hre/aachen-chapel.webp@ if @resource/resource_food.webp@ running low. Use @resource/resource_wood.webp@ to make @building_economy/farm.webp@ slowly (Will delay age up though, boo)"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:30",
+   "villager_count": 18,
+   "resources": {
+    "food": 12,
+    "wood": 0,
+    "gold": 6,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ to @resource/resource_food.webp@ until Age Up!"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "6:30-7",
+   "villager_count": 24,
+   "resources": {
+    "food": 8,
+    "wood": 4,
+    "gold": 6,
+    "stone": 0,
+    "builder": 6
+   },
+   "notes": [
+    "6@unit_worker/villager.webp@ build @landmark_hre/burgrave-palace.webp@. Leave at least 8@unit_worker/villager.webp@ on @resource/resource_food.webp@, move the rest of @unit_worker/villager.webp@ to Aachen @resource/resource_wood.webp@. Set @resource/rally.webp@ to @resource/resource_wood.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "6@unit_worker/villager.webp@ building @landmark_hre/burgrave-palace.webp@ go to @resource/resource_food.webp@ on Completion."
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "time": "10-12",
+   "villager_count": 34,
+   "resources": {
+    "food": 10,
+    "wood": 12,
+    "gold": 8,
+    "stone": 2,
+    "builder": 2
+   },
+   "notes": [
+    "Right after Age Up - Build @building_religious/monastery.webp@ and @building_technology/blacksmith.webp@ and  @building_defensive/palisade-wall.webp@/@building_defensive/stone-wall.webp@ around base."
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [],
+   "gameplan": [
+    "Once @landmark_hre/burgrave-palace.webp@ is completed, there are 3 goals in mind!",
+    "1. Build @building_military/barracks.webp@ @building_military/stable.webp@ @building_military/archery-range.webp@ along with @landmark_hre/burgrave-palace.webp@ to counter enemy units AND PRESSURE THE HELL OUT OF THEIR BASE!",
+    "- @building_military/stable.webp@ May be best first choice, since most enemy players will build @unit_infantry/crossbowman-3.webp@ for your @unit_infantry/man-at-arms-1.webp@ - So going @unit_cavalry/horseman-1.webp@ will catch them by suprise.",
+    "- Your infantry is crazy fast, so use your @unit_infantry/spearman-1.webp@ / @unit_infantry/man-at-arms-1.webp@ to raid enemy resources. Get @technology_military/iron-undermesh.webp@ if diving @building_economy/town-center.webp@ or @building_defensive/outpost.webp@ .",
+    "2. Secure @resource/relics.webp@ - May be smart to make an extra @unit_hre/prelate.webp@ or 2 to send out to relics early to grab them on age up!",
+    "3. Secure @resource/sacred_sites.webp@ - Not looking to end game with sacred sites, just looking for extra @resource/resource_gold.webp@ from controlling them!"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [],
+   "gameplan": [
+    "Research @technology_hre/cistercian-churches.webp@ at @building_religious/monastery.webp@ when able. Then build @building_religious/monastery.webp@ around resource areas, put a @unit_hre/prelate.webp@ inside and BOOM, mini Aachen chapel.",
+    "Also Research @technology_hre/inspired-warriors.webp@ at @building_religious/monastery.webp@ when able. Keep @unit_hre/prelate.webp@ with army for massive damage/armor buffs!"
+   ]
+  },
+  {
+   "age": 3,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [],
+   "gameplan": [
+    "After @landmark_hre/burgrave-palace.webp@ is done, look to mass units. Build hard counters to your enemy, raid and contain them to their base. This is Your map!! So go out and there and teach them that lesson!"
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/otfb5t3lcJ8",
+ "season": "Season 13",
+ "map": "Land",
+ "strategy": "Fast Castle"
+}

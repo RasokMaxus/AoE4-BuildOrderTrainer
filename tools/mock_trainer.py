@@ -200,5 +200,12 @@ check(lua.eval('BOT_CurrentBuild().name') == "B" and lua.eval('BOT.step') == 1, 
 # Estimated target times show with "~"
 check(lua.eval('BOT_FormatTarget({ time = 62, est = true })') == "~1:02" and lua.eval('BOT_FormatTarget({ time = 62, est = false })') == "1:02", "estimated targets shown as ~1:02")
 
+# ---- Step 2 at 0:00 with the same villagers (HRE 2TC Farms, Papercut): step 1 must still show first ----
+lua.execute('BOT_BUILDS = { { civ = "English", name = "Z", steps = { {vil=6,age=1,food=3,wood=0,gold=3,stone=0,time=0,notes={"one"}}, {vil=6,age=1,food=3,wood=0,gold=3,stone=0,time=0,notes={"two"}}, {vil=9,age=1,food=6,wood=0,gold=3,stone=0,time=60,notes={"three"}} } } }')
+lua.execute('STATE.race = "english"; STATE.time = 0; STATE.vil = 6; STATE.age = 1; HUMANS = 1; ONESHOTS = {}; _match.options.section_starting_conditions = { option_bot_start_paused = false }; BOT.last = {}; BOTrainer_Start()')
+check(lua.eval("BOT.step") == 1, "step 2 at 0:00: match starts on step 1")
+lua.execute('STATE.time = 2; BOT_Tick()'); check(lua.eval("BOT.step") == 1, "step 1 stays up for the dwell time")
+lua.execute('STATE.time = 5; BOT_Tick()'); check(lua.eval("BOT.step") == 2, "then moves on to step 2")
+_ = lua.execute('_match.options.section_starting_conditions = nil')
 print("FAILS:", fails)
 sys.exit(1 if fails else 0)

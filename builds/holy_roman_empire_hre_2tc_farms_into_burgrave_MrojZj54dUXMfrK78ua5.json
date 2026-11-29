@@ -1,0 +1,243 @@
+{
+ "description": "This is a 2TC build that can be played in feudal or castle. I prefer castle myself.\n\nWin Condition: Use burgrave to secure relics in castle with MAA and Spears. Alternatively, all in, but going imp is fine with 2TC.",
+ "civilization": "Holy Roman Empire",
+ "name": "HRE 2TC Farms into Burgrave",
+ "author": "Valdemar1902",
+ "source": "https://aoe4guides.com/builds/MrojZj54dUXMfrK78ua5",
+ "build_order": [
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "00:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 3,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "3 @unit_worker/villager.webp@ to @resource/sheep.png@,",
+    "3 @unit_worker/villager.png@ to @resource/resource_gold.png@  (build @building_economy/house.png@+@building_economy/mining-camp.png@)"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "00:00",
+   "villager_count": 6,
+   "resources": {
+    "food": 3,
+    "wood": 0,
+    "gold": 3,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@resource/rally.webp@ to@resource/resource_food.png@ until @age/age_2.png@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "1:00",
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Once buildings are completed and all @resource/resource_gold.webp@@unit_worker/villager.png@ are gathering, you send your @unit_hre/prelate.png@ to inspire the 3 @unit_worker/villager.png@ ONCE, then back to @resource/resource_food.png@@unit_worker/villager.png@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:00",
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "@landmark_hre/aachen-chapel.webp@ with 2@resource/resource_food.png@@unit_worker/villager.png@ all the way on with 2 tiles between @resource/resource_wood.png@& @building_economy/town-center.png@"
+   ],
+   "gameplan": [
+    "Here you can typically start aging up between 2:00-2:10 depending on idle time and prelate effectiveness."
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:04",
+   "villager_count": 10,
+   "resources": {
+    "food": 3,
+    "wood": 3,
+    "gold": 0,
+    "stone": 4,
+    "builder": -1
+   },
+   "notes": [
+    "When gold is 3800/4000 take all @resource/resource_gold.webp@@unit_worker/villager.png@ to @resource/resource_stone.png@ + 1 @unit_worker/villager.png@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "2:05",
+   "villager_count": 10,
+   "resources": {
+    "food": 3,
+    "wood": 3,
+    "gold": 0,
+    "stone": 4,
+    "builder": -1
+   },
+   "notes": [
+    "Remacro and @resource/rally.webp@ @resource/gaiatreeprototypetree.png@ until @building_economy/town-center.png@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:00",
+   "villager_count": 13,
+   "resources": {
+    "food": 3,
+    "wood": 6,
+    "gold": 0,
+    "stone": 4,
+    "builder": -1
+   },
+   "notes": [
+    "Inspire @resource/resource_stone.webp@ @unit_worker/villager.png@"
+   ]
+  },
+  {
+   "age": 1,
+   "population_count": -1,
+   "time": "3:35",
+   "villager_count": 14,
+   "resources": {
+    "food": 3,
+    "wood": 7,
+    "gold": 0,
+    "stone": 4,
+    "builder": -1
+   },
+   "notes": [
+    "@building_economy/house.webp@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "4:30",
+   "villager_count": 11,
+   "resources": {
+    "food": 3,
+    "wood": 8,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Age up and build 2 @building_economy/town-center.webp@  14-15 vills"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "5:15",
+   "villager_count": 21,
+   "resources": {
+    "food": 5,
+    "wood": 12,
+    "gold": 4,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Start adding in @building_economy/farm.webp@ and @resource/rally.png@ @resource/resource_gold.png@ with 1 @building_economy/town-center.png@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "villager_count": -1,
+   "resources": {
+    "food": 0,
+    "wood": 0,
+    "gold": 0,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "You have to balance your economy according to your sheep haul and if you have 2TC on pocket res like deers / boars. Food and gold heavy"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "7:00",
+   "villager_count": 27,
+   "resources": {
+    "food": 11,
+    "wood": 8,
+    "gold": 6,
+    "stone": 2,
+    "builder": -1
+   },
+   "notes": [
+    "@building_defensive/outpost.webp@ on @resource/resource_gold.png@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "9:00",
+   "villager_count": 38,
+   "resources": {
+    "food": 19,
+    "wood": 11,
+    "gold": 8,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "12 @building_economy/farm.webp@ at 9 mins then @landmark_hre/burgrave-palace.png@. Continue adding in farms for production. Time for 2nd @unit_hre/prelate.png@ for @resource/relics.png@"
+   ]
+  },
+  {
+   "age": 2,
+   "population_count": -1,
+   "time": "10:00",
+   "villager_count": 40,
+   "resources": {
+    "food": 19,
+    "wood": 11,
+    "gold": 10,
+    "stone": 0,
+    "builder": -1
+   },
+   "notes": [
+    "Add in @building_technology/blacksmith.webp@ for @technology_military/wedge-rivets.png@"
+   ],
+   "gameplan": [
+    "Important to get @technology_economy/horticulture.png@ @technology_economy/wheelbarrow.png@ @technology_economy/double-broadaxe.png@ before age 3 so your economy is stronger."
+   ]
+  }
+ ],
+ "video": "https://www.youtube.com/embed/TWlaj7MsPpU",
+ "season": "Season 9",
+ "map": "Land",
+ "strategy": "Boom"
+}
